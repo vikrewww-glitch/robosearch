@@ -68,7 +68,7 @@ Autonomous Tractors
 6
 General-Purpose Humanoids
 ≈$1.6B
-+28–42%
+×3.6
 7
 AI Robotic Palletizers
 ≈$1.6B
@@ -76,7 +76,7 @@ AI Robotic Palletizers
 8
 Collaborative Robots (Cobots)
 ≈$1.35B
-+17%
+≈+14%
 10
 Construction Robots
 ≈$1.3B
@@ -96,7 +96,7 @@ Robotaxis
 15
 Hospital Logistics Robots
 ≈$550M
-+18–20%
+≈+8%
 16
 Self-Driving Labs (SDLs)
 ≈$480M
@@ -104,7 +104,7 @@ Self-Driving Labs (SDLs)
 17
 Dexterous Robotic Hands
 ≈$330M
-+20–40%
+×2.7
 18
 Warehouse Humanoids
 ≈$200M
@@ -150,7 +150,7 @@ Scaling
 stage
 Where the figure comes from
 
-Basis: Our calculation from Interact Analysis data. Interact Analysis sizes the market from vendor shipments: mobile robots just under $5B in 2024, ≈19%/yr growth → ≈$7B in 2026. Minus ≈30% for autonomous forklifts (forecast to reach about a third of revenue by 2030). Assumption: the 2030 share is applied to 2026.
+Basis: Our calculation from Interact Analysis data. Interact Analysis sizes the market from vendor shipments: mobile robots just under $5B in 2024, ≈19%/yr growth → ≈$7B in 2026. Minus ≈30% for autonomous forklifts (forecast to reach about a third of revenue by 2030). Assumption: the 2030 share is applied to 2026. In November 2026 Interact Analysis cut its revenue forecast (2030 revenue 17% lower, prices falling faster) and has not published a new 2026 figure, so the real 2026 number is probably lower.
 
 Other analyst estimates
 MarketsandMarkets
@@ -168,7 +168,7 @@ $4.59B
 2025: $4.0B + 14.7% growth
 Reality check
 
-Geek+, the global #1 in warehouse AMRs for seven years running (Interact Analysis), earned RMB3.17B (≈$0.44B, +31.6%) in 2025 and turned profitable for the first time. This is a mature market with real revenue.
+Geek+, the global #1 in warehouse AMRs for seven years running (Interact Analysis), earned RMB3.17B (≈$0.44B, +31.6%) in 2025 and posted its first adjusted net profit (RMB43.8M); under IFRS it still had a small loss (RMB10.4M). This is a mature market with real revenue.
 
 The market
 Leaders
@@ -388,7 +388,7 @@ Scaling
 stage
 Where the figure comes from
 
-Basis: Our calculation from Interact Analysis data. Interact Analysis forecasts forklifts at about a third of mobile-robot revenue by 2030. We take ≈30% of ≈$7B in 2026. Assumption: the 2030 share is applied to 2026.
+Basis: Our calculation from Interact Analysis data. Interact Analysis forecasts forklifts at about a third of mobile-robot revenue by 2030. We take ≈30% of ≈$7B in 2026. Assumption: the 2030 share is applied to 2026. In November 2026 Interact Analysis cut its revenue forecast (2030 revenue 17% lower, prices falling faster) and has not published a new 2026 figure, so the real 2026 number is probably lower.
 
 Other analyst estimates
 MarketsandMarkets
@@ -805,8 +805,8 @@ Rank 6 of 25 by 2026 size
 General-Purpose Humanoids
 ≈$1.6B
 2026 market
-+28–42%
-growth a year
+×3.6 / yr
+growth
 First thousands
 stage
 Where the figure comes from
@@ -972,7 +972,7 @@ Rank 8 of 25 by 2026 size
 Collaborative Robots (Cobots)
 ≈$1.35B
 2026 market
-+17%
+≈+14%
 growth a year
 Mass market
 stage
@@ -1427,7 +1427,7 @@ Rank 15 of 25 by 2026 size
 Hospital Logistics Robots
 ≈$550M
 2026 market
-+18–20%
+≈+8%
 growth a year
 Early growth
 stage
@@ -1588,8 +1588,8 @@ Rank 17 of 25 by 2026 size
 Dexterous Robotic Hands
 ≈$330M
 2026 market
-+20–40%
-growth a year
+×2.7 / yr
+growth
 Fast growth
 stage
 Where the figure comes from
@@ -1689,7 +1689,7 @@ $150M
 ≈2,000 humanoids in logistics (2025) × growth × ≈$50K
 Reality check
 
-Counterpoint: ≈2,000 humanoids work in logistics (12% of all installs); 64K are expected by 2030. Agility, the niche leader, reported ≈$18M revenue ahead of its listing.
+Counterpoint: ≈2,000 humanoids work in logistics (12% of all installs); 64K are expected by 2030. Agility, the niche leader, reported $1.8M revenue for 2025 in its SEC filing ahead of its listing.
 
 The market
 Leaders
