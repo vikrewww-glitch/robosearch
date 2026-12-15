@@ -150,7 +150,7 @@ Scaling
 stage
 Where the figure comes from
 
-Basis: Estimate from Interact Analysis. Interact Analysis sizes the market from vendor shipments: mobile robots just under $5B in 2024, ≈19%/yr growth → ≈$7B in 2026. Minus ≈30% for autonomous forklifts (forecast to reach about a third of revenue by 2030).
+Basis: Our calculation from Interact Analysis data. Interact Analysis sizes the market from vendor shipments: mobile robots just under $5B in 2024, ≈19%/yr growth → ≈$7B in 2026. Minus ≈30% for autonomous forklifts (forecast to reach about a third of revenue by 2030). Assumption: the 2030 share is applied to 2026.
 
 Other analyst estimates
 MarketsandMarkets
@@ -191,8 +191,6 @@ Deals
 Pudu — $150M (Apr 2026)
 Geek+ — 2025: revenue RMB3.17B (+31.6%), first profit
 Competition and risks
-Valuation
-Geek+ trades at ≈7× sales with ≈30% growth and its first profit — cheap for the global leader.
 US and China leaders
 Geek+, Hai Robotics, Hikrobot (🇨🇳 China); Amazon, Locus (🇺🇸 US)
 Europe
@@ -205,7 +203,7 @@ China dependence
 High: lidars, batteries and motors are mostly Chinese. Since July 2026 new foreign mobile robots get US FCC approval only with Conditional Approval.
 
 Links:
-- Estimate from Interact Analysis: https://www.controleng.com/mobile-robots-emerge-as-a-mainstream-growth-market-through-2030/
+- Our calculation from Interact Analysis data: https://www.controleng.com/mobile-robots-emerge-as-a-mainstream-growth-market-through-2030/
 - MarketsandMarkets: https://marketsandmarkets.com/market-reports/autonomous-mobile-robots-market-107280537.html
 - Grand View Research: https://www.grandviewresearch.com/industry-analysis/autonomous-mobile-robots-market
 - Mordor Intelligence: https://www.mordorintelligence.com/industry-reports/autonomous-mobile-robot-market
@@ -274,8 +272,6 @@ Deals
 Vecna Robotics (🇺🇸 US) — $31M; tuggers, forklifts and pallet jacks, built in Massachusetts (Sep 2026)
 Burro (🇺🇸 US) — $30M Series C; outdoor towing robot, up to 6,000 lb (Dec 2026)
 Competition and risks
-Valuation
-Valuations are not disclosed: tuggers are sold by forklift giants and private startups.
 US and China leaders
 Seegrid, Vecna (🇺🇸 US); Toyota Industries (🇯🇵 Japan)
 Europe
@@ -353,8 +349,6 @@ Deals
 Gather AI — $40M Series B (Feb 2026)
 Corvus Robotics — $20M, $38M raised in total (Aug 2026)
 Competition and risks
-Valuation
-Valuations are not disclosed; rounds are small ($20–40M).
 US and China leaders
 Gather AI, Corvus Robotics (🇺🇸 US)
 Europe
@@ -394,7 +388,7 @@ Scaling
 stage
 Where the figure comes from
 
-Basis: Estimate from Interact Analysis. Interact Analysis forecasts forklifts at about a third of mobile-robot revenue by 2030. We take ≈30% of ≈$7B in 2026.
+Basis: Our calculation from Interact Analysis data. Interact Analysis forecasts forklifts at about a third of mobile-robot revenue by 2030. We take ≈30% of ≈$7B in 2026. Assumption: the 2030 share is applied to 2026.
 
 Other analyst estimates
 MarketsandMarkets
@@ -429,8 +423,6 @@ Shunwei Capital (in VisionNav)
 Deals
 No large rounds found in 12 months — the market belongs to forklift makers
 Competition and risks
-Valuation
-No private-company data; giants are valued like ordinary industrials.
 US and China leaders
 Toyota Industries (🇯🇵 Japan); VisionNav (🇨🇳 China)
 Europe
@@ -443,7 +435,7 @@ China dependence
 Medium: Europe and Japan build the machines, but lidars and electronics are often Chinese.
 
 Links:
-- Estimate from Interact Analysis: https://www.robotics247.com/article/report-mobile-robots-market-outpaces-fixed-automation-with-19-annual-growth-to-2030
+- Our calculation from Interact Analysis data: https://www.robotics247.com/article/report-mobile-robots-market-outpaces-fixed-automation-with-19-annual-growth-to-2030
 - MarketsandMarkets: https://www.marketsandmarkets.com/PressReleases/autonomous-forklift.asp
 - Grand View Research: https://www.grandviewresearch.com/industry-analysis/autonomous-forklift-market-report
 - Mordor Intelligence: https://www.mordorintelligence.com/industry-reports/autonomous-forklift-market
@@ -514,8 +506,6 @@ Deals
 Maven Robotics (🇺🇸 US) — $100M Series A; wheeled base and two arms, running at a Fortune 250 customer (Sep 2026)
 Galbot — RMB2.5B (≈$350M, Mar 2026) after a $300M+ round at a $3B valuation (Dec 2025)
 Competition and risks
-Valuation
-Galbot: ≈$3B valuation on ≈$99M 2025 revenue (CB Insights) — ≈30× sales.
 US and China leaders
 Galbot, AgiBot (🇨🇳 China); Maven Robotics, Reflex (🇺🇸 US)
 Europe
@@ -600,8 +590,6 @@ Saronic — $1.75B at a $9.25B valuation, autonomous ships (Mar 2026)
 TEKEVER (🇵🇹 Portugal) — $580M at a $6.4B valuation (Sep 2026)
 Overland AI — $360M at a $1.5B valuation, ground vehicles (Dec 2026)
 Competition and risks
-Valuation
-Shield AI: $12.7B on >$540M expected 2026 revenue — ≈23× sales. Expensive, but the revenue is real.
 US and China leaders
 Anduril, Shield AI, Saronic, General Atomics (🇺🇸 US)
 Europe
@@ -698,8 +686,6 @@ Deals
 Stryker to invest ≈$400M in CMR Surgical with an option to buy the whole company (Oct 2026)
 Vicarious Surgical — shut down, liquidating assets (Jul 2026)
 Competition and risks
-Valuation
-Intuitive trades at about 13× sales — expensive, but profitable.
 US and China leaders
 Intuitive, Stryker, Medtronic (🇺🇸 US); MicroPort (🇨🇳 China)
 Europe
@@ -785,8 +771,6 @@ Insight Partners (in Bluewhite)
 Deals
 Caterpillar bought Monarch's technology after its collapse (Apr 2026)
 Competition and risks
-Valuation
-No fresh valuations; Monarch raised $251M and still collapsed.
 US and China leaders
 John Deere, Caterpillar (🇺🇸 US); Kubota (🇯🇵 Japan)
 Europe
@@ -872,8 +856,6 @@ Apptronik — $520M at a $5B valuation (Feb 2026)
 Unitree — Shanghai IPO raising ≈$904M (Aug 2026)
 AgiBot — nearing a RMB1–1.5B round at a ≈RMB50B valuation (Oct 2026)
 Competition and risks
-Valuation
-Unitree 36× sales at IPO, AgiBot ≈48×, Figure $39B on near-zero revenue. Badly overheated.
 US and China leaders
 Unitree, AgiBot, UBTech (🇨🇳 China); Figure, Tesla, Apptronik (🇺🇸 US)
 Europe
@@ -958,8 +940,6 @@ Obvious Ventures (in Dexterity)
 Deals
 No large rounds found in 12 months; Dexterity and Mujin raised earlier
 Competition and risks
-Valuation
-No fresh valuation data.
 US and China leaders
 Dexterity (🇺🇸 US); Mujin, Fanuc (🇯🇵 Japan)
 Europe
@@ -1044,8 +1024,6 @@ Deals
 Agile Robots (🇩🇪 Germany) — $500M (Nov 2026)
 RobCo (🇩🇪 Germany) — $100M Series C (Jan 2026); valuation passed $1B in Oct 2026
 Competition and risks
-Valuation
-No public startup revenue data.
 US and China leaders
 Fanuc (🇯🇵 Japan); JAKA, AUBO, Elite, Dobot (🇨🇳 China)
 Europe
@@ -1136,8 +1114,6 @@ Promise Robotics (🇨🇦 Canada) — C$40M Series B (Nov 2026)
 Bedrock Robotics — $600M at a $4.1B valuation (Oct 2026)
 JLG bought Canvas's technology (Jan 2026)
 Competition and risks
-Valuation
-Canvas sold its technology to JLG (Jan 2026). Big construction money goes to autonomous machines: Bedrock raised $600M at a $4.1B valuation (Oct 2026).
 US and China leaders
 Dusty, Canvas (🇺🇸 US); FBR (🇦🇺 Australia)
 Europe
@@ -1232,8 +1208,6 @@ Deals
 Deep Robotics filed for a Shanghai IPO: RMB2.5B at a ≈RMB13.9B valuation (May 2026)
 Unitree — Shanghai IPO raising ≈$904M (Aug 2026)
 Competition and risks
-Valuation
-Deep Robotics 41× sales, Unitree 25–36×. Overheated.
 US and China leaders
 Unitree, Deep Robotics (🇨🇳 China); Boston Dynamics (🇺🇸 US)
 Europe
@@ -1320,8 +1294,6 @@ Meituan Dragonball (in Hypershell)
 Deals
 Hypershell — $50M Series B+; total Series B $120M at ≈$400M (May 2026)
 Competition and risks
-Valuation
-No revenue data.
 US and China leaders
 Hypershell (🇨🇳 China); Ekso (🇺🇸 US)
 Europe
@@ -1415,8 +1387,6 @@ Waymo — $16B at a $126B valuation (Feb 2026)
 Wayve (🇬🇧 UK) — $1.2B at an $8.6B valuation (Feb 2026)
 Waabi — $750M + $250M from Uber (Jan 2026)
 Competition and risks
-Valuation
-Waymo: ≈$126B on ≈$355M revenue — ≈350× sales. A bet on the future.
 US and China leaders
 Waymo, Zoox, Tesla (🇺🇸 US); Apollo Go, Pony.ai, WeRide (🇨🇳 China)
 Europe
@@ -1511,8 +1481,6 @@ True Ventures (in Diligent)
 Deals
 Serve Robotics bought Diligent for $29M (Jan 2026)
 Competition and risks
-Valuation
-No separate valuations.
 US and China leaders
 Diligent, Relay (🇺🇸 US); Pudu, Keenon (🇨🇳 China)
 Europe
@@ -1590,8 +1558,6 @@ General Catalyst (in Lila)
 Deals
 Automata — $45M Series C (Jan 2026)
 Competition and risks
-Valuation
-Lila — $1.3B (2025), and in 2026 discussed a round at ≈$8.5B; Periodic — ≈$1B at seed. Almost no revenue. Overheated.
 US and China leaders
 Lila, Periodic Labs, Emerald Cloud Lab (🇺🇸 US)
 Europe
@@ -1671,8 +1637,6 @@ CDH Investments (in Linkerbot)
 Deals
 Linkerbot — ≈RMB1.5B Series B (Feb 2026) and B+ at $3B (Apr 2026); seeking $6B
 Competition and risks
-Valuation
-Linkerbot — $3B with undisclosed revenue. Expensive.
 US and China leaders
 Linkerbot, Inspire, Sharpa (China/Singapore); Tesla makes its own
 Europe
@@ -1747,8 +1711,6 @@ Playground Global (in Agility)
 Deals
 Agility listed via a SPAC with Churchill Capital XI at a $2.5B valuation (closed Nov 2026)
 Competition and risks
-Valuation
-Agility: $2.5B on ≈$18M revenue — ≈140× sales. Overheated.
 US and China leaders
 Agility, Apptronik, Reflex (🇺🇸 US)
 Europe
@@ -1825,8 +1787,6 @@ Skild AI — $1.4B at a >$14B valuation (Jan 2026)
 Physical Intelligence — talks on ≈$1B at a >$11B valuation (Mar 2026)
 Genesis AI — $500M (Nov 2026)
 Competition and risks
-Valuation
-Skild AI: >$14B on ≈$0.1B of annual revenue — more than 140× sales. Overheated.
 US and China leaders
 Physical Intelligence, Skild AI, Prometheus, Field AI (🇺🇸 US)
 Europe
@@ -1897,8 +1857,6 @@ Khosla Ventures (in Nomagic)
 Deals
 Sereact (🇩🇪 Germany) — $110M Series B (Apr 2026)
 Competition and risks
-Valuation
-No public valuations.
 US and China leaders
 Covariant, RightHand (🇺🇸 US)
 Europe
@@ -1977,8 +1935,6 @@ Anthos Capital (in Carbon Robotics)
 Deals
 Carbon Robotics — >$100M revenue in the year to 31 Jan 2026 (Mar 2026)
 Competition and risks
-Valuation
-No public Carbon valuation.
 US and China leaders
 Carbon Robotics (🇺🇸 US)
 Europe
@@ -2049,8 +2005,6 @@ Addition (in Path)
 Deals
 Path Robotics — $300M Series E led by Georgian at $2.45B (Nov 2026)
 Competition and risks
-Valuation
-Path: $2.45B on $100M+ bookings — ≈25× bookings. Expensive, but with real revenue.
 US and China leaders
 Path Robotics (🇺🇸 US)
 Europe
@@ -2129,8 +2083,6 @@ Deals
 Waabi — $750M + $250M from Uber (Jan 2026)
 Aurora — cut 2026 revenue guidance to ≈$9M (Oct 2026)
 Competition and risks
-Valuation
-Aurora trades at ≈$8–11B on ≈$9M forecast 2026 revenue — roughly 1,000×. Overheated.
 US and China leaders
 Aurora, Kodiak (🇺🇸 US); Inceptio (🇨🇳 China); Waabi (🇨🇦 Canada)
 Europe
@@ -2205,8 +2157,6 @@ Yamaha Motor Ventures (in Advanced Farm)
 Deals
 No large rounds found in 12 months
 Competition and risks
-Valuation
-No data.
 US and China leaders
 Tevel (🇮🇱 Israel); Advanced Farm (US, acquired by CNH)
 Europe
@@ -3908,9 +3858,9 @@ Market size is expected 2026 revenue in US dollars from the most reliable source
 Market size sources
 Military Robots & Drones: Mordor Intelligence
 Surgical Robots: Estimate from Intuitive filings
-Autonomous Mobile Robots (AMRs): Estimate from Interact Analysis
+Autonomous Mobile Robots (AMRs): Our calculation from Interact Analysis data
 Autonomous Tractors: Mordor Intelligence
-Autonomous Forklifts (Pallet Movers): Estimate from Interact Analysis
+Autonomous Forklifts (Pallet Movers): Our calculation from Interact Analysis data
 General-Purpose Humanoids: IDC
 AI Robotic Palletizers: Interact Analysis
 Collaborative Robots (Cobots): Interact Analysis
@@ -4142,9 +4092,9 @@ gtai.de gtai.de
 Links:
 - Mordor Intelligence: https://www.mordorintelligence.com/industry-reports/military-robot-market
 - Estimate from Intuitive filings: https://www.nasdaq.com/articles/intuitive-reports-strong-preliminary-q4-and-full-year-2025-growth-ahead
-- Estimate from Interact Analysis: https://www.controleng.com/mobile-robots-emerge-as-a-mainstream-growth-market-through-2030/
+- Our calculation from Interact Analysis data: https://www.controleng.com/mobile-robots-emerge-as-a-mainstream-growth-market-through-2030/
 - Mordor Intelligence: https://www.mordorintelligence.com/industry-reports/global-autonomous-tractors-market
-- Estimate from Interact Analysis: https://www.robotics247.com/article/report-mobile-robots-market-outpaces-fixed-automation-with-19-annual-growth-to-2030
+- Our calculation from Interact Analysis data: https://www.robotics247.com/article/report-mobile-robots-market-outpaces-fixed-automation-with-19-annual-growth-to-2030
 - IDC: https://www.idc.com/?p=121156
 - Interact Analysis: https://www.mmh.com/article/robotic_picking_market_to_reach_4.6_billion_in_2030/Robotic_Picking
 - Interact Analysis: https://www.automation.com/article/strong-17.3-percent-growth-forecast-collaborative-robot-shipments-2025-30
