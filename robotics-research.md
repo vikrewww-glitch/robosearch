@@ -152,7 +152,30 @@ Scaling
 stage
 Where the figure comes from
 
-Basis: Our calculation from Interact Analysis data. Interact Analysis sizes the market from vendor shipments: mobile robots just under $5B in 2024, ≈19%/yr growth → ≈$7B in 2026. Minus ≈30% for autonomous forklifts (forecast to reach about a third of revenue by 2030). Assumption: the 2030 share is applied to 2026. In November 2026 Interact Analysis cut its revenue forecast (2030 revenue 17% lower, prices falling faster) and has not published a new 2026 figure, so the real 2026 number is probably lower.
+Basis: Our calculation from Interact Analysis data. The figure covers all mobile robots except forklifts: AMRs and AGVs together. Interact Analysis sizes the market from vendor shipments: mobile robots just under $5B in 2024, ≈19%/yr growth → ≈$7B in 2026. Minus ≈30% for autonomous forklifts (forecast to reach about a third of revenue by 2030). Assumption: the 2030 share is applied to 2026. In November 2026 Interact Analysis cut its revenue forecast (2030 revenue 17% lower, prices falling faster) and has not published a new 2026 figure, so the real 2026 number is probably lower.
+
+AGVs and AMRs inside this figure
+
+The ≈$4.9B counts two kinds of mobile robot together. In general, AGVs follow a fixed route marked by tape, tags or reflectors, and AMRs plan their own path.
+
+AGVs
+AMRs
+Share of all mobile-robot revenue, forklifts included
+2024
+AGVs 33%, ≈$1.6B
+AMRs 67%, ≈$3.3B
+2026
+AGVs ≈29%, ≈$2.0B
+AMRs ≈71%, ≈$5.0B
+Our straight line between 2024 and 2030 calc.
+2030
+AGVs 20%
+AMRs 80%
+Forecast
+
+AGV shares for 2024 and 2030: Interact Analysis, 9 Jan 2026. AMR shares are the remainder. Dollar values apply the shares to just under $5B in 2024 and ≈$7B in 2026 calc.
+
+AMRs alone, without forklifts, in 2026: between ≈$2.9B (if no AGV is a forklift) and ≈$4.9B (if every AGV is one); ≈$3.5B if forklifts divide between AGVs and AMRs the way other robots do calc. The January 2026 release does not say how forklifts divide between the two.
 
 Other analyst estimates
 MarketsandMarkets
@@ -206,6 +229,7 @@ High: lidars, batteries and motors are mostly Chinese. Since July 2026 new forei
 
 Links:
 - Our calculation from Interact Analysis data: https://www.controleng.com/mobile-robots-emerge-as-a-mainstream-growth-market-through-2030/
+- Interact Analysis: https://interactanalysis.com/mobile-robots-market-outpaces-fixed-automation/
 - MarketsandMarkets: https://marketsandmarkets.com/market-reports/autonomous-mobile-robots-market-107280537.html
 - Grand View Research: https://www.grandviewresearch.com/industry-analysis/autonomous-mobile-robots-market
 - Mordor Intelligence: https://www.mordorintelligence.com/industry-reports/autonomous-mobile-robot-market
@@ -1633,7 +1657,7 @@ $1.2B
 tactile dexterous hands
 Reality check
 
-Linkerbot holds >80% of the high-DoF hand market; in May 2026 it made ≈5K hands a month and aims for 10K. China sold ≈19K dexterous hands in 2025.
+Linkerbot holds >80% of high-degree-of-freedom hands by volume (Reuters, via The Next Web, May 2026); in May 2026 it made ≈5K hands a month and aims for 10K. China sold ≈19K dexterous hands in 2025.
 
 The market
 Leaders
@@ -1664,7 +1688,7 @@ High: 15+ players, a race in China.
 Cost and components
 Micro-motors, tendons or linkages, tactile sensors, drivers. A hand is up to ≈20% of a humanoid's cost (Counterpoint, Optimus V3).
 China dependence
-Very high: Linkerbot holds >80% of the market. From 29 Dec 2026 China requires export licences for integrated joints and dexterous hands designed for legged robots: MOFCOM–GAC Announcement No. 63 (in Chinese).
+Very high: Linkerbot holds >80% of high-degree-of-freedom hands by volume. From 29 Dec 2026 China requires export licences for integrated joints and dexterous hands designed for legged robots: MOFCOM–GAC Announcement No. 63 (in Chinese).
 
 Links:
 - Meticulous Research: https://www.meticulousresearch.com/product/dexterous-robotic-hands-market-6868
@@ -1673,6 +1697,7 @@ Links:
 - Intel Market Research: https://www.intelmarketresearch.com/manufacturing-and-construction/577/robot-multi-fingered-dexterous-hand-market
 - QYResearch: https://www.qyresearch.com/reports/4258440/robot-multi-fingered-dexterous-hand
 - Future Market Insights: https://www.futuremarketinsights.com/reports/multi-dimensional-tactile-robotic-dexterous-hand-market
+- The Next Web: https://thenextweb.com/news/linkerbot-china-robot-hand-6-billion-valuation
 - Linkerbot: https://www.linkerbot.cn/
 - Inspire: https://www.inspire-robots.com/
 - Sharpa: https://www.sharpa.com/
@@ -1680,7 +1705,6 @@ Links:
 - Shadow: https://www.shadowrobot.com/
 - HongShan: https://www.hongshan.com/
 - Ant Group: https://www.antgroup.com/
-- Linkerbot — ≈RMB1.5B Series B (Feb 2026) and B+ at $3B (Apr 2026); seeking $6B: https://thenextweb.com/news/linkerbot-china-robot-hand-6-billion-valuation
 - MOFCOM–GAC Announcement No. 63: https://xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html
 
 ### Market details 19
@@ -1770,7 +1794,7 @@ Early market
 stage
 Where the figure comes from
 
-Basis: Estimate from Skild AI revenue (est.). Estimate (est.). Skild AI, the lab with the largest disclosed revenue, passed $100M ARR by September 2026 and recognised $50M over 10 months of sales. Physical Intelligence and Prometheus do not disclose revenue. Mordor sizes the whole robot-model market at $144M, about what Skild alone brings in. We take ≈$0.2B for 2026.
+Basis: Estimate from Skild AI revenue (est.). Estimate (est.). Skild AI, the lab with the largest disclosed revenue, passed $100M ARR by September 2026 and recognised $50M over 10 months of sales. Physical Intelligence and Prometheus do not disclose revenue. Mordor sizes the whole robot-model market at $144M. ARR is a yearly run rate, not recognised revenue. We take ≈$0.2B for 2026.
 
 Other analyst estimates
 Mordor Intelligence
@@ -2030,7 +2054,7 @@ Competition and risks
 US and China leaders
 Path Robotics (🇺🇸 US)
 Europe
-Empty: no notable European equivalent
+No company found at Path Robotics’ scale; smaller European players were not reviewed
 Competition
 Low: ≈3 AI players.
 Cost and components
