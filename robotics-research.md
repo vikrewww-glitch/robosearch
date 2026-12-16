@@ -23,13 +23,13 @@ Cart-towing robots, mobile robots and inventory drones.
 3
 Group A:
 Autonomous Mobile Robots (AMRs)
-≈$4.9B
-+14–19%
-9
+≈$3.4B
+≈+17%
+16
 Group A:
 Autonomous Tuggers (Cart-Towing Robots)
-≈$1.35B
-+6–16%
+≈$300M
++7–11%
 25
 Group A:
 Inventory Drones (Warehouse Stock Counting)
@@ -42,13 +42,13 @@ Arms on mobile bases and pallet movers.
 5
 Group B:
 Autonomous Forklifts (Pallet Movers)
-≈$2.1B
-+10–14%
-12
+≈$2.2B
++7–16%
+17
 Group B:
 Mobile Manipulators (AMR + Arm)
-≈$750M
-+15–22%
+≈$200M
++23%
 Other markets
 
 Everything outside the main topics.
@@ -77,31 +77,31 @@ AI Robotic Palletizers
 Collaborative Robots (Cobots)
 ≈$1.35B
 ≈+14%
-10
+9
 Construction Robots
 ≈$1.3B
 +15–18%
-11
+10
 Quadruped Robots
 ≈$900M
 ×2 units
-13
+11
 Exoskeletons
 ≈$690M
 +14–19%
-14
+12
 Robotaxis
 ≈$650M
 +50–99%
-15
+13
 Hospital Logistics Robots
 ≈$550M
 ≈+8%
-16
+14
 Self-Driving Labs (SDLs)
 ≈$480M
 +19–25%
-17
+15
 Dexterous Robotic Hands
 ≈$330M
 ×2.7
@@ -144,38 +144,58 @@ Rank 3 of 25 by 2026 size
 
 Autonomous Mobile Robots (AMRs)
 Close
-≈$4.9B
+≈$3.4B
 2026 market
-+14–19%
+≈+17%
 growth a year
 Scaling
 stage
 Where the figure comes from
 
-Basis: Our calculation from Interact Analysis data. The figure covers all mobile robots except forklifts: AMRs and AGVs together. Interact Analysis sizes the market from vendor shipments: mobile robots just under $5B in 2024, ≈19%/yr growth → ≈$7B in 2026. Minus ≈30% for autonomous forklifts (forecast to reach about a third of revenue by 2030). Assumption: the 2030 share is applied to 2026. In November 2026 Interact Analysis cut its revenue forecast (2030 revenue 17% lower, prices falling faster) and has not published a new 2026 figure, so the real 2026 number is probably lower.
+Basis: Our calculation from Interact Analysis data. The figure covers AMRs only: shelf-to-person, tote-to-person, person-to-goods, case-picking and sortation robots and AMR conveyors. AGVs are left out; forklifts, cart-towing robots and arms on mobile robots have their own cards. Interact Analysis’s chart of mobile-robot revenue by product (12 Nov 2026) shows these six types at ≈$2.9B in 2025. Each grown one year at its own 2025–2032 rate gives ≈$3.4B in 2026. The chart prints growth rates but not revenue values, so the dollar figures are read from the bars and are approximate.
 
-AGVs and AMRs inside this figure
+AGVs and AMRs in the whole mobile-robot market
 
-The ≈$4.9B counts two kinds of mobile robot together. In general, AGVs follow a fixed route marked by tape, tags or reflectors, and AMRs plan their own path.
+This card counts AMRs only. Interact Analysis’s chart covers twelve types of mobile robot, AGVs and AMRs together: ≈$5.8B in 2025 and ≈$6.5B in 2026 calc. In general, AGVs follow a fixed route marked by tape, tags or reflectors, and AMRs plan their own path.
 
 AGVs
 AMRs
 Share of all mobile-robot revenue, forklifts included
-2024
-AGVs 33%, ≈$1.6B
-AMRs 67%, ≈$3.3B
+2025
+AGVs 34%, ≈$2.0B
+AMRs 66%, ≈$3.8B
+Read from the chart
 2026
-AGVs ≈29%, ≈$2.0B
-AMRs ≈71%, ≈$5.0B
-Our straight line between 2024 and 2030 calc.
-2030
-AGVs 20%
-AMRs 80%
+AGVs 32%, ≈$2.1B
+AMRs 68%, ≈$4.4B
+2025 grown one year at each type’s rate calc.
+2032
+AGVs 20%, ≈$2.9B
+AMRs 80%, ≈$11.5B
 Forecast
 
-AGV shares for 2024 and 2030: Interact Analysis, 9 Jan 2026. AMR shares are the remainder. Dollar values apply the shares to just under $5B in 2024 and ≈$7B in 2026 calc.
+What is inside, 2026 calc.
 
-AMRs alone, without forklifts, in 2026: between ≈$2.9B (if no AGV is a forklift) and ≈$4.9B (if every AGV is one); ≈$3.5B if forklifts divide between AGVs and AMRs the way other robots do calc. The January 2026 release does not say how forklifts divide between the two.
+AMRs, ≈$4.4B
+The six AMR types in this card: ≈$3.4B
+AMR conveyors ≈$1.26B, tote-to-person ≈$0.86B, shelf-to-person ≈$0.55B, person-to-goods ≈$0.47B, sortation ≈$0.14B, case picking ≈$0.09B
+AMR forklifts: ≈$0.86B
+counted in the Autonomous Forklifts card
+Arms on AMRs: ≈$0.21B
+counted in the Mobile Manipulators card
+AGVs, ≈$2.1B
+AGV forklifts: ≈$1.35B
+counted in the Autonomous Forklifts card
+AGV conveyors: ≈$0.41B
+in no card
+AGC and cart-towing robots: ≈$0.17B
+counted in the Autonomous Tuggers card
+Tow tractors: ≈$0.15B
+counted in the Autonomous Tuggers card
+
+AMRs alone, without forklifts, in 2026: ≈$3.6B. That is the ≈$3.4B in this card plus ≈$0.2B of arms on AMRs calc.
+
+Revenue is read from the bars of Interact Analysis’s chart of 12 Nov 2026, which prints growth rates but not revenue values, so the figures are approximate. 2026 is each 2025 bar grown one year at its 2025–2032 rate. Counted as AGVs: AGV conveyors, AGV forklifts, AGC and cart-towing robots and tow tractors; the chart does not label the last two, so that grouping is ours. In January 2026 Interact Analysis put AGVs at around 33% of revenue in 2024 and 20% in 2030 (press release).
 
 Other analyst estimates
 MarketsandMarkets
@@ -228,8 +248,8 @@ China dependence
 High: lidars, batteries and motors are mostly Chinese. Since July 2026 new foreign mobile robots get US FCC approval only with Conditional Approval.
 
 Links:
-- Our calculation from Interact Analysis data: https://www.controleng.com/mobile-robots-emerge-as-a-mainstream-growth-market-through-2030/
-- Interact Analysis: https://interactanalysis.com/mobile-robots-market-outpaces-fixed-automation/
+- Our calculation from Interact Analysis data: https://interactanalysis.com/fcc-ruling-prompts-lower-mobile-robot-market-forecasts/
+- press release: https://interactanalysis.com/mobile-robots-market-outpaces-fixed-automation/
 - MarketsandMarkets: https://marketsandmarkets.com/market-reports/autonomous-mobile-robots-market-107280537.html
 - Grand View Research: https://www.grandviewresearch.com/industry-analysis/autonomous-mobile-robots-market
 - Mordor Intelligence: https://www.mordorintelligence.com/industry-reports/autonomous-mobile-robot-market
@@ -250,19 +270,19 @@ Links:
 ### Market details 2
 
 Group A
-Rank 9 of 25 by 2026 size
+Rank 16 of 25 by 2026 size
 
 Autonomous Tuggers (Cart-Towing Robots)
 Close
-≈$1.35B
+≈$300M
 2026 market
-+6–16%
++7–11%
 growth a year
 Scaling
 stage
 Where the figure comes from
 
-Estimate (est.): the middle of three 2026 figures — Verified Market Reports $1.35B, Grand View Research $1.27B (2024 base; counts driven tuggers too), SkyQuest $1.68B. No top-tier analyst publishes a separate figure for tuggers.
+Basis: Our calculation from Interact Analysis data. Interact Analysis’s chart of mobile-robot revenue by product (12 Nov 2026) shows AGC and cart-towing robots at ≈$150M and tow tractors at ≈$140M in 2025, growing 11% and 7% a year to 2032. One year of growth gives ≈$170M + ≈$150M, about $0.3B, in 2026. The chart covers material handling in factories and warehouses. Three market-report firms give $1.3–1.7B for 2026 (below); Grand View’s figure also counts driven tuggers. The chart prints growth rates but not revenue values, so the dollar figures are read from the bars and are approximate.
 
 Other analyst estimates
 SkyQuest
@@ -311,8 +331,9 @@ China dependence
 Medium: low-cost tugger AGVs are mass-made in China, but since July 2026 new foreign mobile robots need FCC Conditional Approval to enter the US. US assembly is an edge.
 
 Links:
-- Verified Market Reports: https://www.verifiedmarketreports.com/product/autonomous-tugger-market/
+- Our calculation from Interact Analysis data: https://interactanalysis.com/fcc-ruling-prompts-lower-mobile-robot-market-forecasts/
 - SkyQuest: https://www.skyquestt.com/report/autonomous-tuggers-market
+- Verified Market Reports: https://www.verifiedmarketreports.com/product/autonomous-tugger-market/
 - Grand View Research: https://www.grandviewresearch.com/industry-analysis/industrial-tugger-market-report
 - Seegrid, May 2026: https://www.seegrid.com/news/seegrid-surpasses-20-million-autonomous-miles/
 - Robotics 24/7: https://www.robotics247.com/article/vecna-robotics-announces-31m-funding-round-to-meet-demand-for-flexible-dock-to-dock-automation
@@ -409,15 +430,15 @@ Rank 5 of 25 by 2026 size
 
 Autonomous Forklifts (Pallet Movers)
 Close
-≈$2.1B
+≈$2.2B
 2026 market
-+10–14%
++7–16%
 growth a year
 Scaling
 stage
 Where the figure comes from
 
-Basis: Our calculation from Interact Analysis data. Interact Analysis forecasts forklifts at about a third of mobile-robot revenue by 2030. We take ≈30% of ≈$7B in 2026. Assumption: the 2030 share is applied to 2026. In November 2026 Interact Analysis cut its revenue forecast (2030 revenue 17% lower, prices falling faster) and has not published a new 2026 figure, so the real 2026 number is probably lower.
+Basis: Our calculation from Interact Analysis data. Interact Analysis’s chart of mobile-robot revenue by product (12 Nov 2026) shows AGV forklifts at ≈$1.26B and AMR forklifts at ≈$0.74B in 2025, growing 7% and 16% a year to 2032. One year of growth gives ≈$1.35B + ≈$0.86B = ≈$2.2B in 2026. The chart prints growth rates but not revenue values, so the dollar figures are read from the bars and are approximate.
 
 Other analyst estimates
 MarketsandMarkets
@@ -464,7 +485,7 @@ China dependence
 Medium: Europe and Japan build the machines, but lidars and electronics are often Chinese.
 
 Links:
-- Our calculation from Interact Analysis data: https://www.robotics247.com/article/report-mobile-robots-market-outpaces-fixed-automation-with-19-annual-growth-to-2030
+- Our calculation from Interact Analysis data: https://interactanalysis.com/fcc-ruling-prompts-lower-mobile-robot-market-forecasts/
 - MarketsandMarkets: https://www.marketsandmarkets.com/PressReleases/autonomous-forklift.asp
 - Grand View Research: https://www.grandviewresearch.com/industry-analysis/autonomous-forklift-market-report
 - Mordor Intelligence: https://www.mordorintelligence.com/industry-reports/autonomous-forklift-market
@@ -483,19 +504,19 @@ Links:
 ### Market details 5
 
 Group B
-Rank 12 of 25 by 2026 size
+Rank 17 of 25 by 2026 size
 
 Mobile Manipulators (AMR + Arm)
 Close
-≈$750M
+≈$200M
 2026 market
-+15–22%
++23%
 growth a year
 First sales
 stage
 Where the figure comes from
 
-Basis: GlobalInfo Research. Counts by producers and shipments (supply/demand), without inflated forecasts. But it covers all mobile manipulators; wheeled humanoids are a subset.
+Basis: Our calculation from Interact Analysis data. Interact Analysis’s chart of mobile-robot revenue by product (12 Nov 2026) shows arms on mobile robots (“AMR + Arm”) at ≈$170M in 2025, growing 23% a year to 2032. One year of growth gives about $0.2B in 2026. The chart covers material handling in factories and warehouses; firms that count every mobile manipulator give $0.6–2.3B (below). The chart prints growth rates but not revenue values, so the dollar figure is read from the bars and is approximate.
 
 Other analyst estimates
 MarketsandMarkets
@@ -548,11 +569,12 @@ China dependence
 High: same as humanoids.
 
 Links:
-- GlobalInfo Research: https://www.marketresearch.com/GlobalInfoResearch-v4117/Global-Mobile-Manipulators-Supply-Demand-43311920
+- Our calculation from Interact Analysis data: https://interactanalysis.com/fcc-ruling-prompts-lower-mobile-robot-market-forecasts/
 - MarketsandMarkets: https://www.marketsandmarkets.com/Market-Reports/mobile-manipulator-market-167435958.html
 - Stratistics MRC: https://www.giiresearch.com/report/smrc2178964-mobile-manipulator-robots-market-forecasts-global.html
 - Future Market Insights: https://www.futuremarketinsights.com/reports/collaborative-mobile-manipulator-robots-market
 - Global Market Insights: https://www.giiresearch.com/report/gmi2198938-autonomous-mobile-manipulator-robots-market.html
+- GlobalInfo Research: https://www.marketresearch.com/GlobalInfoResearch-v4117/Global-Mobile-Manipulators-Supply-Demand-43311920
 - Galbot: https://www.galbot.com/
 - AgiBot: https://www.agibot.com/
 - UBTech: https://x.com/UBTECHRobotics
@@ -1094,7 +1116,7 @@ Links:
 
 ### Market details 12
 
-Rank 10 of 25 by 2026 size
+Rank 9 of 25 by 2026 size
 
 Construction Robots
 Close
@@ -1181,7 +1203,7 @@ Links:
 
 ### Market details 13
 
-Rank 11 of 25 by 2026 size
+Rank 10 of 25 by 2026 size
 
 Quadruped Robots
 Close
@@ -1279,7 +1301,7 @@ Links:
 
 ### Market details 14
 
-Rank 13 of 25 by 2026 size
+Rank 11 of 25 by 2026 size
 
 Exoskeletons
 Close
@@ -1362,7 +1384,7 @@ Links:
 
 ### Market details 15
 
-Rank 14 of 25 by 2026 size
+Rank 12 of 25 by 2026 size
 
 Robotaxis
 Close
@@ -1461,7 +1483,7 @@ Links:
 
 ### Market details 16
 
-Rank 15 of 25 by 2026 size
+Rank 13 of 25 by 2026 size
 
 Hospital Logistics Robots
 Close
@@ -1554,7 +1576,7 @@ Links:
 
 ### Market details 17
 
-Rank 16 of 25 by 2026 size
+Rank 14 of 25 by 2026 size
 
 Self-Driving Labs (SDLs)
 Close
@@ -1624,7 +1646,7 @@ Links:
 
 ### Market details 18
 
-Rank 17 of 25 by 2026 size
+Rank 15 of 25 by 2026 size
 
 Dexterous Robotic Hands
 Close
@@ -4751,9 +4773,10 @@ Company websites were checked: each link goes to the company's official site.
 Investor names link to each firm’s official website, confirmed on 14 December 2026. Names without a confirmed website stay as plain text.
 Facts on the tabs added on 15 December 2026 were read that day on the maker’s, organiser’s or publisher’s own page; add-on lines were matched to their sources on 14–15 December 2026.
 On 15 December 2026 every source link was opened in a browser; links that no longer opened were replaced with a working source, or the fact was removed.
+On 15 December 2026 four market sizes (AMRs, forklifts, tuggers, mobile manipulators) were recalculated from Interact Analysis’s product chart of 12 November 2026. The chart prints no revenue values, so they were measured from the bars of the chart image.
 How market sizes on the “Markets” tab were calculated
 
-Market size is expected 2026 revenue in US dollars from the most reliable source for the niche. Order of choice: 1) leading companies' filings; 2) analysts who count actual shipments (IDC, Interact Analysis, Counterpoint); 3) standard reports with the narrowest, most precise market definition. Growth is the forecast compound annual growth rate (CAGR). Data checked on 14 December 2026: every link opened, every figure matched against the source it points to.
+Market size is expected 2026 revenue in US dollars from the most reliable source for the niche. Order of choice: 1) leading companies' filings; 2) analysts who count actual shipments (IDC, Interact Analysis, Counterpoint); 3) standard reports with the narrowest, most precise market definition. Growth is the forecast compound annual growth rate (CAGR) unless the card says otherwise: a few cards show a multiple over one year, growth in units or one company’s ARR. Data checked on 14 December 2026: every link opened, every figure matched against the source it points to.
 
 Market size sources
 Military Robots & Drones: Mordor Intelligence
@@ -4765,14 +4788,14 @@ General-Purpose Humanoids: IDC
 AI Robotic Palletizers: Interact Analysis
 Collaborative Robots (Cobots): Interact Analysis
 Construction Robots: Fortune Business Insights and Roots Analysis
-Autonomous Tuggers (Cart-Towing Robots): Verified Market Reports
+Autonomous Tuggers (Cart-Towing Robots): Our calculation from Interact Analysis data
 Quadruped Robots: Estimate from IDC
-Mobile Manipulators (AMR + Arm): GlobalInfo Research
 Exoskeletons: Grand View Research
 Robotaxis: Estimate from Waymo and Chinese operators
 Hospital Logistics Robots: LP Information
 Self-Driving Labs (SDLs): Strategic Revenue Insights (est.)
 Dexterous Robotic Hands: Meticulous Research
+Mobile Manipulators (AMR + Arm): Our calculation from Interact Analysis data
 Warehouse Humanoids: Estimate from IDC and Counterpoint
 Physical AI Labs: Estimate from Skild AI revenue (est.)
 Robotic Bin Picking: Interact Analysis
@@ -5166,16 +5189,13 @@ AgFunder News, Four Growers agfundernews.com
 Links:
 - Mordor Intelligence: https://www.mordorintelligence.com/industry-reports/military-robot-market
 - Estimate from Intuitive filings: https://www.nasdaq.com/articles/intuitive-reports-strong-preliminary-q4-and-full-year-2025-growth-ahead
-- Our calculation from Interact Analysis data: https://www.controleng.com/mobile-robots-emerge-as-a-mainstream-growth-market-through-2030/
+- Our calculation from Interact Analysis data: https://interactanalysis.com/fcc-ruling-prompts-lower-mobile-robot-market-forecasts/
 - Mordor Intelligence: https://www.mordorintelligence.com/industry-reports/global-autonomous-tractors-market
-- Our calculation from Interact Analysis data: https://www.robotics247.com/article/report-mobile-robots-market-outpaces-fixed-automation-with-19-annual-growth-to-2030
 - IDC: https://www.idc.com/?p=121156
 - Interact Analysis: https://www.mmh.com/article/robotic_picking_market_to_reach_4.6_billion_in_2030/Robotic_Picking
 - Interact Analysis: https://www.automation.com/article/strong-17.3-percent-growth-forecast-collaborative-robot-shipments-2025-30
 - Fortune Business Insights and Roots Analysis: https://www.fortunebusinessinsights.com/construction-robots-market-119871
-- Verified Market Reports: https://www.verifiedmarketreports.com/product/autonomous-tugger-market/
 - Estimate from IDC: https://www.idc.com/?p=120909
-- GlobalInfo Research: https://www.marketresearch.com/GlobalInfoResearch-v4117/Global-Mobile-Manipulators-Supply-Demand-43311920
 - Grand View Research: https://www.grandviewresearch.com/industry-analysis/exoskeleton-market-report
 - Estimate from Waymo and Chinese operators: https://sacra.com/c/waymo/
 - LP Information: https://www.marketresearch.com/LP-Information-Inc-v4134/Global-Hospital-Logistics-Robots-Growth-44929067/
