@@ -1400,7 +1400,7 @@ Sequoia Capital (in Waymo)
 Deals
 Waymo — $16B at a $126B valuation (Feb 2026)
 Wayve (🇬🇧 UK) — $1.2B at an $8.6B valuation (Feb 2026)
-Waabi — $750M + $250M from Uber (Jan 2026)
+Waabi — $750M + about $250M milestone-based from Uber (Jan 2026)
 Competition and risks
 US and China leaders
 Waymo, Zoox, Tesla (🇺🇸 US); Apollo Go, Pony.ai, WeRide (🇨🇳 China)
@@ -1433,7 +1433,7 @@ Links:
 - Sequoia Capital: https://sequoiacap.com/
 - Waymo — $16B at a $126B valuation (Feb 2026): https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round
 - Wayve (🇬🇧 UK) — $1.2B at an $8.6B valuation (Feb 2026): https://tech.eu/2026/02/25/wayve-raises-12b-at-86b-valuation-to-scale-embodied-ai-for-autonomous-driving/
-- Waabi — $750M + $250M from Uber (Jan 2026): https://techcrunch.com/2026/01/28/waabi-raises-1b-and-expands-into-robotaxis-with-uber/
+- Waabi — $750M + about $250M milestone-based from Uber (Jan 2026): https://techcrunch.com/2026/01/28/waabi-raises-1b-and-expands-into-robotaxis-with-uber/
 
 ### Market details 16
 
@@ -2103,7 +2103,7 @@ Khosla Ventures (in Waabi)
 G2 Venture Partners (in Waabi)
 Lightspeed (in Kodiak)
 Deals
-Waabi — $750M + $250M from Uber (Jan 2026)
+Waabi — $750M + about $250M milestone-based from Uber (Jan 2026)
 Aurora — cut 2026 revenue guidance to ≈$9M (Oct 2026)
 Competition and risks
 US and China leaders
@@ -2131,7 +2131,7 @@ Links:
 - Khosla Ventures: https://www.khoslaventures.com/
 - G2 Venture Partners: https://www.g2vp.com/
 - Lightspeed: https://lsvp.com/
-- Waabi — $750M + $250M from Uber (Jan 2026): https://techcrunch.com/2026/01/28/waabi-raises-1b-and-expands-into-robotaxis-with-uber/
+- Waabi — $750M + about $250M milestone-based from Uber (Jan 2026): https://techcrunch.com/2026/01/28/waabi-raises-1b-and-expands-into-robotaxis-with-uber/
 
 ### Market details 25
 
@@ -2208,7 +2208,7 @@ Where robotics money goes
 Rounds, IPOs and acquisitions over 12 months (Dec 2025 – Dec 2026). 51 large or relevant deals, each with a primary source. A sample, not a full register.
 
 Done from public data
-Data as of 14 Dec 2026
+Data as of 15 Dec 2026
 $97.3B
 
 raised by robotics and physical AI companies in 2026 across more than 1,200 deals (Crunchbase, as of 27 Nov)
@@ -2401,7 +2401,7 @@ Valuation not disclosed by the company; ≈$5.3B per TechCrunch	🇺🇸 US	Hum
 2 Feb 2026	Waymo
 Robotaxis; Alphabet remains majority investor	🇺🇸 US	Autonomous vehicles	Late-stage round	$16B	$126B	Dragoneer, DST Global, Sequoia	TechCrunch
 28 Jan 2026	Waabi
-$750M round + $250M from Uber; trucks and robotaxis	🇨🇦 Canada	Autonomous vehicles	Series C + strategic	$1B	—	Uber ($250M) and others	TechCrunch
+$750M Series C + about $250M of milestone-based capital from Uber; trucks and robotaxis	🇨🇦 Canada	Autonomous vehicles	Series C + strategic	$1B	—	Uber ($250M) and others	TechCrunch
 20 Jan 2026	Canvas (technology)
 Drywall-finishing construction robot	🇺🇸 US	Construction & field	Acquisition	—	—	JLG (Oshkosh)	ENR
 15 Jan 2026	Mytra
@@ -3154,21 +3154,16 @@ Autonomous forklifts: who builds them and who sells the technology
 Who ships its own machines, who sells navigation to forklift makers, and who has already been acquired.
 
 Public data collected; the rest needs conversations
-Data as of 14 Dec 2026
+Data as of 15 Dec 2026
 Contacts for this topic
-$3.2–5.9B
+$2.25–5.9B
 
-global autonomous forklift market in 2026: estimates differ almost 2× (Mordor $3.21B; MarketsandMarkets $3.17B; Grand View $5.9B)
+global autonomous forklift market in 2026: estimates differ more than 2× (Mordor $2.25B; MarketsandMarkets $3.17B; Grand View $5.9B)
 
 Mordor Intelligence, MarketsandMarkets, Grand View Research, 2026
-36%
-
-share of pallet trucks in the autonomous forklift market in 2025 — the largest type
-
-Mordor Intelligence, 2025
 ≈1/3
 
-of all mobile-robot revenue comes from forklifts, though they are fewer in units: they cost more
+of mobile-robot revenue is expected to come from forklifts by 2030, though their share of shipments is smaller
 
 Interact Analysis via CFO Dive, Jan 2026
 65% → 75%
@@ -3313,7 +3308,12 @@ Darwin Drones, 19 Mar 2026
 lease of one MiR mobile robot over 48 months through MiR Finance, about €7.99 an hour on one shift
 
 MiR, Feb 2026
-29 companies that sell robots or a whole site on a recurring contract
+$2,190/mo
+
+per robot: Brightpick’s published subscription price, with a three-year minimum term
+
+Brightpick, 2 Jul 2025
+30 companies that sell robots or a whole site on a recurring contract
 
 Main topics first, then other niches, then software. Inside each block: by money raised; listed companies, units of larger groups and companies without a verified figure come last. Figures as published; some include debt.
 
@@ -3390,7 +3390,7 @@ Business Wire
 Group A:
 Mobile Industrial Robots (MiR)	Mobile robots	🇩🇰 Odense, Denmark	Leasing through MiR Finance: robots leased from a third-party lessor for 2–7 years with little or no upfront cost; from €575 a month on a 48-month lease, about €7.99 an hour on one shift; subject to credit approval and country	Part of Teradyne (listed)
 Robotics 24/7, 21 Jun 2026	—	mobile-industrial-robots.com	MiR
-Other niches 11
+Other niches 12
 Company	Niche	HQ	How they sell	Money raised	Latest lead investor	Site	Source
 Formic	Plant robots	🇺🇸 Chicago, IL	One monthly fee for robots, software, maintenance and financing; 100+ US plants; 97% renew	$159.5M
 CB Insights, 14 Dec 2026	Mercato Partners (Oct 2026)	formic.co	Manufacturing.net
@@ -3414,6 +3414,7 @@ Einride	Autonomous trucks	🇸🇪 Stockholm, Sweden	Freight capacity as a serv
 Automotive World
 Element Logic	Storage robots	🇳🇴 Norway	Automation as a Service (Sep 2025): one subscription covers an AutoStore system, software, monitoring, maintenance and upgrades, with no upfront investment; Equinor signed for its Mongstad site (Feb 2026); world’s largest AutoStore partner, 400+ customers	No verified figure	—	elementlogic.net	Element Logic
 Element Logic (Equinor)
+Brightpick	Picking systems	🇺🇸 Austin, TX	Robots as a service: $2,190 per robot a month, varying with installation size and contract length; three-year minimum; upfront fee of $1,000 per robot (minimum $70,000) for design, WMS integration and installation; the monthly fee covers robots, software, 24/7 remote support and servicing	No verified figure	—	brightpick.ai	Brightpick
 Software that runs robots from many makers 6
 Company	Niche	HQ	How they sell	Money raised	Latest lead investor	Site	Source
 SVT Robotics	Fleet software	🇺🇸 Norfolk, VA	Software that connects robots from different makers to warehouse systems; live at 30 DHL Supply Chain sites, 100+ planned within three years	$30.6M
@@ -3432,7 +3433,6 @@ Third Wave Automation: pallet movers; last public note on its RaaS offer is from
 Seegrid: tow tractors and lift trucks; last public note on its RaaS offer is from 2021
 ForwardX Robotics: mobile robots; RaaS announcement is undated
 Verity (Switzerland): inventory drones; contract model not public
-Brightpick: mobile picking robots; contract model not public
 Pickle Robot: truck unloading; contract model not public
 Fox Robotics (Symbotic): pallet movers; contract model not public
 Nomagic (Poland): AI picking arms; its robots-as-a-service model is described only in a 2020 source
@@ -3453,6 +3453,7 @@ Links:
 - Locus Robotics: https://locusrobotics.com/why-locus/robots-as-a-service
 - Darwin Drones: https://www.eyesee-drone.com/communique-de-presse-eyesee-air-darwin-drones-democratise-linventaire-automatise-du-site-isole-au-parc-mondial/
 - MiR: https://mobile-industrial-robots.com/service-support/finance
+- Brightpick: https://brightpick.ai/resources/robots-on-payroll/
 - CB Insights: https://www.cbinsights.com/company/locus-robotics/financials
 - locusrobotics.com: https://locusrobotics.com/
 - Locus Robotics: https://locusrobotics.com/news/locus-robotics-locus-array-launch
@@ -3524,6 +3525,7 @@ Links:
 - elementlogic.net: https://www.elementlogic.net/
 - Element Logic: https://www.elementlogic.net/uk/news/why-own-automation-when-you-can-subscribe-to-it/
 - Element Logic (Equinor): https://www.elementlogic.net/us/?p=4974
+- brightpick.ai: https://brightpick.ai/
 - CB Insights: https://www.cbinsights.com/company/svt-robotics/financials
 - svtrobotics.com: https://www.svtrobotics.com/
 - DHL: https://www.dhl.com/us-en/home/press/press-archive/2026/dhl-supply-chain-accelerates-automation-deployments-with-svt-robotics-softbot-platform.html
@@ -3548,11 +3550,11 @@ Add-on hardware, software, service and subscriptions that robot makers sell toda
 
 Public data collected; the rest needs conversations
 Data as of 15 Dec 2026
-162 lines across 25 markets
+161 lines across 25 markets
 
 Each line is something a maker in that market sells today in addition to the robot, with the page that shows it. The split into five types is ours; the lines are the makers’ own offers.
 
-Hardware add-ons: 31
+Hardware add-ons: 30
 Software and data: 34
 Service and parts: 49
 Subscription and pay-per-use: 39
@@ -3590,16 +3592,15 @@ Software and data
 Service and parts
 Subscription and pay-per-use
 More from one customer
-Autonomous Mobile Robots 19
+Autonomous Mobile Robots 18
 Hardware add-ons
 Top modules: shelves, lifts, hooks, conveyors MiR, Applications and accessories page (read 15 Dec 2026); igus, press release “ReBeLMove Pro: modular robot platform…” (2 Nov 2025)
 Carts and racks MiR, MiR Go top modules page (read 15 Dec 2026)
 Charging stations MiR, Applications and accessories page (read 15 Dec 2026)
-Spare batteries for quick swaps Omron, mobile robot accessories line-up (read 15 Dec 2026); MiR, MiR250 product page (battery swap option) (read 15 Dec 2026)
+Spare batteries for quick swaps MiR, MiR250 product page (battery swap option) (read 15 Dec 2026)
 Fixed stations: pallet racks, conveyor docks MiR, Applications page (MiR Pallet Rack) (read 15 Dec 2026); MiR Go, Automated Motion conveyor dock (read 15 Dec 2026)
 Call buttons Omron, Mobile I/O Box page (read 15 Dec 2026)
 Door, elevator and fire-alarm modules MiR Go, AI Automation fire alarm module (read 15 Dec 2026); MiR Go, RoboConnect elevator interface panel (read 15 Dec 2026); MiR Go, AI door control system (read 15 Dec 2026)
-Side laser sensor kits Omron, mobile robot accessories line-up (read 15 Dec 2026)
 Software and data
 Fleet management software MiR, Software page (read 15 Dec 2026); ABB, AMR Studio Suite page (read 15 Dec 2026)
 Paid analytics licence MiR, Software page (read 15 Dec 2026)
@@ -3641,11 +3642,11 @@ Hardware pack and training Darwin Drones, EYESEE Air press release (19 Mar 2026)
 Cold-storage version FreightWaves, Corvus deploys autonomous inventory drones (read 15 Dec 2026)
 Software and data
 Extra counts: cases, empty slots, occupancy Gather AI, drone vision page (read 15 Dec 2026)
-Digital twin of the warehouse Dexory, partners page (read 15 Dec 2026)
+Digital twin of the warehouse (offered by Dexory, whose scanner is a ground robot) Dexory, partners page (read 15 Dec 2026)
 Service and parts
 Set-up: mapping, charging docks, flight paths SAPinsider, Corvus One for Cold Chain (read 15 Dec 2026)
 Warehouse system (WMS) integration SAPinsider, Corvus One for Cold Chain (read 15 Dec 2026)
-24/7 monitoring, hardware swaps, site visits Dexory, company site (read 14 Dec 2026)
+24/7 monitoring, hardware swaps, site visits (offered by Dexory, whose scanner is a ground robot) Dexory, company site (read 14 Dec 2026)
 Subscription and pay-per-use
 Monthly subscription: drones, software, updates New Equipment Digest, Corvus One product note (read 15 Dec 2026); Darwin Drones, EYESEE Air press release (19 Mar 2026)
 Drone numbers that change month by month Darwin Drones, EYESEE Air press release (19 Mar 2026)
@@ -3708,11 +3709,11 @@ Autonomy-ready kits for tillage tools John Deere, autonomy precision upgrade kit
 Software and data
 Yearly software licence John Deere, Precision Essentials licences (3 Feb 2025)
 Positioning-signal (RTK) licence John Deere, Precision Essentials licences (3 Feb 2025)
-Unlimited-use annual licence John Deere, See & Spray across 5 million acres (4 Nov 2025)
+See & Spray unlimited-use annual licence (a precision-farming feature, not tractor autonomy) John Deere, See & Spray across 5 million acres (4 Nov 2025)
 Service and parts
 24/7 remote supervision Business Wire, Carbon AutoTractor launch (31 Mar 2025)
 Subscription and pay-per-use
-Features charged per acre John Deere, See & Spray across 5 million acres (4 Nov 2025)
+See & Spray spot spraying charged per acre (a precision-farming feature, not tractor autonomy) John Deere, See & Spray across 5 million acres (4 Nov 2025)
 General-Purpose Humanoids 3
 Software and data
 Developer edition with software kit (SDK) Unitree, G1 product page (read 15 Dec 2026)
@@ -3869,7 +3870,6 @@ Links:
 - MiR, Applications and accessories page: https://mobile-industrial-robots.com/solutions/mir-accessories
 - igus, press release “ReBeLMove Pro: modular robot platform…”: https://press.igus.eu/rebelmove-pro-modular-robot-platform-for-logistics-assembly-and-handling/
 - MiR, MiR Go top modules page: https://mobile-industrial-robots.com/solutions/mir-applications
-- Omron, mobile robot accessories line-up: https://www.ia.omron.com/products/family/3664/lineup.html
 - MiR, MiR250 product page (battery swap option): https://mobile-industrial-robots.com/products/robots/mir250
 - MiR, Applications page (MiR Pallet Rack): https://mobile-industrial-robots.com/products/applications
 - MiR Go, Automated Motion conveyor dock: https://mobile-industrial-robots.com/products/mir-go/automated-motion-conveyor-dock
@@ -4326,7 +4326,7 @@ Europe
 Asia
 Other
 
-Showing 142
+Showing 143
 
 Main topics 105
 Company	Topic	What it does	Site	Source of fact
@@ -4435,7 +4435,7 @@ RARUK Automation	Integrators	UK robotics and automation company; distributor of 
 JUGARD+KÜNSTNER	Integrators	Automation supplier that sells robots from several makers	jk.de	jk.de
 Reeco Automation	Integrators	UK supplier of robot palletising, autonomous mobile robots and end-of-line automation (addresses in Newtown, Powys and Bradford)	reeco.co.uk	reeco.co.uk
 Unchained Robotics	Integrators	Online seller of robots, grippers, cameras and software from many makers; also makes its own palletizer	unchainedrobotics.de	unchainedrobotics.de
-Other 37
+Other 38
 Company	Topic	What it does	Site	Source of fact
 GXO Logistics	Buyers	Agility Digit humanoids	gxo.com	mmh.com
 Schaeffler	Buyers	Agility Digit humanoids at its South Carolina plant; binding deal with UK’s Humanoid for 1,000+ wheeled humanoids by 2032, first at two German sites from Dec 2026	schaeffler.com	deeplearning.ai
@@ -4474,6 +4474,7 @@ Element Logic	Site contracts	Automation as a Service (Sep 2025): one subscriptio
 SYNAOS	Site contracts	Cloud platform that runs AMRs, AGVs and manual forklifts from 80+ makers through the VDA 5050 standard; Volkswagen Commercial Vehicles runs 125+ robots from two makers on it in Hannover (Oct 2026)	synaos.com	aws.amazon.com
 Idealworks	Site contracts	Idealworks OS runs its own iw.hub robots together with other makers’ AMRs and older AGVs through VDA 5050; 1,700+ robots orchestrated worldwide	idealworks.com	idealworks.com
 Meili Robots	Site contracts	Fleet management software for robots of any brand (Meili FMS); since Apr 2025 also sold as a code licence that customers run on their own servers	meilirobots.com	robotics247.com
+Brightpick	Site contracts	Robots as a service: $2,190 per robot a month, varying with installation size and contract length; three-year minimum; upfront fee of $1,000 per robot (minimum $70,000) for design, WMS integration and installation; the monthly fee covers robots, software, 24/7 remote support and servicing	brightpick.ai	brightpick.ai
 
 Links:
 - dhl.com: https://www.dhl.com/
@@ -4697,6 +4698,8 @@ Links:
 - idealworks.com: https://www.idealworks.com/en/scale/single-site-rollout
 - meilirobots.com: https://www.meilirobots.com/
 - robotics247.com: https://www.robotics247.com/article/meili-robots-launches-code-license-for-fleet-management-system
+- brightpick.ai: https://brightpick.ai/
+- brightpick.ai: https://brightpick.ai/resources/robots-on-payroll/
 
 ## Method
 
@@ -4754,7 +4757,7 @@ AI Welding Robots: Estimate from Path Robotics
 Inventory Drones (Warehouse Stock Counting): Intel Market Research
 Autonomous Trucks (L4): Estimate from Aurora filings
 Robotic Fruit Harvesters: LP Information
-All sources for the research tabs: 381 sources
+All sources for the research tabs: 380 sources
 Material Handling 24/7 materialhandling247.com
 GeekWire geekwire.com
 SiliconANGLE siliconangle.com
@@ -4910,6 +4913,7 @@ Geek+ geekplus.com
 Locus Robotics locusrobotics.com
 Darwin Drones eyesee-drone.com
 MiR mobile-industrial-robots.com
+Brightpick brightpick.ai
 Locus Robotics locusrobotics.com
 CB Insights cbinsights.com
 Vecna Robotics vecnarobotics.com
@@ -5038,7 +5042,6 @@ Corvus Robotics corvus-robotics.com
 Asylon Robotics asylonrobotics.com
 MiR, Applications and accessories page mobile-industrial-robots.com
 MiR, MiR Go top modules page mobile-industrial-robots.com
-Omron, mobile robot accessories line-up ia.omron.com
 MiR, MiR250 product page (battery swap option) mobile-industrial-robots.com
 MiR, Applications page (MiR Pallet Rack) mobile-industrial-robots.com
 MiR Go, Automated Motion conveyor dock mobile-industrial-robots.com
@@ -5120,7 +5123,6 @@ Linkerbot at CES 2026 roboticstomorrow.com
 Shadow Robot, telerobots page (consultancy) shadowrobot.com
 The Next Web, interview with Skild AI’s Abhinav Gupta thenextweb.com
 Brightpick, solution and pricing page brightpick.ai
-Brightpick, Robots-as-a-Service pricing brightpick.ai
 Carbon Robotics, LaserWeeder page carbonrobotics.com
 AgFunder News, Carbon Robotics interview agfundernews.com
 Carbon Robotics, Carbon AI page carbonrobotics.com
@@ -5318,6 +5320,7 @@ Links:
 - Locus Robotics: https://locusrobotics.com/why-locus/robots-as-a-service
 - Darwin Drones: https://www.eyesee-drone.com/communique-de-presse-eyesee-air-darwin-drones-democratise-linventaire-automatise-du-site-isole-au-parc-mondial/
 - MiR: https://mobile-industrial-robots.com/service-support/finance
+- Brightpick: https://brightpick.ai/resources/robots-on-payroll/
 - Locus Robotics: https://locusrobotics.com/news/locus-robotics-locus-array-launch
 - CB Insights: https://www.cbinsights.com/company/locus-robotics/financials
 - Vecna Robotics: https://www.vecnarobotics.com/the-vecna-system/move-faster-with-raas/
@@ -5446,7 +5449,6 @@ Links:
 - Asylon Robotics: https://www.asylonrobotics.com/
 - MiR, Applications and accessories page: https://mobile-industrial-robots.com/solutions/mir-accessories
 - MiR, MiR Go top modules page: https://mobile-industrial-robots.com/solutions/mir-applications
-- Omron, mobile robot accessories line-up: https://www.ia.omron.com/products/family/3664/lineup.html
 - MiR, MiR250 product page (battery swap option): https://mobile-industrial-robots.com/products/robots/mir250
 - MiR, Applications page (MiR Pallet Rack): https://mobile-industrial-robots.com/products/applications
 - MiR Go, Automated Motion conveyor dock: https://mobile-industrial-robots.com/products/mir-go/automated-motion-conveyor-dock
@@ -5528,7 +5530,6 @@ Links:
 - Shadow Robot, telerobots page (consultancy): https://shadowrobot.com/telerobots
 - The Next Web, interview with Skild AI’s Abhinav Gupta: https://thenextweb.com/news/abhinav-gupta-skild-ai-robot-foundation-model-tnw-podcast
 - Brightpick, solution and pricing page: https://brightpick.ai/solution/
-- Brightpick, Robots-as-a-Service pricing: https://brightpick.ai/resources/robots-on-payroll/
 - Carbon Robotics, LaserWeeder page: https://carbonrobotics.com/laserweeder
 - AgFunder News, Carbon Robotics interview: https://agfundernews.com/%F0%9F%8E%A5-carbon-robotics-100m-revenue-new-machine-and-a-path-to-ipo
 - Carbon Robotics, Carbon AI page: https://carbonrobotics.com/carbon-ai
