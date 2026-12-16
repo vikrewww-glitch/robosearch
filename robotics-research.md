@@ -1,6 +1,6 @@
 # Robotics Research: text version of the site
 
-Data as of 14 Dec 2026. Site: https://vikrewww-glitch.github.io/robosearch/
+Data as of 15 Dec 2026. Site: https://vikrewww-glitch.github.io/robosearch/
 This file repeats the text of every tab and lists every link, so AI tools can read it. Facts only; no recommendations. Tables are tab-separated.
 
 ## Markets
@@ -136,12 +136,14 @@ Robotic Fruit Harvesters
 
 Rank is by 2026 size, or by growth when sorted that way. Size is expected 2026 revenue. Each market's details show the source and every other analyst estimate. How the figures were chosen: Method.
 
+
 ### Market details 1
 
 Group A
 Rank 3 of 25 by 2026 size
 
 Autonomous Mobile Robots (AMRs)
+Close
 ≈$4.9B
 2026 market
 +14–19%
@@ -227,6 +229,7 @@ Group A
 Rank 9 of 25 by 2026 size
 
 Autonomous Tuggers (Cart-Towing Robots)
+Close
 ≈$1.35B
 2026 market
 +6–16%
@@ -306,6 +309,7 @@ Group A
 Rank 25 of 25 by 2026 size
 
 Inventory Drones (Warehouse Stock Counting)
+Close
 ≈$37M
 2026 market
 +18%
@@ -380,6 +384,7 @@ Group B
 Rank 5 of 25 by 2026 size
 
 Autonomous Forklifts (Pallet Movers)
+Close
 ≈$2.1B
 2026 market
 +10–14%
@@ -457,6 +462,7 @@ Group B
 Rank 12 of 25 by 2026 size
 
 Mobile Manipulators (AMR + Arm)
+Close
 ≈$750M
 2026 market
 +15–22%
@@ -539,6 +545,7 @@ Links:
 Rank 1 of 25 by 2026 size
 
 Military Robots & Drones
+Close
 ≈$25.5B
 2026 market
 +8–25%
@@ -629,6 +636,7 @@ Links:
 Rank 2 of 25 by 2026 size
 
 Surgical Robots
+Close
 ≈$13B
 2026 market
 +9–21%
@@ -722,6 +730,7 @@ Links:
 Rank 4 of 25 by 2026 size
 
 Autonomous Tractors
+Close
 ≈$2.6B
 2026 market
 +18–20%
@@ -803,6 +812,7 @@ Links:
 Rank 6 of 25 by 2026 size
 
 General-Purpose Humanoids
+Close
 ≈$1.6B
 2026 market
 ×3.6 / yr
@@ -896,6 +906,7 @@ Links:
 Rank 7 of 25 by 2026 size
 
 AI Robotic Palletizers
+Close
 ≈$1.6B
 2026 market
 ≈+13%
@@ -970,6 +981,7 @@ Links:
 Rank 8 of 25 by 2026 size
 
 Collaborative Robots (Cobots)
+Close
 ≈$1.35B
 2026 market
 ≈+14%
@@ -1046,7 +1058,7 @@ Links:
 - Market Glass: https://www.marketresearch.com/Market-Glass-Inc-v1039/Collaborative-Robots-44879515/
 - Universal Robots: https://x.com/Universal_Robot
 - Fanuc: https://www.fanuc.co.jp/en/
-- JAKA: https://www.jakarobotics.com/
+- JAKA: https://www.jaka.com/en
 - AUBO: https://www.aubo-robotics.cn/index.html
 - Elite: https://www.eliterobots.com/
 - Dobot: https://www.dobot-robots.com/
@@ -1061,6 +1073,7 @@ Links:
 Rank 10 of 25 by 2026 size
 
 Construction Robots
+Close
 ≈$1.3B
 2026 market
 +15–18%
@@ -1133,7 +1146,6 @@ Links:
 - MarkWide Research: https://markwideresearch.com/global-construction-robot-market
 - Research Nester: https://www.researchnester.com/reports/construction-robots-market/5225
 - Dusty Robotics: https://www.dustyrobotics.com/
-- Canvas: https://www.canvas.build/
 - JLG: https://www.jlg.com/
 - FBR: https://www.fbr.com.au/
 - Scale Venture Partners: https://www.scalevp.com/
@@ -1148,6 +1160,7 @@ Links:
 Rank 11 of 25 by 2026 size
 
 Quadruped Robots
+Close
 ≈$900M
 2026 market
 shipments ×2 in a year
@@ -1245,6 +1258,7 @@ Links:
 Rank 13 of 25 by 2026 size
 
 Exoskeletons
+Close
 ≈$690M
 2026 market
 +14–19%
@@ -1327,6 +1341,7 @@ Links:
 Rank 14 of 25 by 2026 size
 
 Robotaxis
+Close
 ≈$650M
 2026 market
 +50–99%
@@ -1425,6 +1440,7 @@ Links:
 Rank 15 of 25 by 2026 size
 
 Hospital Logistics Robots
+Close
 ≈$550M
 2026 market
 ≈+8%
@@ -1517,6 +1533,7 @@ Links:
 Rank 16 of 25 by 2026 size
 
 Self-Driving Labs (SDLs)
+Close
 ≈$480M
 2026 market
 +19–25%
@@ -1586,6 +1603,7 @@ Links:
 Rank 17 of 25 by 2026 size
 
 Dexterous Robotic Hands
+Close
 ≈$330M
 2026 market
 ×2.7 / yr
@@ -1662,7 +1680,6 @@ Links:
 - Shadow: https://www.shadowrobot.com/
 - HongShan: https://www.hongshan.com/
 - Ant Group: https://www.antgroup.com/
-- CDH Investments: https://www.cdhfund.com/en/
 - Linkerbot — ≈RMB1.5B Series B (Feb 2026) and B+ at $3B (Apr 2026); seeking $6B: https://thenextweb.com/news/linkerbot-china-robot-hand-6-billion-valuation
 - MOFCOM–GAC Announcement No. 63: https://xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html
 
@@ -1671,6 +1688,7 @@ Links:
 Rank 18 of 25 by 2026 size
 
 Warehouse Humanoids
+Close
 ≈$200M
 2026 market
 no market yet
@@ -1743,6 +1761,7 @@ Links:
 Rank 19 of 25 by 2026 size
 
 Physical AI Labs
+Close
 ≈$200M
 2026 market
 +40%
@@ -1816,6 +1835,7 @@ Links:
 Rank 20 of 25 by 2026 size
 
 Robotic Bin Picking
+Close
 ≈$170M
 2026 market
 +36%
@@ -1885,6 +1905,7 @@ Links:
 Rank 21 of 25 by 2026 size
 
 Laser Weeding Robots
+Close
 ≈$150M
 2026 market
 +20–25%
@@ -1956,7 +1977,7 @@ Links:
 - GlobalInfo Research: https://pdf.marketpublishers.com/globalinfo/global-laser-weeding-robot-gir.pdf
 - Carbon Robotics: https://carbonrobotics.com/
 - BOND: https://www.bondcap.com/
-- NVentures: https://www.nvidia.com/en-us/about-nvidia/nventures/
+- NVentures: https://www.nventures.ai/
 - Anthos Capital: https://anthoscapital.com/
 
 ### Market details 23
@@ -1964,6 +1985,7 @@ Links:
 Rank 22 of 25 by 2026 size
 
 AI Welding Robots
+Close
 ≈$150M
 2026 market
 Path ARR ×17 in 18 months
@@ -2030,6 +2052,7 @@ Links:
 Rank 23 of 25 by 2026 size
 
 Autonomous Trucks (L4)
+Close
 ≈$50M
 2026 market
 ≈+30%
@@ -2115,6 +2138,7 @@ Links:
 Rank 24 of 25 by 2026 size
 
 Robotic Fruit Harvesters
+Close
 ≈$40M
 2026 market
 +13–20%
@@ -2616,6 +2640,9 @@ HHLA TK Estonia	🇪🇪 Estonia (Muuga port, near Tallinn)	Warehouses	Fernride 
 Lidl and EASE Logistics	🇩🇪 Germany (Lidl), 🇺🇸 US (Ohio, EASE)	Warehouses	Einride cab-less autonomous electric trucks in daily freight service (2026)	Robotics & Automation News
 globenewswire.com	—
 Where to meet buyers
+
+More dates, including Europe, are on the Events tab.
+
 Venue	What it is	Source
 ProMat 2027	Largest US supply-chain show; 19–21 April 2027, Chicago. Free registration	source
 Automate 2027 (A3)	North America's largest robotics show; 10–13 May 2027, Las Vegas	source
@@ -2689,6 +2716,319 @@ Links:
 - source: https://sam.gov/opp/e00f6563e0c84a04adc0a36215663e15/view
 - Army Materiel Command (OIB): https://www.army.mil/article/293815/army_accelerates_sweeping_transformation_across_the_organic_industrial_base
 
+## Integrators
+
+Integrators and dealers: who sells and installs other makers’ robots
+
+System integrators, lift-truck dealers and distributors in the US and Europe, with the robot brands each one names, and the sales channels that robot makers describe themselves.
+
+Public data collected; the rest needs conversations
+Data as of 15 Dec 2026
+Contacts for this topic
+16 integrators, dealers and distributors
+
+Brands are those each company names on its own site or in a joint announcement. Companies whose sites name no robot brand were left out.
+
+Region: all
+US
+Europe
+Category: all
+Distributor
+Integration software
+Lift-truck dealer
+Lift-truck dealer with a robotics unit
+Robot dealer and integrator
+Robots as a service
+System integrator
+Warehouse software
+United States 10
+Company	Type	HQ	What it does	Robot brands it names	Scale	Owner or investor	Site	Source
+FORTNA	System integrator	🇺🇸 Atlanta, GA, US	Designs and builds automated distribution centres	AutoStore, Hai Robotics, Geekplus, Jacobi Robotics, OTTO AMRs (Rockwell Automation)	Founded 1946	Thomas H. Lee Partners invested in 2019	fortna.com	fortna.com
+Hy-Tek Intralogistics	System integrator	🇺🇸 US	Warehouse and distribution-centre integrator with a 20,000 sq ft innovation lab near the Cincinnati–Northern Kentucky airport	Locus Robotics, Geek+, Hai Robotics, Exotec, Movu Robotics, Tompkins Robotics	—	—	hy-tek.com	hy-tek.com
+Peak Technologies	System integrator	—	Describes itself as a system integrator of digital supply chain, retail and mobile workforce solutions; partnered with Dexory on 10 Dec 2025 and provides deployment and customer support	Dexory	35+ years	—	peaktech.com	peaktech.com
+Abel Womack	Lift-truck dealer with a robotics unit	🇺🇸 Lawrence, MA, US	Raymond authorised sales and service centre that also sells and integrates robots	Locus Robotics, Geek+, Universal Robots, FANUC, KUKA, Robotiq	100+ years in material handling	—	abelwomack.com	abelwomack.com
+Burwell Material Handling	Lift-truck dealer	🇺🇸 US	Material handling equipment dealer; Gather AI's first dealer partner (Aug 2025), distributing its inventory drones and forklift-camera system across 20 US locations	Gather AI	20 US locations	—	—	businesswire.com
+RobotLAB	Robot dealer and integrator	🇺🇸 Dallas, TX, US	Sells, deploys, trains and services commercial robots through local offices	Cyngn, Pudu, Bear Robotics, Gausium, LG, SoftBank, Keenon, UBTech, Unitree, Vision Aerial	19+ local offices; 16,000+ units deployed; founded 2007	—	robotlab.com	robotlab.com
+Formic	Robots as a service	🇺🇸 Chicago, IL, US	Installs and runs robots in US factories for one monthly fee covering robot, software, maintenance and financing	—	100+ US plants; 97% of customers renew	—	formic.co	manufacturing.net
+C5MI	System integrator	—	SAP partner providing supply chain and IT operations solutions for federal and commercial clients; its SAP deployment for the Defense Logistics Agency is live at 113 sites	KINEXON (AMR and AGV fleet software), Dexory	—	—	c5mi.com	c5mi.com
+SVT Robotics	Integration software	🇺🇸 Norfolk, VA, US	SOFTBOT platform connects warehouse robots and systems from different makers to the warehouse software	Locus Robotics, Hai Robotics, 6 River Systems (Ocado), AutoStore, CMC	DHL deployments growing from 30 to 100+ sites	—	svtrobotics.com	svtrobotics.com
+Infios (formerly Körber Supply Chain Software)	Warehouse software	—	Supply chain software (WMS, TMS, OMS); named by Dexory as a partner	Dexory	5,000+ customers in 70+ countries	—	infios.com	infios.com
+dexory.com
+Europe 6
+Company	Type	HQ	What it does	Robot brands it names	Scale	Owner or investor	Site	Source
+Swisslog	System integrator	🇨🇭 Aarau, Switzerland	Global warehouse automation integrator; integrates AutoStore systems alongside its own technology	AutoStore	3,000+ employees at 30+ locations; 2,500+ projects	Part of the KUKA Group	swisslog.com	swisslog.com
+Element Logic	System integrator	🇳🇴 Norway	Warehouse automation and intralogistics provider, founded in 1985 in Norway; builds AutoStore systems; Ranpak is its strategic global packaging partner	AutoStore, Ranpak	—	—	elementlogic.net	elementlogic.net
+RARUK Automation	Distributor	🇬🇧 Shefford, UK	UK robotics and automation company; distributor of Universal Robots and MiR mobile robots	MiR, Universal Robots	—	Division of RARUK Holdings	rarukautomation.com	rarukautomation.com
+JUGARD+KÜNSTNER	Distributor	🇩🇪 Germany	Automation supplier that sells robots from several makers	MiR, Universal Robots, Pudu	—	—	jk.de	jk.de
+Reeco Automation	System integrator	🇬🇧 UK	UK supplier of robot palletising, autonomous mobile robots and end-of-line automation (addresses in Newtown, Powys and Bradford)	OMRON (AMRs), Agibot, Keenon, Unitree	—	—	reeco.co.uk	reeco.co.uk
+Unchained Robotics	Distributor	🇩🇪 Germany	Online seller of robots, grippers, cameras and software from many makers; also makes its own palletizer	Universal Robots, FANUC, ABB, KUKA, Yaskawa, Kawasaki, Doosan, Neura Robotics	—	—	unchainedrobotics.de	unchainedrobotics.de
+How robot makers reach customers
+
+The sales channel as each maker describes it.
+
+Maker	Channel	Source
+MiR	Sells through certified system integrators and distributors; represented in over 60 countries	mobile-industrial-robots.com
+Dexory	Sold by subscription with no upfront capital cost (hardware, support, updates and maintenance for one price); also offered through partners	dexory.com
+wheel.me	Recruits resellers and sales partners (margins, deal registration, co-marketing) and also offers demos with its own sales team	wheel.me
+Gather AI	First dealer partner is Burwell Material Handling (Aug 2025, 20 US locations); its forklift-camera system launched in Mar 2025 with Noblelift and Slamcore as first deployment partners; in 2026 Gather AI became the first third-party app on NobleLift's NobleOne forklift platform	businesswire.com
+gather.ai
+Hyster (Hyster-Yale)	Hyster Atlas automated tow tractor: monthly rental through Hyster dealers (launched Sep 2025)	hyster.com
+igus	ReBeLMove Pro is sold direct from igus' online shop	igus.de
+Cyngn	DriveMod Tugger is among the robots sold and serviced by dealer RobotLAB (19+ US offices)	robotlab.com
+What public data does not show
+Dealer margins and reseller terms are not published.
+No maker publishes what share of its sales goes through partners.
+Most integrators publish no revenue or headcount; owners are named only where a company states them.
+
+Links:
+- fortna.com: https://www.fortna.com/
+- fortna.com: https://www.fortna.com/about/
+- hy-tek.com: https://www.hy-tek.com/
+- peaktech.com: https://www.peaktech.com/
+- peaktech.com: https://www.peaktech.com/press-releases/peak-technologies-announces-strategic-partnership-with-dexory-to-enhance-ai-driven-warehouse-automation/
+- abelwomack.com: https://www.abelwomack.com/
+- abelwomack.com: https://www.abelwomack.com/robotics/
+- businesswire.com: https://www.businesswire.com/news/home/20250818649891/en/Gather-AI-Announces-First-Dealer-Network-Partnership-with-Burwell-Material-Handling
+- robotlab.com: https://www.robotlab.com/
+- formic.co: https://formic.co/
+- manufacturing.net: https://www.manufacturing.net/automation/news/22977055/formic-raises-50-million-to-scale-physical-ai-across-us-manufacturing
+- c5mi.com: https://www.c5mi.com/
+- svtrobotics.com: https://www.svtrobotics.com/
+- infios.com: https://www.infios.com/
+- dexory.com: https://www.dexory.com/partners
+- swisslog.com: https://www.swisslog.com/
+- swisslog.com: https://www.swisslog.com/en-us/about-swisslog
+- elementlogic.net: https://www.elementlogic.net/
+- rarukautomation.com: https://www.rarukautomation.com/
+- jk.de: https://jk.de/
+- reeco.co.uk: https://www.reeco.co.uk/
+- unchainedrobotics.de: https://unchainedrobotics.de/en/
+- mobile-industrial-robots.com: https://mobile-industrial-robots.com/distributors
+- wheel.me: https://www.wheel.me/partners
+- businesswire.com: https://www.businesswire.com/news/home/20250317539072/en/Gather-AI-Launches-MHE-Vision-AI-Powered-Cameras-on-Material-Handling-Equipment-to-Increase-Warehouse-Throughput
+- gather.ai: https://gather.ai/news-and-insights/modex-2026-what-the-floor-confirmed
+- hyster.com: https://www.hyster.com/en-us/north-america/why-hyster/press-releases/2025/hyster-launches-revolutionary-new-lift-truck-automation-solution/
+- igus.de: https://www.igus.de/robolink/aufbau-fuer-agv
+
+## Events
+
+Events: where buyers and partners meet
+
+Trade shows and conferences in the US and Europe for 2027 and 2028. Dates and cities come from the organisers’ own sites.
+
+Done from public data
+Data as of 15 Dec 2026
+27 trade shows and conferences, by date
+
+Each date and city was read on the organiser’s site on 15 December 2026. Entry points to US defense buyers (DIU, SAM.gov, Army Materiel Command) are on the Depots tab.
+
+Region: all
+US
+Europe
+Category: all
+Defense and security
+Drones and autonomous systems
+Manufacturing
+Robotics and automation
+Warehouse and factory logistics
+Event	Dates	City	Topic	What it is	Size, as the organiser states it	Organiser	Source
+CES 2027	6–9 Jan 2027	🇺🇸 Las Vegas, NV, US	Robotics and automation	Technology show; Robotics is a named category	—	Consumer Technology Association	ces.tech
+A3 Business Forum 2027	18–20 Jan 2027	🇺🇸 Orlando, FL, US	Robotics and automation	Automation industry networking event with market statistics and trends	—	A3 (Association for Advancing Automation)	automate.org
+Manifest Vegas 2027	8–10 Feb 2027	🇺🇸 Las Vegas, NV, US	Warehouse and factory logistics	Conference and expo on supply chain and logistics technology; executives, entrepreneurs and investors attend	Organiser lists 8,500+ attendees, 2,000+ shippers, 1,500+ startups and investors	Manifest (Hyve Group)	manife.st
+Enforce Tac 2027	1–3 Mar 2027	🇩🇪 Nuremberg, Germany	Defense and security	Trade fair for security and defence technology; admission limited to authorities, armed forces and related industry	2026 edition: 1,400+ exhibitors from 45 countries, about 26,500 visitors	NürnbergMesse	enforcetac.com
+NVIDIA GTC 2027	15–18 Mar 2027	🇺🇸 San Jose, CA, US	Robotics and automation	AI developer conference; Physical AI and Robotics is a named key theme for 2027	—	NVIDIA	nvidia.com
+LogiMAT 2027	16–18 Mar 2027	🇩🇪 Stuttgart, Germany	Warehouse and factory logistics	Trade fair for intralogistics solutions and process management	—	EUROEXPO	logimat-messe.de
+XPONENTIAL Europe 2027	16–18 Mar 2027	🇩🇪 Düsseldorf, Germany	Drones and autonomous systems	Trade fair for robotics, drones and autonomous systems for air, land, water and space; counter-UAS is a new focus for 2027	2026 edition: 360 exhibitors from 43 countries	Messe Düsseldorf	xponential-europe.com
+IntraLogisteX 2027	17–18 Mar 2027	🇬🇧 Birmingham, UK	Warehouse and factory logistics	Exhibition for warehousing, automation, robotics and materials handling, aimed at end-user logistics professionals	Organiser lists 250+ exhibitors and 10,000+ pre-qualified buyers	Akabo Media	intralogistex.co.uk
+SITL 2027	23–25 Mar 2027	🇫🇷 Paris, France	Warehouse and factory logistics	Transport and logistics show: carriers, shippers, providers and public authorities	Organiser lists 27,000+ attendees and 580 exhibitors	RX	sitl.eu
+Sea-Air-Space 2027	4–7 Apr 2027	🇺🇸 National Harbor, MD, US	Defense and security	Maritime exposition: government officials, sea service leaders, naval delegations and industry	—	Navy League of the United States	seaairspace.org
+HANNOVER MESSE 2027	5–8 Apr 2027	🇩🇪 Hannover, Germany	Manufacturing	Industrial trade fair; Smart Manufacturing & Automation is a named exhibition area	—	Deutsche Messe	hannovermesse.de
+ISC West 2027	5–9 Apr 2027	🇺🇸 Las Vegas, NV, US	Defense and security	Security industry show: physical and digital security, access control, AI, public safety	2026 edition: 29,000+ security professionals, 750+ exhibiting brands	RX	iscevents.com
+ProMat 2027	19–21 Apr 2027	🇺🇸 Chicago, IL, US	Warehouse and factory logistics	Material handling, logistics and supply chain show (runs in odd years)	Organiser cites 1,250+ exhibits and 200 educational sessions	MHI	promatshow.com
+transport logistic 2027	26–29 Apr 2027	🇩🇪 Munich, Germany	Warehouse and factory logistics	Trade fair for logistics, mobility, IT and supply chain management	2025 edition: 2,719 exhibitors from 73 countries and regions, 77,000 visitors	Messe München	transportlogistic.de
+Gartner Supply Chain Symposium/Xpo 2027	3–5 May 2027	🇺🇸 Orlando, FL, US	Warehouse and factory logistics	Conference for chief supply chain officers and supply chain executives	—	Gartner	gartner.com
+Automate 2027	10–13 May 2027	🇺🇸 Las Vegas, NV, US	Robotics and automation	Robotics, AI and automation show across manufacturing, logistics, healthcare and energy	—	A3 (Association for Advancing Automation)	automateshow.com
+XPONENTIAL 2027	17–20 May 2027 (exhibits 18–20 May)	🇺🇸 Miami Beach, FL, US	Drones and autonomous systems	Exhibition and conference on autonomy across air, ground and maritime, including defense and policy	—	AUVSI	xponential.org
+automatica 2027	22–25 Jun 2027	🇩🇪 Munich, Germany	Robotics and automation	Trade fair for robotics and automation, with a focus on Physical AI: assembly and handling, industrial and service robotics, machine vision, software	—	Messe München	automatica-munich.com
+MSPO 2027	31 Aug – 3 Sep 2027	🇵🇱 Kielce, Poland	Defense and security	International Defence Industry Exhibition	2026 edition: 1,209 exhibitors from 43 countries, 45,000 visitors	Targi Kielce	targikielce.pl
+DSEI UK 2027	7–10 Sep 2027	🇬🇧 London, UK	Defense and security	Defence exhibition covering land, naval, aerospace, space, technology and manufacturing	2025 edition: 45,000+ attendees, 1,700+ exhibiting companies	Clarion Defence & Security	dsei.co.uk
+Commercial UAV Expo 2027	7–9 Sep 2027	🇺🇸 Las Vegas, NV, US	Drones and autonomous systems	Exhibition and conference on commercial drone technology, including public safety	—	Diversified Communications	expouav.com
+IMHX 2027	14–16 Sep 2027	🇬🇧 Birmingham, UK	Warehouse and factory logistics	Supply chain and intralogistics exhibition with automation and product demonstrations	—	Informa Markets and UKMHA	imhx.net
+GSX 2027	20–22 Sep 2027	🇺🇸 Orlando, FL, US	Defense and security	Global Security Exchange: exhibition and education for security professionals	Organiser lists 16,000+ security professionals and 500+ exhibitors	ASIS International	gsx.org
+AUSA Annual Meeting 2027	Oct 2027	🇺🇸 Washington, DC, US	Defense and security	US Army association meeting and exposition; AUSA calls it the largest annual land warfare exposition in North America. AUSA's own pages give two sets of days for 2027 (11–13 Oct and 13–15 Oct)	—	Association of the United States Army	ausa.org
+ausa.org
+Milipol Paris 2027	16–19 Nov 2027	🇫🇷 Paris, France	Defense and security	Homeland security and safety event, held every two years	2025 edition: 1,171 exhibitors, 32,035 visitors	Comexposium	milipol.com
+SPS 2027	23–25 Nov 2027	🇩🇪 Nuremberg, Germany	Manufacturing	Smart Production Solutions: trade fair for industrial automation	Organiser cites about 1,200 exhibitors	Mesago Messe Frankfurt	sps.mesago.com
+MODEX 2028	3–5 Apr 2028	🇺🇸 Atlanta, GA, US	Warehouse and factory logistics	Supply chain trade show (runs in even years; ProMat runs in odd years)	—	—	modexshow.com
+What public data does not show
+Organisers do not publish how many visitors are buyers of robots.
+Several events had no 2027 date on their sites on 15 December 2026 and are not listed: Robotics Summit & Expo (Boston and West), Humanoids Summit, European Robotics Forum, Eurosatory 2028.
+
+Links:
+- ces.tech: https://www.ces.tech/
+- automate.org: https://www.automate.org/events/business-forum/agenda
+- manife.st: https://manife.st/
+- enforcetac.com: https://www.enforcetac.com/en
+- nvidia.com: https://www.nvidia.com/gtc/
+- logimat-messe.de: https://www.logimat-messe.de/en
+- xponential-europe.com: https://www.xponential-europe.com/
+- intralogistex.co.uk: https://www.intralogistex.co.uk/
+- sitl.eu: https://www.sitl.eu/en-gb.html
+- seaairspace.org: https://seaairspace.org/
+- hannovermesse.de: https://www.hannovermesse.de/en/
+- iscevents.com: https://www.iscevents.com/isc/en-us.html
+- promatshow.com: https://www.promatshow.com/
+- transportlogistic.de: https://transportlogistic.de/en/
+- gartner.com: https://www.gartner.com/en/conferences/na/supply-chain-us
+- automateshow.com: https://www.automateshow.com/
+- xponential.org: https://xponential.org/
+- automatica-munich.com: https://automatica-munich.com/en/
+- targikielce.pl: https://www.targikielce.pl/en/mspo
+- dsei.co.uk: https://www.dsei.co.uk/
+- expouav.com: https://www.expouav.com/
+- imhx.net: https://www.imhx.net/
+- gsx.org: https://www.gsx.org/
+- ausa.org: https://www.ausa.org/future-annual-meeting-dates
+- ausa.org: https://www.ausa.org/2026-annual-meeting-news
+- milipol.com: https://www.milipol.com/en
+- sps.mesago.com: https://sps.mesago.com/nuernberg/en.html
+- modexshow.com: https://www.modexshow.com/
+
+## Tuggers
+
+Cart-towing robots: who makes them and how they sell
+
+Sixteen makers in Europe and the US: what each robot tows, how it takes a cart, what it costs where a price is public, and how it is sold. Makers’ own figures, not test results.
+
+Public data collected; the rest needs conversations
+Data as of 15 Dec 2026
+Contacts for this topic
+4 of 16
+
+makers publish a price or a monthly rate: igus, MiR, Cobot, and wheel.me through BeeWaTec
+
+calc.
+€38,900
+
+launch price of the igus ReBeLMove Pro, which tows 900 kg
+
+igus press release, 2 Nov 2025
+$5,000
+
+a month: starting fee for Cobot’s Proxie Gen 2
+
+The Robot Report, 22 Jun 2026
+2,500+
+
+Seegrid robots at 200+ customer sites
+
+Seegrid
+16 makers of cart-towing robots
+
+Three groups: compact robots that move one cart at a time, other ways to move a cart, and heavy tow tractors. “Not published” and “Not stated” mean the maker’s own pages give no figure.
+
+Region: all
+US
+Europe
+Category: all
+Compact cart-towing robots (one cart at a time)
+Heavy tow tractors (3 to 20 tonnes)
+Other ways to move a cart
+Compact cart-towing robots (one cart at a time) 6
+Company and robot	HQ	Tows; speed; standards	How it takes a cart and finds its way	Price	How it is sold	Scale and owner	Site	Source
+MiR (Mobile Industrial Robots)
+MiR250 Hook	🇩🇰 Denmark	500 kg. 2.0 m/s; 10 h run time	A hook grips the cart; each cart carries an AprilTag	No list price. MiR advertises a lease from €7.99 per hour, based on €575 a month over 48 months on one 160-hour shift; the robot model is not named	Through certified system integrators and distributors in 60+ countries	MiR revenue $72M in 2024. Owned by Teradyne	mobile-industrial-robots.com	MiR, product page
+MiR Finance
+MiR, distributors page
+The Robot Report, 2025
+igus
+ReBeLMove Pro	🇩🇪 Germany	900 kg with the Hooktrolley add-on; carries 250 kg on its deck. 2.0 m/s; about 8 h	Tows with a hook add-on or carries bins and racks; built-in navigation set up from a web app; VDA 5050	€38,900 at launch (Nov 2025); igus’ German shop lists €39,800 and its US shop “from $56,441”	Direct, from igus’ online shop	Launched Nov 2025	igus.de	igus press release, 2 Nov 2025
+The Robot Report, 8 Dec 2025
+igus factsheet, 04/2025
+igus online shop
+SAFELOG
+S3 tow	🇩🇪 Markt Schwaben, Germany	500 kg. 1.0 m/s loaded; 1.5 h driving loaded; inductive charging, 20 min for 20–80%	Couples to the cart with a lifting bolt; follows a magnetic track with RFID, lidar optional	Not published	Not stated	In business since 1996. Founder-owned	safelog.de	SAFELOG datasheet, 2026
+SAFELOG, company site
+ABB Robotics
+Flexley Tug AMR T702	🇨🇭 Switzerland	Trolleys up to 2,000 kg; tow force 1,600 N	Low-height tugger for wheeled trolleys; AI-powered Visual SLAM navigation; AMR Studio software	Not published	Not stated	—	abb.com	ABB, product page
+Collaborative Robotics (Cobot)
+Proxie Gen 2	🇺🇸 US	Carts up to 680 kg (1,500 lb); lifts 100 kg. Swappable battery	A gripper takes hold of ordinary cart handles; AI vision	From $5,000 a month	Monthly fee	28 robots in use; 154,000+ carts moved (June 2026)	co.bot	The Robot Report, 22 Jun 2026
+Peer Robotics
+Peer 3000	🇺🇸 US and India	Pallets and trolleys up to 1,361 kg (3,000 lb)	Takes trolleys without changes to them (maker’s claim)	Not published	Not stated	Launched Jun 2025; received FCC Conditional Approval on 2 Dec 2026	—	Peer Robotics release, 4 Jun 2025
+FCC notice DA 26-1284, 2 Dec 2026
+Other ways to move a cart 2
+Company and robot	HQ	Tows; speed; standards	How it takes a cart and finds its way	Price	How it is sold	Scale and owner	Site	Source
+wheel.me
+Genius 2	🇳🇴 Norway	Cart load 250 kg on four wheels; the same page also gives 400 kg (BeeWaTec’s figures). 0.8 m/s; 5.5 h (BeeWaTec’s figures)	Robot wheels mounted on an existing cart, which then drives itself	BeeWaTec, which sells wheel.me, lists a four-wheel system at under €19,000, plus €1,000 for the charging station and €540 a year for software	Through resellers and its own sales team	Logos on its site include IKEA, Stellantis and DB Schenker	wheel.me	wheel.me, company site
+wheel.me, partners page
+BeeWaTec, wheel.me page
+Robust.AI
+Carter	🇺🇸 US	Robot cart, 100 kg	The robot is the cart	Not published	Five-year alliance with DHL Supply Chain (Dec 2025)	—	robust.ai	Robust.AI, product page
+Business Wire, 2 Dec 2025
+Heavy tow tractors (3 to 20 tonnes) 8
+Company and robot	HQ	Tows; speed; standards	How it takes a cart and finds its way	Price	How it is sold	Scale and owner	Site	Source
+Seegrid
+Tow Tractor S7	🇺🇸 US	4,536 kg (10,000 lb). 1.8 m/s (4 mph); ANSI/ITSDF B56.5-2019, UL 583	3D computer vision, no floor guides	Not published; lead time 18 weeks	Not stated	2,500+ robots at 200+ customer sites; 22M+ autonomous miles	seegrid.com	Seegrid, product page
+Vecna Robotics
+ATG	🇺🇸 US	4,500 kg (9,920 lb). 2.0 m/s; 8+ h; ISO 13849-1 PL d, ANSI B56.5, R15.08	No floor guides; automatic hitch and charging as add-ons	Not published	As a service: one annual fee for robots, software and upkeep	Raised $31M in Sep 2026	vecnarobotics.com	Vecna tear sheet, Mar 2026
+Robotics 24/7, Sep 2026
+Cyngn
+DriveMod Tugger	🇺🇸 US	5,443 kg (12,000 lb), plus 227 kg on deck. 1.8 m/s (4 mph); up to 12 h	3D lidar, no floor guides	One monthly payment, no purchase	Also sold and serviced by dealer RobotLAB	2025 revenue $219K	cyngn.com	Cyngn, product page
+Cyngn, 2025 results
+RobotLAB
+Hyster-Yale
+Hyster Atlas LO150TR	🇺🇸 US	6,800 kg (15,000 lb). 2.0 m/s (4.5 mph); ISO 3691-4:2020, ANSI B56.5	SLAM, no targets	Monthly rental	Through Hyster dealers	Launched Sep 2025	hyster.com	Hyster technical guide
+Hyster press release, 23 Sep 2025
+Jungheinrich
+EZS 350a	🇩🇪 Germany	5,000 kg	Laser navigation; can also be driven manually	Not published	Not stated	—	jungheinrich.co.uk	Jungheinrich, product page
+KION (Linde Material Handling)
+P-MATIC	🇩🇪 Germany	3,000–5,000 kg. About 2 m/s (8 km/h)	Laser navigation without reflectors	Not published	Not stated	—	linde-mh.com	Linde MH, product page
+Kivnon
+K10	🇪🇸 Spain	5,000 kg. 1.0 m/s	Follows magnetic tape; a retractable pin couples under the cart	Not published	Not stated	Business awarded to UK fund CAP Capital in Feb 2025	kivnon.com	Kivnon, product page
+C de Comunicación, 21 Feb 2025
+MasterMover
+TOW AGV range	🇬🇧 UK	Up to 20,000 kg. 10 h	Natural-feature navigation (BlueBotics) or line following	Not published	Not stated	—	mastermover.com	MasterMover, product page
+What public data does not show
+Twelve of the sixteen makers publish no price or monthly rate.
+Unit counts are public for only a few makers.
+Load, speed and runtime are the makers’ own figures; no independent test results were found.
+
+Links:
+- igus press release: https://press.igus.eu/rebelmove-pro-modular-robot-platform-for-logistics-assembly-and-handling/
+- The Robot Report: https://www.therobotreport.com/cobots-proxie-gen-2-robot-adds-autotasking-mobile-manipulation/
+- Seegrid: https://seegrid.com/autonomous-mobile-robots/tow-tractor-s7-amr/
+- mobile-industrial-robots.com: https://mobile-industrial-robots.com/products/applications/mir250-hook
+- MiR Finance: https://mobile-industrial-robots.com/service-support/finance
+- MiR, distributors page: https://mobile-industrial-robots.com/distributors
+- The Robot Report, 2025: https://www.therobotreport.com/teradyne-robotics-generates-75m-in-q2/
+- igus.de: https://www.igus.de/robolink/aufbau-fuer-agv
+- The Robot Report, 8 Dec 2025: https://www.therobotreport.com/igus-designs-rebelmove-modular-mobile-robot-new-energy-chain/
+- igus factsheet, 04/2025: https://a.storyblok.com/f/298593/x/fda73b502c/en_2025-04_factsheet_rebelmove_pro_gs.pdf
+- safelog.de: https://www.safelog.de/en/
+- SAFELOG datasheet, 2026: https://www.safelog.de/en/wp-content/uploads/sites/2/2026/08/SAFELOG_Datasheet_S3-tow_EN.pdf
+- abb.com: https://www.abb.com/global/en/areas/robotics/products/mobile-robots/flexley-tug/amr-t702
+- co.bot: https://co.bot/
+- Peer Robotics release, 4 Jun 2025: https://www.roboticstomorrow.com/news/2025/06/04/peer-robotics-unveils-peer-3000-its-most-flexible-and-intelligent-collaborative-mobile-robot-to-date/24871/
+- FCC notice DA 26-1284, 2 Dec 2026: https://docs.fcc.gov/public/attachments/DA-26-1284A1.pdf
+- wheel.me: https://www.wheel.me/
+- wheel.me, partners page: https://www.wheel.me/partners
+- BeeWaTec, wheel.me page: https://www.beewatec.com/en/mobile-robots-wheel-me
+- robust.ai: https://www.robust.ai/carter
+- Business Wire, 2 Dec 2025: https://www.businesswire.com/news/home/20251202202650/en
+- vecnarobotics.com: https://www.vecnarobotics.com/
+- Vecna tear sheet, Mar 2026: https://www.vecnarobotics.com/wp-content/uploads/2026/03/Tear-Sheet-ATG.pdf
+- Robotics 24/7, Sep 2026: https://www.robotics247.com/article/vecna-robotics-announces-31m-funding-round-to-meet-demand-for-flexible-dock-to-dock-automation
+- cyngn.com: https://cyngn.com/vehicles/autonomous-tugger
+- Cyngn, 2025 results: https://www.cyngn.com/pr/cyngn-reports-2025-fourth-quarter-and-year-end-financial-results
+- RobotLAB: https://www.robotlab.com/
+- hyster.com: https://www.hyster.com/en-us/north-america/why-hyster/press-releases/2025/hyster-launches-revolutionary-new-lift-truck-automation-solution/
+- Hyster technical guide: https://www.hyster.com/globalassets/coms/hyster/north-america/documents/trucks/tow-tractors/3012het2sp003_e_en-us_automated-tow-tractor-tech-guide.pdf
+- jungheinrich.co.uk: https://jungheinrich.co.uk/automation/mobile-robots/load-towing-indoor/ezs-350a-108418
+- linde-mh.com: https://www.linde-mh.com/en/Products/Automated-Trucks/P-Matic/
+- kivnon.com: https://kivnon.com/en/k10-model
+- C de Comunicación, 21 Feb 2025: https://logistica.cdecomunicacion.es/automatizacion-y-robotica/149081/cap-capital-kivnon-concurso-acreedores
+- mastermover.com: https://www.mastermover.com/automated-guided-vehicles-agv-campaign
+
 ## Mobile arms
 
 Mobile arms: who makes them in the US, which jobs, what they cost
@@ -2696,7 +3036,7 @@ Mobile arms: who makes them in the US, which jobs, what they cost
 A mobile arm is a wheeled base with a robot manipulator. Here: arm makers with US production, ready-made mobile manipulators, jobs and prices.
 
 Public data collected; the rest needs conversations
-Data as of 14 Dec 2026
+Data as of 15 Dec 2026
 Contacts for this topic
 28,984
 
@@ -2738,7 +3078,7 @@ Company	HQ	Payload	US production	Fact	Site	Source
 Standard Bots	🇺🇸 Glen Cove, NY, USA	7–30 kg	Yes: designs and assembles in New York	$200M Series C at $1B valuation (Jun 2026); list price of its base arm $37K (company site)	standardbots.com	therobotreport.com
 Productive Robotics	🇺🇸 Carpinteria, CA, USA	up to 12 kg (OB7 Max 12)	Yes: calls itself an American cobot maker	OB7 line; also Blaze Mobile, a welding cobot that moves to the part	productiverobotics.com	productiverobotics.com
 Universal Robots (Teradyne)	🇩🇰 Denmark; owner Teradyne is US-based	up to 30 kg (UR30)	First US production in Wixom, Michigan, 2026	With MiR sells the MC600 mobile cobot (MiR600 base + UR20/UR30 arm)	universal-robots.com	universal-robots.com
-ABB Robotics	🇨🇭 Switzerland; US HQ in Auburn Hills, Michigan	full range	Not confirmed by a 2025+ source	Sale of ABB Robotics to SoftBank for $5.4B was blocked (Nov 2026)	new.abb.com	robotics247.com
+ABB Robotics	🇨🇭 Switzerland; US HQ in Auburn Hills, Michigan	full range	Not confirmed by a 2025+ source	Sale of ABB Robotics to SoftBank for $5.4B was blocked (Nov 2026)	abb.com	robotics247.com
 Yaskawa Motoman	🇯🇵 Japan; US base in Miamisburg, Ohio	full range	Building its first US robot plant in Franklin, Wisconsin ($180M)	A Yaskawa dual-arm robot on a mobile platform already works at Hirotec America	motoman.com	motoman.com
 KUKA	🇩🇪 Augsburg, Germany (owned by China’s Midea)	full range	Not confirmed by a 2025+ source	KUKA AMP went live at a major North American car plant in Ohio: 285 robots, 60,000+ connected devices (Aug 2026)	kuka.com	automation.com
 NEURA Robotics	🇩🇪 Metzingen, Germany	cobots, mobile robots, humanoids	Not stated	Series C of up to $1.4B (Jun 2026); order book and pipeline above $1B (company figure)	neura-robotics.com	therobotreport.com
@@ -2781,7 +3121,7 @@ Links:
 - productiverobotics.com: https://www.productiverobotics.com/
 - universal-robots.com: https://www.universal-robots.com/
 - universal-robots.com: https://www.universal-robots.com/news-and-media/news-center/new-us-operations-hub-to-open-in-2026/
-- new.abb.com: https://new.abb.com/
+- abb.com: https://www.abb.com/global/en/areas/robotics
 - robotics247.com: https://www.robotics247.com/article/softbanks-proposed-5.4b-acquisition-of-abb-robotics-blocked-by-china/abb_group
 - motoman.com: https://www.motoman.com/
 - motoman.com: https://www.motoman.com/en-us/about/media-center/news/july-2025/yaskawa-america-announces-new-robotics-manufacturi
@@ -2929,222 +3269,6 @@ Links:
 - rockwellautomation.com: https://rockwellautomation.com/en-us/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html
 - businesswire.com: https://www.businesswire.com/news/home/20251204869243/en/BALYO-Favorably-Welcomes-the-Proposed-Public-Tender-Offer-Filed-by-SoftBank-Group
 
-## Drones
-
-Drones and ground robots in factories, depots and warehouses
-
-Three jobs — stock counts, inspection and security. US entry rules, who already operates and with whom.
-
-Public data collected; the rest needs conversations
-Data as of 14 Dec 2026
-Contacts for this topic
-US rules for drones and robots
-22 Dec 2025
-
-FCC added all foreign-produced drones and critical components to the Covered List: new models get no authorization. Exceptions — Blue UAS and products that count as US-made under Buy American; extended to 1 Jan 2028
-
-FCC, 2026
-23
-
-drone and drone-part makers held FCC Conditional Approval by 20 Nov 2026 (71 companies in all: drones, routers, robotics, inverters); each approval is tied to a plan to move production to the US
-
-FCC via DroneXL, Nov 2026
-up to 100%
-
-Section 232 duties on imported drones over 25 kg or with thermal imaging, their docks and critical components — from 3 Sep 2026. Blue UAS and Conditional Approval list get a 180-day delay
-
-White House; Holland & Knight; Greenberg Traurig, Aug 2026
-DCMA
-
-The Blue UAS list (drones cleared for DoD purchase) is run by the Defense Contract Management Agency since 2026; >50 platforms in early 2026
-
-DIU; The Drone Girl, Dec 2025
-420+
-
-storage locations tagged in a DLA pilot: lidar + RFID + AI build a 3D warehouse model (DLA Distribution Corpus Christi, live inventory). The Warehouse Utilization program follows NDAA direction
-
-Defense Logistics Agency, Jan 2026
-Jobs by site type
-Job	Warehouses	Factories	Depots and bases	Source
-Inventory counts	Yes: Corvus, Gather AI, Verity drones; Dexory ground scanner	Yes: Corvus also serves production plants	DLA pilot: lidar + RFID + AI build a 3D model of the warehouse (Jan 2026)	dla.mil
-Structural and equipment inspection	—	Yes: Gecko (energy, manufacturing), Percepto, Voliro, Skydio	Yes: Gecko inspects US Navy ships (contract ceiling $300M)	robotics247.com
-Perimeter security	Yes: Knightscope, Asylon (commercial clients)	Yes	Yes: Air Force contract for Asylon robot-dog perimeter security, Warner Robins (Jan 2026)	highergov.com
-Companies
-Region: all
-US
-Europe
-Other
-Category: all
-Inspection
-Inspection and security
-Inventory drones
-Inventory scanning robots
-Military drones
-Security
-Company	What it does	HQ	US status	Fact	Site	Source
-Corvus Robotics	Inventory drones	🇺🇸 USA	Builds in the US	Designs and builds its drones in Mountain View, California; customers Southern Glazer's, GNC, ASICS, ArmorAll, Dermalogica, MSI Surfaces	corvus-robotics.com	mhi.org
-Gather AI	AI for off-the-shelf drones and forklift cameras	🇺🇸 Pittsburgh, USA	US company	$40M (Feb 2026); bought rival Ware; dealer Burwell	gather.ai	techcrunch.com
-Verity	Inventory drones	🇨🇭 Switzerland	FCC Conditional Approval	About 200 warehouses worldwide; 2026 IERA robotics award (IFR); FCC Conditional Approval for US sales (May 2026)	verity.net	ifr.org
-dronelife.com
-Dexory	Ground scanning robot with a mast	🇬🇧 London; US HQ in Nashville	Foreign company	$165M (Oct 2025, incl. $100M Series C); customers GXO, Maersk, DB Schenker; live in 7 US states	dexory.com	mmh.com
-Gecko Robotics	Wall-climbing robots, drones and sensors for inspection	🇺🇸 Pittsburgh, USA	US company	US Navy and GSA raised the contract ceiling from $71M to $300M (Oct 2026); also the Air Force	geckorobotics.com	robotics247.com
-Skydio	Drones and docks	🇺🇸 USA	On the Blue UAS list	X10, Dock for X10 and indoor R10 added to Blue UAS (Jul 2026)	skydio.com	skydio.com
-Percepto	Drone-in-a-box for inspection and security	🇮🇱 Israel	FCC Conditional Approval	Air Max got FCC Conditional Approval (6 Nov 2026)	percepto.com	fcc.gov
-Asylon	Security drones and robot dogs (Spot-based) as a service	🇺🇸 Pennsylvania, USA	US company	Drones and robot dogs for security; the Air Force is testing them for aircraft inspection at Warner Robins (Jul 2026); raised $45M+	asylonrobotics.com	inquirer.com
-Knightscope	Ground security robots + guards	🇺🇸 California, USA (Nasdaq: KSCP)	Builds in the US	Q1 2026 revenue $6.0M (+106%); ≈70% recurring	knightscope.com	ir.knightscope.com
-TEKEVER	Military surveillance drones (AR3, AR5)	🇵🇹 Lisbon, Portugal	Foreign company	Chosen by the UK for CORVUS, the British Army’s surveillance programme worth up to £400M over 10 years; $580M Series D at $6.4B (Sep 2026); offices in the UK, US, France, Estonia and Germany	tekever.com	tech.eu
-tekever.com
-Quantum Systems	Military reconnaissance drones (Vector)	🇩🇪 Germany; US arm in Moorpark, CA	On the Blue UAS list	Vector added to the US Blue UAS list (Aug 2025); US Army contract of $15.3M for Vector AI (Apr 2026); $1.2B Series D at $8B (Jul 2026)	quantum-systems.com	defence-industry.eu
-soldiersystems.net
-Flyability	Indoor inspection drones (Elios 3)	🇨🇭 Switzerland	Foreign company	Customers in 60+ countries in power, oil & gas, chemicals, maritime and public safety (Sep 2026)	flyability.com	s-ge.com
-ANYbotics	Legged inspection robots (ANYmal)	🇨🇭 Zurich, Switzerland	Foreign company	Customers include Equinor, ENI, Petrobras, SLB and Siemens Energy; >$150M raised (Sep 2025); ANYmal X for explosive zones due in 2026	anybotics.com	therobotreport.com
-Azur Drones	Security drone-in-a-box (Skeyetech)	🇫🇷 Mérignac, France	Foreign company	62,000+ autonomous beyond-line-of-sight flights; deployed in 11 countries; being acquired by Tonner Drones (Aug 2026)	azurdrones.com	thedefensepost.com
-Voliro	Contact-inspection drone (Voliro T)	🇨🇭 Zurich, Switzerland	FCC Conditional Approval	FCC Conditional Approval for the Voliro T (30 Oct 2026)	voliro.com	thedroneu.com
-What public data does not show
-Which job matters most at a given site, how often counts are needed and what access rules apply on a military site — only the customer knows.
-Prices are not published: Corvus, for example, sells as a service.
-
-Links:
-- FCC: https://docs.fcc.gov/public/attachments/DA-26-761A1.pdf
-- FCC via DroneXL: https://dronexl.co/2026/11/21/fcc-conditional-approvals-23-drone-makers-71-companies-onshoring/
-- White House; Holland & Knight; Greenberg Traurig: https://www.hklaw.com/en/insights/publications/2026/08/drone-tariffs-prepare-for-takeoff-what-companies-need-to-know-now
-- DIU; The Drone Girl: https://www.diu.mil/latest/dius-blue-uas-list-to-transition-to-dcma
-- Defense Logistics Agency: https://www.dla.mil/About-DLA/News/News-Article-View/Article/4384086/dla-showcases-tech-to-modernize-military-logistics/
-- dla.mil: https://www.dla.mil/About-DLA/News/News-Article-View/Article/4384086/dla-showcases-tech-to-modernize-materiel-management/
-- robotics247.com: https://www.robotics247.com/article/gecko-robotics-quadruples-u.s-navy-contract-to-300m-to-support-military-readiness
-- highergov.com: https://www.highergov.com/contract/FA857126C0016/
-- corvus-robotics.com: https://www.corvus-robotics.com/
-- mhi.org: https://www.mhi.org/members/96287
-- gather.ai: https://www.gather.ai/
-- techcrunch.com: https://techcrunch.com/2026/02/09/gather-ai-maker-of-curious-warehouse-drones-lands-40m-led-by-keith-blocks-firm/
-- verity.net: https://verity.net/
-- ifr.org: https://ifr.org/ifr-press-releases/news/iera-award-2026-goes-to-flying-warehouse-robots-by-verity
-- dronelife.com: https://dronelife.com/2026/05/27/fcc-drone-exemption-list-blueflite-verity-air-vev/
-- dexory.com: https://www.dexory.com/
-- mmh.com: https://www.mmh.com/article/dexory_closes_100_million_funding_round/Inventory_Management
-- geckorobotics.com: https://www.geckorobotics.com/
-- skydio.com: https://www.skydio.com/
-- skydio.com: https://www.skydio.com/blog/skydio-blue-uas-cleared-list-2026
-- percepto.com: https://percepto.com/
-- fcc.gov: https://www.fcc.gov/supplychain/coveredlist
-- asylonrobotics.com: https://www.asylonrobotics.com/
-- inquirer.com: https://www.inquirer.com/business/asylon-robotics-air-force-contract-airplane-inspections-20260713.html
-- knightscope.com: https://www.knightscope.com/
-- ir.knightscope.com: https://ir.knightscope.com/ceo-letter
-- tekever.com: https://www.tekever.com/
-- tech.eu: https://tech.eu/2026/09/23/tekever-raises-580m-series-d-at-6-4b-valuation/
-- quantum-systems.com: https://www.quantum-systems.com/
-- defence-industry.eu: https://defence-industry.eu/quantum-systems-vector-ai-selected-for-u-s-army-suas-program/
-- soldiersystems.net: https://soldiersystems.net/2025/08/07/quantum-systems-vector-uas-added-to-us-dods-blue-uas-list/
-- flyability.com: https://www.flyability.com/
-- s-ge.com: https://www.s-ge.com/export/en/articles/member-month/flyability-sa-reinventing-industrial-inspection-indoor-drones
-- anybotics.com: https://www.anybotics.com/
-- therobotreport.com: https://www.therobotreport.com/anybotics-earns-strategic-investment-from-climate-investment/
-- azurdrones.com: https://www.azurdrones.com/
-- thedefensepost.com: https://thedefensepost.com/2026/08/28/tonner-drones-azur-acquisition/
-- voliro.com: https://www.voliro.com/
-- thedroneu.com: https://www.thedroneu.com/blog/fcc-covered-list-exemption-xcraft-nano-black-ops-flykr-conditional-approval/
-
-## Other areas
-
-Other places and robot types
-
-Yards, airports and mines outside the plant, plus truck loading and humanoids: where they already work and who builds them.
-
-Public data collected; the rest needs conversations
-Data as of 14 Dec 2026
-Contacts for this topic
-Sites
-Distribution yards (moving trailers)
-Outrider signed a five-year commercial agreement with YMX Logistics for autonomous electric yard trucks (Oct 2026) AJOT
-Fernride runs driverless terminal tractors at HHLA TK Estonia near Tallinn, the first TÜV SÜD certification of its kind (Jul 2025) electrive
-Einride runs cab-less autonomous trucks daily for EASE Logistics in Ohio and for Lidl in Germany (2026) Robotics & Automation News
-Airports (baggage and cargo)
-Aurrigo's (🇬🇧 UK) Auto-DollyTug is deployed at Cincinnati (CVG), Amsterdam Schiphol and Zurich (with Swissport) airports; ≈£1M contract at Teesside Passenger Terminal Today (Aug 2025)
-Changi Airport will expand its autonomous tractor fleet to 24 by 2027 Airport World
-Players: Aurrigo (🇬🇧 UK), AeroVect (🇺🇸 US), TractEasy (TLD–EasyMile JV, France) Arthur D. Little
-TractEasy’s EZTow, driven by EasyMile software, runs 120 autonomous missions a day at Lufthansa Cargo’s Frankfurt hub (Apr 2026) EasyMile
-Mines and quarries
-Komatsu commissioned its 1,000th autonomous haul truck (Apr 2026, Nevada Gold Mines, US); the fleet has moved 11.5B t Komatsu
-Caterpillar is taking autonomy from mines to quarries: Luck Stone (Virginia) — 1M t; Carmeuse (Michigan) — deal in May 2026 Caterpillar
-≈3,800 autonomous haul trucks worldwide (Jul 2025, industry estimate; methods differ) Skillings Mining Review
-Truck loading at the dock
-Slip Robotics (Georgia) raised a $60M Series C in December 2026; $105M in total Material Handling 24/7
-SlipBots run in 24/7 production at Valeo, John Deere, GE Appliances and Nissan; Slip sells them as a service (Feb 2026) Business Wire (Slip Robotics)
-DHL Group signed an MOU for 1,000+ more Boston Dynamics Stretch robots that unload containers and trailers (2025) DHL Group
-Humanoids
-Agility Robotics began trading on Nasdaq (AGLT) on 5 Nov 2026 at about $2.5B before new money, raising about $465M GeekWire
-Digit has logged 65,000+ hours at nine customer sites, including GXO, Schaeffler, AGCO, Mercado Libre and Toyota Canada; Digit 5 deliveries start in 2027 The Robot Report
-Per Agility’s filings, one unnamed customer committed to a $300M, three-year contract for 1,000 Digit 5 robots GeekWire
-UK-based Humanoid signed a binding deal with Schaeffler for 1,000+ wheeled humanoids by 2032; first at two German sites from Dec 2026 Robotics 24/7
-Companies
-Region: all
-US
-Europe
-Asia
-Category: all
-Airports
-Humanoids
-Mines and quarries
-Outdoor sites
-Truck loading
-Yards
-Company	Where it works	HQ	Fact	Site	Source
-Outrider	Distribution yards	🇺🇸 Colorado, USA	Autonomous electric yard trucks; five-year agreement with YMX Logistics (Oct 2026)	outrider.ai	ajot.com
-Burro	Outdoor, farms and industrial sites	🇺🇸 USA	Outdoor towing robots up to 6,000 lb; $30M (Dec 2026)	burro.ai	siliconangle.com
-Aurrigo International	Airports	🇬🇧 Coventry, UK	Auto-DollyTug: tug and container dolly in one vehicle; deployed at CVG, Schiphol and Zurich	aurrigo.com	passengerterminaltoday.com
-Komatsu (FrontRunner)	Mines	🇯🇵 Japan	1,000 autonomous haul trucks (Apr 2026)	komatsu.com	komatsu.com
-Caterpillar (MineStar Command)	Mines and quarries	🇺🇸 Irving, TX	Cat MineStar Command autonomous hauling: Carmeuse is deploying it on 777 trucks at its Drummond Island quarry, Michigan (May 2026)	cat.com	cat.com
-Cyngn	Plants, warehouses, farms	🇺🇸 California, USA	DriveMod Tugger at WEG's Bluffton, Indiana plant: moves motor parts between machining and the warehouse, up to 60 pallets a day (Mar 2026)	cyngn.com	cyngn.com
-Slip Robotics	Truck loading	🇺🇸 Norcross, GA	$60M Series C, Dec 2026	—	materialhandling247.com
-Boston Dynamics (Stretch)	Truck and container unloading	🇺🇸 Massachusetts, US	DHL MOU for 1,000+ more Stretch robots	bostondynamics.com	group.dhl.com
-Agility Robotics	Humanoids	🇺🇸 Salem, OR	Listed on Nasdaq, Nov 2026	—	therobotreport.com
-EasyMile / TractEasy (TLD Robotics)	Airports	🇫🇷 Toulouse, France	EZTow autonomous tow tractor: 120 autonomous missions a day at Lufthansa Cargo, Frankfurt (Apr 2026); also Narita and Dubai DWC	easymile.com	easymile.com
-easymile.com
-Einride	Yards and hub-to-hub freight	🇸🇪 Stockholm, Sweden	Cab-less autonomous trucks in daily freight runs for EASE Logistics in Ohio and Lidl in Germany; 10 autonomous and 260+ electric trucks (Nov 2026)	einride.tech	roboticsandautomationnews.com
-globenewswire.com
-Fernride	Ports and yards	🇩🇪 Munich, Germany	First TÜV SÜD-certified autonomous terminal tractor, driverless at HHLA TK Estonia (Jul 2025); €75M raised, moving into defence logistics (Sep 2025)	fernride.com	electrive.com
-tech.eu
-Humanoid (SKL Robotics)	Humanoids	🇬🇧 London, UK	Binding deal with Schaeffler for 1,000+ wheeled humanoids by 2032; first at two German sites from Dec 2026	thehumanoid.ai	robotics247.com
-What public data does not show
-FAA rules for autonomous ramp vehicles are still forming: US pilots are running (Cincinnati airport).
-Public humanoid figures are pilot hours and committed orders, not counts of robots in daily use.
-
-Links:
-- AJOT: https://www.ajot.com/news/ymx-logistics-and-outrider-establish-strategic-partnership-to-accelerate-autonomous-yard-operations
-- electrive: https://www.electrive.com/2025/07/22/fernride-starts-driverless-port-operations-in-estonia
-- Robotics & Automation News: https://roboticsandautomationnews.com/2026/11/18/einride-reports-76-percent-growth-in-contracted-revenue-as-autonomous-freight-operations-expand/107308/
-- Passenger Terminal Today (Aug 2025): https://www.passengerterminaltoday.com/news/technology/aurrigo-signs-1m-contract-for-autonomous-systems-at-teesside-international-airport.html
-- Airport World: https://airport-world.com/?p=1026981
-- Arthur D. Little: https://prism.adlittle.com/?p=4556
-- EasyMile: https://easymile.com/en/news-insights/easymile-powers-120-daily-autonomous-missions-at-lufthansa-cargo-frankfurt
-- Komatsu: https://www.komatsu.com/en-us/newsroom/2026/komatsu-becomes-first-oem-to-commission-1000-ultra-class-autonomous-haul-trucks
-- Caterpillar: https://www.cat.com/en_US/news/machine-press-releases/caterpillar-and-luck-stone-celebrate-one-million-tons-hauled-autonomously-at-bull-run-quarry.html
-- Skillings Mining Review: https://www.skillings.net/?p=101172
-- Material Handling 24/7: https://www.materialhandling247.com/article/autonomous_materials_handling_robotics_company_raises_60_million_in_new_funding
-- Business Wire (Slip Robotics): https://www.businesswire.com/news/home/20260203445860/en
-- DHL Group: https://group.dhl.com/en/media-relations/press-releases/2025/dhl-group-signs-mou-with-boston-dynamics-and-accelerates-cross-business-automation-strategy.html
-- GeekWire: https://geekwire.com/2026/agility-robotics-co-founder-on-its-nasdaq-debut-lessons-from-amazon-and-the-future-of-work/
-- The Robot Report: https://www.therobotreport.com/agility-robotics-begins-trading-on-nasdaq/
-- Robotics 24/7: https://www.robotics247.com/article/humanoid-to-deploy-thousands-of-its-humanoid-robots-on-schaeffler-factory-floors
-- outrider.ai: https://www.outrider.ai/
-- burro.ai: https://burro.ai/
-- siliconangle.com: https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/
-- aurrigo.com: https://aurrigo.com/
-- komatsu.com: https://www.komatsu.com/
-- cat.com: https://www.cat.com/
-- cat.com: https://www.cat.com/en_IN/news/machine-press-releases/carmeuse-selects-caterpillars-autonomous-hauling-solution-to-deploy-at-drummond-island-operation.html
-- cyngn.com: https://www.cyngn.com/
-- cyngn.com: https://www.cyngn.com/pr/weg-electric-motor-facility
-- bostondynamics.com: https://bostondynamics.com/
-- easymile.com: https://easymile.com/
-- easymile.com: https://easymile.com/en/news-insights/easymile-technology-powers-japan-s-first-level-4-autonomous-towing-at-narita-international-airport-2
-- einride.tech: https://www.einride.tech/
-- globenewswire.com: https://globenewswire.com/news-release/2026/11/18/3405471/0/en/einride-provides-q3-2026-business-update.html
-- fernride.com: https://fernride.com/
-- tech.eu: https://tech.eu/2025/09/04/fernride-bags-eur18m-series-a-extension-as-it-expands-into-defence/
-- thehumanoid.ai: https://thehumanoid.ai/
-
 ## Site contracts
 
 Site contracts
@@ -3152,7 +3276,7 @@ Site contracts
 Companies that sell robots, or a whole site, for a recurring fee or a multi-year contract, and software that runs robots from many makers as one fleet.
 
 Public data collected; the rest needs conversations
-Data as of 14 Dec 2026
+Data as of 15 Dec 2026
 Contacts for this topic
 5 years
 
@@ -3284,8 +3408,7 @@ NEOintralogistics	Picking systems	🇩🇪 Düsseldorf, Germany	Warehouse picki
 Tech.eu, 20 Jan 2026	Amadeus APEX Technology Fund (Jan 2026)	neointralogistics.com	Tech.eu
 Agility Robotics	Humanoids	🇺🇸 Salem, OR	Multi-year contracts: one customer committed $300M over three years for 1,000 Digit 5 robots; listed on Nasdaq	Listed company	—	agilityrobotics.com	GeekWire
 Knightscope	Security robots	🇺🇸 Mountain View, CA	Security robots, software and licensed guards under one managed-service contract; listed on Nasdaq	Listed company	—	knightscope.com	Business Wire
-Ocado Group	Grocery fulfilment centres	🇬🇧 UK	Grocers pay recurring fees for Ocado’s robotic fulfilment centres (13 grocery partners); Technology Solutions revenue £561M in FY2025; Kroger and Sobeys closed sites in 2026; listed in London	Listed company	—	ocadogroup.com	Ocado Group
-Ocado FY2025
+Ocado Group	Grocery fulfilment centres	🇬🇧 UK	Grocers pay recurring fees for Ocado’s robotic fulfilment centres; Technology Solutions revenue £561M in FY2025; the Kroger and Sobeys partnerships were reset after four site closures; listed in London	Listed company	—	ocadogroup.com	Ocado FY2025
 Ocado HY2026
 Einride	Autonomous trucks	🇸🇪 Stockholm, Sweden	Freight capacity as a service with electric and autonomous trucks: 40+ customers; contracted annual recurring revenue $167M (Nov 2026); listed on Nasdaq	Listed company	—	einride.tech	Robotics & Automation News
 Automotive World
@@ -3393,7 +3516,6 @@ Links:
 - knightscope.com: https://www.knightscope.com/
 - Business Wire: https://www.businesswire.com/news/home/20260330703849/en/
 - ocadogroup.com: https://www.ocadogroup.com/
-- Ocado Group: https://www.ocadogroup.com/investors/kpis
 - Ocado FY2025: https://www.ocadogroup.com/investors/results-and-presentations/ocado-group-full-year-results-2025
 - Ocado HY2026: https://www.ocadogroup.com/investors/results-and-presentations/half-year-results-2026
 - einride.tech: https://www.einride.tech/
@@ -3417,6 +3539,587 @@ Links:
 - Idealworks: https://www.idealworks.com/en/scale/single-site-rollout
 - meilirobots.com: https://www.meilirobots.com/
 - Robotics 24/7: https://www.robotics247.com/article/meili-robots-launches-code-license-for-fleet-management-system
+
+## Add-ons
+
+What is sold besides the robot
+
+Add-on hardware, software, service and subscriptions that robot makers sell today, market by market. The five main markets come first.
+
+Public data collected; the rest needs conversations
+Data as of 15 Dec 2026
+162 lines across 25 markets
+
+Each line is something a maker in that market sells today in addition to the robot, with the page that shows it. The split into five types is ours; the lines are the makers’ own offers.
+
+Hardware add-ons: 31
+Software and data: 34
+Service and parts: 49
+Subscription and pay-per-use: 39
+More from one customer: 9
+Market: all
+The five main markets
+Autonomous Mobile Robots
+Autonomous Tuggers
+Inventory Drones
+Autonomous Forklifts
+Mobile Manipulators
+Military Robots & Drones
+Surgical Robots
+Autonomous Tractors
+General-Purpose Humanoids
+AI Robotic Palletizers
+Collaborative Robots
+Construction Robots
+Quadruped Robots
+Exoskeletons
+Robotaxis
+Hospital Logistics Robots
+Self-Driving Labs
+Dexterous Robotic Hands
+Warehouse Humanoids
+Physical AI Labs
+Robotic Bin Picking
+Laser Weeding Robots
+AI Welding Robots
+Autonomous Trucks
+Robotic Fruit Harvesters
+Type: all
+Hardware add-ons
+Software and data
+Service and parts
+Subscription and pay-per-use
+More from one customer
+Autonomous Mobile Robots 19
+Hardware add-ons
+Top modules: shelves, lifts, hooks, conveyors MiR, Applications and accessories page (read 15 Dec 2026); igus, press release “ReBeLMove Pro: modular robot platform…” (2 Nov 2025)
+Carts and racks MiR, MiR Go top modules page (read 15 Dec 2026)
+Charging stations MiR, Applications and accessories page (read 15 Dec 2026)
+Spare batteries for quick swaps Omron, mobile robot accessories line-up (read 15 Dec 2026); MiR, MiR250 product page (battery swap option) (read 15 Dec 2026)
+Fixed stations: pallet racks, conveyor docks MiR, Applications page (MiR Pallet Rack) (read 15 Dec 2026); MiR Go, Automated Motion conveyor dock (read 15 Dec 2026)
+Call buttons Omron, Mobile I/O Box page (read 15 Dec 2026)
+Door, elevator and fire-alarm modules MiR Go, AI Automation fire alarm module (read 15 Dec 2026); MiR Go, RoboConnect elevator interface panel (read 15 Dec 2026); MiR Go, AI door control system (read 15 Dec 2026)
+Side laser sensor kits Omron, mobile robot accessories line-up (read 15 Dec 2026)
+Software and data
+Fleet management software MiR, Software page (read 15 Dec 2026); ABB, AMR Studio Suite page (read 15 Dec 2026)
+Paid analytics licence MiR, Software page (read 15 Dec 2026)
+Software that runs mixed fleets of many makers DHL, press release on SVT Robotics software (2026); AWS, SYNAOS intralogistics platform (read 14 Dec 2026)
+Simulation software to size the fleet Siemens, SIMOVE Fleetmanager page (read 15 Dec 2026); CreateASoft, Digital Twin Studio for sizing AMR fleets (11 Jul 2025)
+Service and parts
+Service plans: support, parts, repairs, upgrades MiR, Service page (read 15 Dec 2026)
+Extended warranty MiR, MiR Service page (extended warranty) (read 15 Dec 2026)
+Site set-up fee: design, servers, Wi-Fi, training Locus Robotics, Robots-as-a-Service page (read 15 Dec 2026)
+Subscription and pay-per-use
+Leasing MiR, MiR Finance page (page modified 13 Feb 2026)
+Subscription per robot, billed yearly Locus Robotics, Robots-as-a-Service page (read 15 Dec 2026)
+Extra robots for peak season Locus Robotics, Scaling for peak (FlexBot programme) (read 15 Dec 2026)
+More from one customer
+More robot types on one platform Locus Robotics, Collaborative fulfillment page (read 15 Dec 2026); MiR, home page (read 15 Dec 2026)
+Autonomous Tuggers 14
+Hardware add-ons
+Automatic hitch Seegrid, Tow Tractor S7 page (read 15 Dec 2026); Vecna Robotics, ATG tear sheet (uploaded Mar 2026)
+Trailer frames and trolleys STILL, tugger trains page (read 15 Dec 2026)
+Transfer stations for automatic loading STILL, automated tugger trains page (read 15 Dec 2026)
+Automatic or wireless charging Seegrid, Tow Tractor S7 page (read 15 Dec 2026); Hyster, Hyster Atlas automated lift trucks page (read 15 Dec 2026)
+Software and data
+Fleet software: one-time licence or yearly fee Seegrid, Fleet Central page (read 15 Dec 2026); BeeWaTec, wheel.me page (read 15 Dec 2026)
+Fleet software for other makers’ robots too Seegrid, Fleet Central page (read 15 Dec 2026)
+Remote driving and analytics Cyngn, press kit (read 15 Dec 2026)
+Service and parts
+Support plans: maintenance and updates Seegrid, Service and Support page (read 15 Dec 2026)
+Set-up: mapping, workflows, operator training Cyngn, DriveMod Tugger product page (© 2026; read 15 Dec 2026)
+24/7 remote monitoring Vecna Robotics, Robots-as-a-Service page (© 2026; read 15 Dec 2026)
+Subscription and pay-per-use
+One annual fee for robots, software and upkeep Vecna Robotics, Robots-as-a-Service page (© 2026; read 15 Dec 2026)
+Monthly subscription with no upfront cost AJOT, “Cyngn launches DriveMod EasyLaunch…” (2026)
+Rental with all costs in one payment Hyster, Hyster Atlas automated lift trucks page (read 15 Dec 2026)
+More from one customer
+Multi-year alliance with one customer Business Wire, DHL Supply Chain and Robust.AI five-year alliance (2 Dec 2025)
+Inventory Drones 10
+Hardware add-ons
+Hardware pack and training Darwin Drones, EYESEE Air press release (19 Mar 2026)
+Cold-storage version FreightWaves, Corvus deploys autonomous inventory drones (read 15 Dec 2026)
+Software and data
+Extra counts: cases, empty slots, occupancy Gather AI, drone vision page (read 15 Dec 2026)
+Digital twin of the warehouse Dexory, partners page (read 15 Dec 2026)
+Service and parts
+Set-up: mapping, charging docks, flight paths SAPinsider, Corvus One for Cold Chain (read 15 Dec 2026)
+Warehouse system (WMS) integration SAPinsider, Corvus One for Cold Chain (read 15 Dec 2026)
+24/7 monitoring, hardware swaps, site visits Dexory, company site (read 14 Dec 2026)
+Subscription and pay-per-use
+Monthly subscription: drones, software, updates New Equipment Digest, Corvus One product note (read 15 Dec 2026); Darwin Drones, EYESEE Air press release (19 Mar 2026)
+Drone numbers that change month by month Darwin Drones, EYESEE Air press release (19 Mar 2026)
+More from one customer
+Roll-out to more sites DroneLife, Southern Glazer’s and Corvus (25 Mar 2026)
+Autonomous Forklifts 15
+Hardware add-ons
+Lithium-ion batteries and chargers Jungheinrich, energy solutions page (read 15 Dec 2026)
+Software and data
+Fleet management software KION Group, Annual Report 2025, business model (financial year 2025); Cyngn, press kit (read 15 Dec 2026)
+Cloud portal to watch trucks across sites Hyster, Hyster Atlas automated lift trucks page (read 15 Dec 2026)
+Service and parts
+Service contracts KION Group, Annual Report 2025, revenue by segment (financial year 2025); Jungheinrich, “Jungheinrich achieves operating growth in 2025…” (27 Mar 2026)
+Spare parts AGILOX, financing page (Movement as a Service) (read 14 Dec 2026)
+Used and refurbished trucks KION Group, Annual Report 2025, notes (financial year 2025); Jungheinrich, 100,000th remanufactured truck (10 Jul 2026)
+Trade-in of old trucks Jungheinrich, used trucks promise page (trade-in) (read 15 Dec 2026)
+24/7 remote supervision BALYO, robots-as-a-service page (read 14 Dec 2026); Vecna Robotics, Robots-as-a-Service page (© 2026; read 15 Dec 2026)
+Preventive maintenance and software updates BALYO, robots-as-a-service page (read 14 Dec 2026)
+Commissioning and integration fees Vecna Robotics, Robots-as-a-Service page (© 2026; read 15 Dec 2026)
+Subscription and pay-per-use
+Rental fleets KION Group, Annual Report 2025, notes (financial year 2025)
+Financing KION Group, Annual Report 2025, business model (financial year 2025)
+One annual fee for robots, software and upkeep Vecna Robotics, Robots-as-a-Service page (© 2026; read 15 Dec 2026)
+Pay per use or per operating hour BALYO, robots-as-a-service page (read 14 Dec 2026); AGILOX, financing page (Movement as a Service) (read 14 Dec 2026)
+More from one customer
+Warehouse automation systems alongside trucks KION Group, Annual Report 2025, business model (financial year 2025)
+Mobile Manipulators 10
+Hardware add-ons
+Arm added to a mobile base igus, press release “igus Introduces Iggy Rob…” (1 May 2025); MiR, home page (read 15 Dec 2026)
+Optional two-arm configuration The Robot Report, “Cobot’s Proxie Gen 2 robot adds autotasking, mobile manipulation” (22 Jun 2026)
+Grippers and other end-of-arm tools Universal Robots, UR+ brochure (Mar 2026)
+Software and data
+Fleet software subscription Boston Dynamics, Orbit terms of subscription (rev. 23 Jun 2025)
+Service and parts
+Warehouse system (WMS) integration Boston Dynamics, Stretch case-pick brochure (Mar 2026)
+Service plans Boston Dynamics, Customer success page (read 15 Dec 2026)
+Integration and consulting services Boston Dynamics, Customer success page (read 15 Dec 2026)
+Training and certification Boston Dynamics, Customer success page (read 15 Dec 2026)
+Subscription and pay-per-use
+Robots as a service for a monthly fee Collaborative Robotics, release on the second-generation Proxie (22 Jun 2026); The Robot Report, interview with RobCo’s Roman Hölzl on robots as a service (2 Feb 2026)
+More from one customer
+New tasks on one robot: unloading, case picking Boston Dynamics, Stretch brochure (Mar 2026); Boston Dynamics, Stretch case-pick brochure (Mar 2026)
+Military Robots & Drones 3
+Software and data
+Autonomy software for other makers’ aircraft Shield AI, US Air Force production contract for Hivemind (17 Jun 2026)
+Developer kit and integration work Shield AI, contract with Taiwan’s NCSIST (11 Feb 2026)
+Service and parts
+Logistics support: repairs, field teams, software Defense Daily, MQ-9B logistics support for Belgium (read 15 Dec 2026)
+Surgical Robots 4
+Service and parts
+Instruments and accessories, per procedure Intuitive, fourth-quarter 2025 results (22 Jan 2026)
+Annual service contracts Intuitive, annual report for 2025 (Form 10-K) (FY2025)
+Subscription and pay-per-use
+System leasing Intuitive, fourth-quarter 2025 results (22 Jan 2026)
+Usage-based leases Intuitive, fourth-quarter 2025 results (22 Jan 2026)
+Autonomous Tractors 7
+Hardware add-ons
+Autonomy kit for tractors already owned John Deere, autonomy precision upgrade kit (27 Feb 2025); Business Wire, Carbon AutoTractor launch (31 Mar 2025)
+Autonomy-ready kits for tillage tools John Deere, autonomy precision upgrade kit (27 Feb 2025)
+Software and data
+Yearly software licence John Deere, Precision Essentials licences (3 Feb 2025)
+Positioning-signal (RTK) licence John Deere, Precision Essentials licences (3 Feb 2025)
+Unlimited-use annual licence John Deere, See & Spray across 5 million acres (4 Nov 2025)
+Service and parts
+24/7 remote supervision Business Wire, Carbon AutoTractor launch (31 Mar 2025)
+Subscription and pay-per-use
+Features charged per acre John Deere, See & Spray across 5 million acres (4 Nov 2025)
+General-Purpose Humanoids 3
+Software and data
+Developer edition with software kit (SDK) Unitree, G1 product page (read 15 Dec 2026)
+Service and parts
+Longer warranty on the higher edition Unitree, G1 product page (read 15 Dec 2026)
+Subscription and pay-per-use
+Full service at a fixed monthly price Formic, home page (read 15 Dec 2026)
+AI Robotic Palletizers 8
+Hardware add-ons
+Grippers, infeed conveyor, slip-sheet handling Formic, pricing page (read 15 Dec 2026)
+Software and data
+Production analytics software Formic, palletizing page (read 15 Dec 2026)
+Service and parts
+Performance and uptime guarantees Formic, Formic Stack palletizers (read 15 Dec 2026)
+System design, installation, training Formic, Formic Pack pricing (read 15 Dec 2026)
+24/7 monitoring and support Formic, Formic Pack pricing (read 15 Dec 2026)
+Subscription and pay-per-use
+Full-service rental at one flat monthly rate Formic, Formic Stack palletizers (read 15 Dec 2026)
+Swap to another system during the contract Formic, Formic Stack palletizers (read 15 Dec 2026)
+More from one customer
+Rest of the line: case erecting, packing, sealing Formic, home page (read 15 Dec 2026)
+Collaborative Robots 9
+Hardware add-ons
+Grippers and other partner products Universal Robots, UR+ brochure (Mar 2026)
+Application kits: palletizing, welding Universal Robots, UR+ brochure (Mar 2026)
+Software and data
+Software plug-ins Universal Robots, UR+ brochure (Mar 2026)
+AI toolkit: hardware and software Universal Robots, Physical AI page (read 15 Dec 2026)
+Remote monitoring and fleet portal The Robot Report, UR Care service plans (read 15 Dec 2026)
+Service and parts
+Service plans at a fixed annual cost Universal Robots, Service plan page (read 15 Dec 2026)
+Loaner robot during repairs Universal Robots, Service plan page (read 15 Dec 2026)
+Training courses Universal Robots, media kit (Sep 2025)
+Subscription and pay-per-use
+Robots as a service for a monthly fee Manufacturing.net, Formic raises $50 million (23 Oct 2026); The Robot Report, RobCo raises $100M (Jan 2026)
+Construction Robots 5
+Software and data
+Layout software: BIM plug-in, cloud portal HP, SitePrint layout robot page (read 14 Dec 2026)
+Service and parts
+Support, repairs and unit swap in the rate HP, SitePrint layout robot page (read 14 Dec 2026)
+Inks HP, SitePrint layout robot page (read 14 Dec 2026)
+One-time training and set-up fee Dusty Robotics, savings calculator (read 15 Dec 2026)
+Subscription and pay-per-use
+Pay-per-use or daily rate HP, SitePrint layout robot page (read 14 Dec 2026); Dusty Robotics, pricing page (read 15 Dec 2026)
+Quadruped Robots 6
+Hardware add-ons
+Payloads: arm, thermal camera, radio Boston Dynamics, Spot product page (read 15 Dec 2026)
+On-site server Boston Dynamics, Orbit brochure (Site Hub) (read 15 Dec 2026)
+Software and data
+Fleet software subscription Boston Dynamics, Orbit terms of subscription (rev. 23 Jun 2025)
+Service and parts
+Premium service plan Boston Dynamics, Customer success page (read 15 Dec 2026)
+Training, consulting and integration Boston Dynamics, Customer success page (read 15 Dec 2026)
+Subscription and pay-per-use
+Security patrols sold as a service TechCrunch, Asylon robotic security as a service (Jul 2025)
+Exoskeletons 2
+Software and data
+Analytics software: ergonomics, activity, fleet German Bionic, Exia at CES 2026 (4 Dec 2025)
+Subscription and pay-per-use
+Subscription instead of purchase The Robot Report, German Bionic Exia (May 2025)
+Robotaxis 5
+Software and data
+Technology licensing Pony.ai, full-year 2025 results (26 Mar 2026)
+Subscription and pay-per-use
+Fares per ride Pony.ai, full-year 2025 results (26 Mar 2026)
+Corporate accounts with an admin portal Waymo, Waymo for Business (Sep 2025); TechCrunch, Waymo for Business (24 Sep 2025)
+Ride credits bought in bulk TechCrunch, Waymo for Business (24 Sep 2025)
+More from one customer
+Goods delivery DoorDash, delivery partnership with Waymo (16 Oct 2025)
+Hospital Logistics Robots 5
+Hardware add-ons
+Secure compartments with biometric access Aethon, Zena RX page (read 15 Dec 2026)
+Service and parts
+24/7 remote command centre Aethon, hospital pharmacy robots (read 15 Dec 2026)
+Workflow design and project management Aethon, hospital pharmacy robots (read 15 Dec 2026)
+Design advice for new hospital buildings Aethon, robots in hospital design projects (read 15 Dec 2026)
+Subscription and pay-per-use
+Robots as a service Diligent Robotics, FAQ (read 15 Dec 2026)
+Self-Driving Labs 2
+Software and data
+Lab orchestration software by subscription AWS Marketplace, Atinary SDLabs (read 15 Dec 2026)
+Service and parts
+Paid pilot contracts AWS Marketplace, Atinary SDLabs (read 15 Dec 2026)
+Dexterous Robotic Hands 5
+Hardware add-ons
+Teleoperation and data gloves Shadow Robot, teleoperation system (read 15 Dec 2026)
+Full teleoperation set: arm, glove, stand Shadow Robot, teleoperation system (read 15 Dec 2026)
+Ready-made workstation Linkerbot at CES 2026 (8 Jan 2026)
+Software and data
+Skill and data libraries Linkerbot at CES 2026 (8 Jan 2026)
+Service and parts
+Consultancy and custom set-ups Shadow Robot, telerobots page (consultancy) (read 15 Dec 2026)
+Warehouse Humanoids 1
+More from one customer
+Multi-year volume contracts GeekWire, Agility Robotics after its Nasdaq debut (Nov 2026)
+Physical AI Labs 3
+Software and data
+Model sold through robot makers The Next Web, interview with Skild AI’s Abhinav Gupta (2026)
+Subscription and pay-per-use
+Whole robot as a service: hardware and upkeep The Next Web, interview with Skild AI’s Abhinav Gupta (2026)
+Price set as a share of the value created The Next Web, interview with Skild AI’s Abhinav Gupta (2026)
+Robotic Bin Picking 6
+Hardware add-ons
+Totes and racking sold separately Brightpick, solution and pricing page (read 15 Dec 2026)
+Service and parts
+Implementation fee per robot Brightpick, solution and pricing page (read 15 Dec 2026)
+Guaranteed performance, throughput and uptime Brightpick, solution and pricing page (read 15 Dec 2026)
+24/7 remote support and on-site servicing Brightpick, Robots-as-a-Service pricing (read 15 Dec 2026)
+Subscription and pay-per-use
+Pay per pick Tech.eu, NEOintralogistics raises €3M (20 Jan 2026)
+Monthly subscription for robots and software Brightpick, solution and pricing page (read 15 Dec 2026)
+Laser Weeding Robots 5
+Hardware add-ons
+Tractor autonomy kit with remote supervision Business Wire, Carbon AutoTractor launch (31 Mar 2025)
+Software and data
+Software updates and crop profiles Carbon Robotics, Carbon AI page (read 15 Dec 2026)
+Service and parts
+Service and support plans from year two Carbon Robotics, LaserWeeder page (read 15 Dec 2026)
+24/7 software and remote support Carbon Robotics, LaserWeeder page (read 15 Dec 2026)
+Subscription and pay-per-use
+Operating lease with monthly payments AgFunder News, Carbon Robotics interview (2026)
+AI Welding Robots 7
+Software and data
+AI vision software for other makers’ robots RoboticsTomorrow, Novarc launches NovAI Autonomy (22 Jun 2026)
+Welding data platform RoboticsTomorrow, Novarc launches NovAI Autonomy (22 Jun 2026)
+Service and parts
+24/7 remote support Path Robotics, company fact sheet (read 15 Dec 2026)
+Care plans and operator training Path Robotics, AW-3 page (read 15 Dec 2026)
+Subscription and pay-per-use
+Subscription: system, maintenance, support Path Robotics, company fact sheet (read 15 Dec 2026)
+Billing that starts when welding starts Path Robotics, overview sheet (read 15 Dec 2026)
+Contract welding for the customer Path Robotics, Path Foundry page (read 15 Dec 2026)
+Autonomous Trucks 5
+Service and parts
+Insurance carried by the operator FreightWaves, Aurora details per-mile pricing (read 15 Dec 2026)
+Subscription and pay-per-use
+Freight hauled for a fee per mile FreightWaves, Aurora details per-mile pricing (read 15 Dec 2026)
+Self-driving per mile on the customer’s trucks FreightWaves, Aurora plans 30,000 driverless trucks (read 15 Dec 2026)
+Hardware kit as a service Transport Topics, Aurora hardware as a service (read 15 Dec 2026)
+More from one customer
+Contracted freight capacity Robotics & Automation News, Einride contracted revenue (18 Nov 2026)
+Robotic Fruit Harvesters 3
+Software and data
+Per-fruit data: weight, size, colour, location Tevel, technology page (read 15 Dec 2026)
+Yield heat maps and forecasts AgFunder News, Four Growers (read 15 Dec 2026)
+Subscription and pay-per-use
+Harvesting as a service Dealroom, Tevel Aerobotics profile (read 15 Dec 2026); AgFunder News, DailyRobotics strawberry harvester (read 15 Dec 2026)
+What public data does not show
+Prices for add-ons are rarely published.
+How many customers buy each add-on is not public.
+A line shows that at least one maker sells the item, not that every maker in the market does.
+
+Links:
+- MiR, Applications and accessories page: https://mobile-industrial-robots.com/solutions/mir-accessories
+- igus, press release “ReBeLMove Pro: modular robot platform…”: https://press.igus.eu/rebelmove-pro-modular-robot-platform-for-logistics-assembly-and-handling/
+- MiR, MiR Go top modules page: https://mobile-industrial-robots.com/solutions/mir-applications
+- Omron, mobile robot accessories line-up: https://www.ia.omron.com/products/family/3664/lineup.html
+- MiR, MiR250 product page (battery swap option): https://mobile-industrial-robots.com/products/robots/mir250
+- MiR, Applications page (MiR Pallet Rack): https://mobile-industrial-robots.com/products/applications
+- MiR Go, Automated Motion conveyor dock: https://mobile-industrial-robots.com/products/mir-go/automated-motion-conveyor-dock
+- Omron, Mobile I/O Box page: https://robotics.omron.com/products/mobile-robots/mobile-i-o-box/
+- MiR Go, AI Automation fire alarm module: https://mobile-industrial-robots.com/products/mir-go/ai-automation-ai-smart-fire-alarm-module
+- MiR Go, RoboConnect elevator interface panel: https://mobile-industrial-robots.com/products/mir-go/roboconnect-rocon-elevator-interface-panel
+- MiR Go, AI door control system: https://mobile-industrial-robots.com/products/mir-go/ai-automation-ai-door
+- MiR, Software page: https://mobile-industrial-robots.com/products/software
+- ABB, AMR Studio Suite page: https://www.abb.com/global/en/areas/robotics/products/software/amr-studio-suite
+- DHL, press release on SVT Robotics software: https://www.dhl.com/us-en/home/press/press-archive/2026/dhl-supply-chain-accelerates-automation-deployments-with-svt-robotics-softbot-platform.html
+- AWS, SYNAOS intralogistics platform: https://aws.amazon.com/blogs/industries/from-chaos-to-control-transforming-intralogistics-using-synaos-on-aws/
+- Siemens, SIMOVE Fleetmanager page: https://siemens.com/simove-fleetmanager
+- CreateASoft, Digital Twin Studio for sizing AMR fleets: https://www.createasoft.com/company/digital-twin-and-simulation-blog/category/blog/you-shouldnt-let-your-amr-provider-size-your-fleet
+- MiR, Service page: https://mobile-industrial-robots.com/products/services
+- MiR, MiR Service page (extended warranty): https://mobile-industrial-robots.com/mir-service
+- Locus Robotics, Robots-as-a-Service page: https://locusrobotics.com/why-locus/robots-as-a-service
+- MiR, MiR Finance page: https://mobile-industrial-robots.com/service-support/finance
+- Locus Robotics, Scaling for peak (FlexBot programme): https://locusrobotics.com/solutions/scaling-for-peak/
+- Locus Robotics, Collaborative fulfillment page: https://locusrobotics.com/solutions/collaborative-fulfillment/
+- MiR, home page: https://mobile-industrial-robots.com/
+- Seegrid, Tow Tractor S7 page: https://seegrid.com/autonomous-mobile-robots/tow-tractor-s7-amr/
+- Vecna Robotics, ATG tear sheet: https://www.vecnarobotics.com/wp-content/uploads/2026/03/Tear-Sheet-ATG.pdf
+- STILL, tugger trains page: https://still.de/en-DE/intralogistics-systems/tugger-trains.html
+- STILL, automated tugger trains page: https://www.still.co.uk/trucks/new-trucks/tugger-trains/automated-tugger-trains.html
+- Hyster, Hyster Atlas automated lift trucks page: https://www.hyster.com/en-us/north-america/technology/automation/hyster-atlas/
+- Seegrid, Fleet Central page: https://seegrid.com/fleet-central/
+- BeeWaTec, wheel.me page: https://www.beewatec.com/en/mobile-robots-wheel-me
+- Cyngn, press kit: https://www.cyngn.com/pr/press-kit
+- Seegrid, Service and Support page: https://seegrid.com/service-and-support/
+- Cyngn, DriveMod Tugger product page: https://cyngn.com/vehicles/autonomous-tugger
+- Vecna Robotics, Robots-as-a-Service page: https://www.vecnarobotics.com/the-vecna-system/move-faster-with-raas/
+- AJOT, “Cyngn launches DriveMod EasyLaunch…”: https://www.ajot.com/news/cyngn-launches-drivemod-easylaunch-to-accelerate-adoption-of-autonomous-material-handling
+- Business Wire, DHL Supply Chain and Robust.AI five-year alliance: https://www.businesswire.com/news/home/20251202202650/en
+- Darwin Drones, EYESEE Air press release: https://www.eyesee-drone.com/communique-de-presse-eyesee-air-darwin-drones-democratise-linventaire-automatise-du-site-isole-au-parc-mondial/
+- FreightWaves, Corvus deploys autonomous inventory drones: https://www.freightwaves.com/news/corvus-deploys-autonomous-inventory-drones-for-warehousing
+- Gather AI, drone vision page: https://www.gather.ai/ai-powered-drones
+- Dexory, partners page: https://www.dexory.com/partners
+- SAPinsider, Corvus One for Cold Chain: https://sapinsider.org/blogs/corvus-robotics-brings-autonomous-inventory-drones-to-cold-storage/
+- Dexory, company site: https://www.dexory.com/en-us
+- New Equipment Digest, Corvus One product note: https://newequipment.com/home/product/55290381/corvus-one-enables-lights-out-drone-powered-inventory-audits
+- DroneLife, Southern Glazer’s and Corvus: https://dronelife.com/2026/03/25/southern-glazers-warehouse-inventory-drones-corvus/
+- Jungheinrich, energy solutions page: https://www.jungheinrich.co.uk/products/energy-solutions
+- KION Group, Annual Report 2025, business model: https://reports.kiongroup.com/2025/ar/management-report/fundamentals-of-the-kion-group/business-model-and-organizational-structure.html
+- KION Group, Annual Report 2025, revenue by segment: https://reports.kiongroup.com/2025/ar/management-report/report-on-the-economic-position/financial-position-and-financial-performance/business-situation-and-financial-performance-of-the-kion-group.html
+- Jungheinrich, “Jungheinrich achieves operating growth in 2025…”: https://www.jungheinrich.com/en/newsroom/jungheinrich-achieves-operating-growth-in-2025--2383590
+- AGILOX, financing page (Movement as a Service): https://agilox.net/en/financing
+- KION Group, Annual Report 2025, notes: https://reports.kiongroup.com/2025/ar/_assets/downloads/nts-notes-kiongroup-ar25.pdf
+- Jungheinrich, 100,000th remanufactured truck: https://www.jungheinrich.com/en/newsroom/press-releases/100-000th-remanufactured-truck-ready-for-second-use-2506038
+- Jungheinrich, used trucks promise page (trade-in): https://www.cn.jungheinrich.com/en/products/used-forklifts/promise/
+- BALYO, robots-as-a-service page: https://www.balyo.com/contact-raas
+- igus, press release “igus Introduces Iggy Rob…”: https://press.igus.com/?p=2484
+- The Robot Report, “Cobot’s Proxie Gen 2 robot adds autotasking, mobile manipulation”: https://www.therobotreport.com/cobots-proxie-gen-2-robot-adds-autotasking-mobile-manipulation/
+- Universal Robots, UR+ brochure: https://a.storyblok.com/f/169662/x/d1b7f461a5/ur-brochure-2026-03_ext.pdf
+- Boston Dynamics, Orbit terms of subscription: https://bostondynamics.com/wp-content/uploads/2024/03/orbit-terms-and-conditions-of-sale.pdf
+- Boston Dynamics, Stretch case-pick brochure: https://bostondynamics.com/wp-content/uploads/2026/03/Stretch-case-pick-brochure.pdf
+- Boston Dynamics, Customer success page: https://bostondynamics.com/customer-success/
+- Collaborative Robotics, release on the second-generation Proxie: https://www.roboticstomorrow.com/news/2026/06/22/cobot-announces-second-generation-proxie-bringing-production-tested-physical-ai-to-real-operations/26756/
+- The Robot Report, interview with RobCo’s Roman Hölzl on robots as a service: https://www.therobotreport.com/the-raas-blueprint-key-insights-from-a-conversation-with-robcos-roman-holzl/
+- Boston Dynamics, Stretch brochure: https://bostondynamics.com/wp-content/uploads/2026/03/Stretch-Brochure-2026-Final-1.pdf
+- Shield AI, US Air Force production contract for Hivemind: https://shield.ai/shield-ai-awarded-u-s-air-force-production-contract/
+- Shield AI, contract with Taiwan’s NCSIST: https://shield.ai/shield-ai-signs-contract-with-taiwans-national-chung-shan-institute-of-science-and-technology-to-accelerate-and-indigenize-taiwan-developed-ai-pilots/
+- Defense Daily, MQ-9B logistics support for Belgium: https://www.defensedaily.com/contract-awards/contract-award-general-atomics-aeronautical-systems-inc-poway-california-29939253
+- Intuitive, fourth-quarter 2025 results: https://www.nasdaq.com/press-release/intuitive-announces-fourth-quarter-earnings-2026-01-22
+- Intuitive, annual report for 2025 (Form 10-K): https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm
+- John Deere, autonomy precision upgrade kit: https://www.deere.com/en/news/all-news/next-generation-perception-system
+- Business Wire, Carbon AutoTractor launch: https://www.businesswire.com/news/home/20250331885666/en/Carbon-Robotics-Introduces-the-First-and-Only-Tractor-Autonomy-Solution
+- John Deere, Precision Essentials licences: https://www.deere.com/en/news/all-news/expanded-options-for-precision-technology
+- John Deere, See & Spray across 5 million acres: https://www.deere.com/en/news/all-news/see-spray-technology-across-5-million-acres/
+- Unitree, G1 product page: https://www.unitree.com/g1
+- Formic, home page: https://formic.co/
+- Formic, pricing page: https://formic.co/pricing
+- Formic, palletizing page: https://formic.co/solutions/palletizing
+- Formic, Formic Stack palletizers: https://formic.co/products/formic-stack
+- Formic, Formic Pack pricing: https://formic.co/products/formic-pack/pricing
+- Universal Robots, Physical AI page: https://universal-robots.com/products/physical-ai/
+- The Robot Report, UR Care service plans: https://www.therobotreport.com/universal-robots-updates-ur-care-field-care-services-cobot-applications/
+- Universal Robots, Service plan page: https://universal-robots.com/services/service-plan
+- Universal Robots, media kit: https://a.storyblok.com/f/169662/x/b95f9efbe4/09_2025_ur-mediakit.pdf
+- Manufacturing.net, Formic raises $50 million: https://www.manufacturing.net/automation/news/22977055/formic-raises-50-million-to-scale-physical-ai-across-us-manufacturing
+- The Robot Report, RobCo raises $100M: https://www.therobotreport.com/robco-raises-100m-scale-industrial-automation/
+- HP, SitePrint layout robot page: https://www.hp.com/us-en/printers/site-print/layout-robot.html
+- Dusty Robotics, savings calculator: https://dustyrobotics.com/contact/roi
+- Dusty Robotics, pricing page: https://dustyrobotics.com/pricing
+- Boston Dynamics, Spot product page: https://bostondynamics.com/products/spot/
+- Boston Dynamics, Orbit brochure (Site Hub): https://www.bostondynamics.com/orbit
+- TechCrunch, Asylon robotic security as a service: https://techcrunch.com/?p=3029747
+- German Bionic, Exia at CES 2026: https://www.germanbionic.com/news/ai-to-wear-german-bionic-presents-the-exia-robotic-exoskeleton-at-ces-2026
+- The Robot Report, German Bionic Exia: https://www.therobotreport.com/german-bionic-unveils-exia-ai-augmented-industrial-exoskeleton/
+- Pony.ai, full-year 2025 results: https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-scales-160-robotaxi-revenues-growth-yoy-and-500-fare
+- Waymo, Waymo for Business: https://waymo.com/blog/2025/09/waymo-for-business/
+- TechCrunch, Waymo for Business: https://techcrunch.com/2025/09/24/waymo-is-getting-into-the-corporate-travel-business
+- DoorDash, delivery partnership with Waymo: https://about.doordash.com/en-ca/news/waymo
+- Aethon, Zena RX page: https://aethon.com/zena-rx/
+- Aethon, hospital pharmacy robots: https://aethon.com/mobile-robots-for-hospital-pharmacy/
+- Aethon, robots in hospital design projects: https://aethon.com/mobile-robots-in-hospital-design-projects/
+- Diligent Robotics, FAQ: https://diligentrobots.com/faq
+- AWS Marketplace, Atinary SDLabs: https://aws.amazon.com/marketplace/pp/prodview-4lkrvlbc432qq
+- Shadow Robot, teleoperation system: https://www.shadowrobot.com/teleoperation
+- Linkerbot at CES 2026: https://www.roboticstomorrow.com/content.php?post=25982
+- Shadow Robot, telerobots page (consultancy): https://shadowrobot.com/telerobots
+- GeekWire, Agility Robotics after its Nasdaq debut: https://geekwire.com/2026/agility-robotics-co-founder-on-its-nasdaq-debut-lessons-from-amazon-and-the-future-of-work/
+- The Next Web, interview with Skild AI’s Abhinav Gupta: https://thenextweb.com/news/abhinav-gupta-skild-ai-robot-foundation-model-tnw-podcast
+- Brightpick, solution and pricing page: https://brightpick.ai/solution/
+- Brightpick, Robots-as-a-Service pricing: https://brightpick.ai/resources/robots-on-payroll/
+- Tech.eu, NEOintralogistics raises €3M: https://tech.eu/2026/01/20/neointralogistics-secures-eur3m-to-democratize-warehouse-automation-through-raas/
+- Carbon Robotics, Carbon AI page: https://carbonrobotics.com/carbon-ai
+- Carbon Robotics, LaserWeeder page: https://carbonrobotics.com/laserweeder
+- AgFunder News, Carbon Robotics interview: https://agfundernews.com/%F0%9F%8E%A5-carbon-robotics-100m-revenue-new-machine-and-a-path-to-ipo
+- RoboticsTomorrow, Novarc launches NovAI Autonomy: https://www.roboticstomorrow.com/news/2026/06/22/novarc-launches-novai-autonomy-as-part-of-novai-suite-and-expands-integration-to-yaskawa-and-abb-robots/26758/
+- Path Robotics, company fact sheet: https://www.path-robotics.com/llms-full.txt
+- Path Robotics, AW-3 page: https://www.path-robotics.com/aw-3-new/
+- Path Robotics, overview sheet: https://info.path-robotics.com/hubfs/Sales%20Enablement/Path%20Overview.pdf?hsLang=en
+- Path Robotics, Path Foundry page: https://path-robotics.com/weld-on
+- FreightWaves, Aurora details per-mile pricing: https://www.freightwaves.com/news/aurora-q2-earnings-driverless-truck-rates
+- FreightWaves, Aurora plans 30,000 driverless trucks: https://www.freightwaves.com/news/aurora-30000-driverless-trucks-2030-plan
+- Transport Topics, Aurora hardware as a service: https://www.ttnews.com/articles/aurora-trucks-target
+- Robotics & Automation News, Einride contracted revenue: https://roboticsandautomationnews.com/2026/11/18/einride-reports-76-percent-growth-in-contracted-revenue-as-autonomous-freight-operations-expand/107308/
+- Tevel, technology page: https://www.tevel-tech.com/technology/
+- AgFunder News, Four Growers: https://agfundernews.com/?p=35465
+- Dealroom, Tevel Aerobotics profile: https://dealroom.co/companies/tevel-aerobotics-technologies/
+- AgFunder News, DailyRobotics strawberry harvester: https://agfundernews.com/dailyrobotics-gears-up-for-commercial-launch-in-california-in-2026-with-robotic-strawberry-harvester
+
+## Drones
+
+Drones and ground robots in factories, depots and warehouses
+
+Three jobs — stock counts, inspection and security. US entry rules, who already operates and with whom.
+
+Public data collected; the rest needs conversations
+Data as of 15 Dec 2026
+Contacts for this topic
+US rules for drones and robots
+22 Dec 2025
+
+FCC added all foreign-produced drones and critical components to the Covered List: new models get no authorization. Exceptions — Blue UAS and products that count as US-made under Buy American; extended to 1 Jan 2028
+
+FCC, 2026
+23
+
+drone and drone-part makers held FCC Conditional Approval by 20 Nov 2026 (71 companies in all: drones, routers, robotics, inverters); each approval is tied to a plan to move production to the US
+
+FCC via DroneXL, Nov 2026
+up to 100%
+
+Section 232 duties on imported drones over 25 kg or with thermal imaging, their docks and critical components — from 3 Sep 2026. Blue UAS and Conditional Approval list get a 180-day delay
+
+White House; Holland & Knight; Greenberg Traurig, Aug 2026
+DCMA
+
+The Blue UAS list (drones cleared for DoD purchase) is run by the Defense Contract Management Agency since 2026; >50 platforms in early 2026
+
+DIU; The Drone Girl, Dec 2025
+420+
+
+storage locations tagged in a DLA pilot: lidar + RFID + AI build a 3D warehouse model (DLA Distribution Corpus Christi, live inventory). The Warehouse Utilization program follows NDAA direction
+
+Defense Logistics Agency, Jan 2026
+Jobs by site type
+Job	Warehouses	Factories	Depots and bases	Source
+Inventory counts	Yes: Corvus, Gather AI, Verity drones; Dexory ground scanner	Yes: Corvus also serves production plants	DLA pilot: lidar + RFID + AI build a 3D model of the warehouse (Jan 2026)	dla.mil
+Structural and equipment inspection	—	Yes: Gecko (energy, manufacturing), Percepto, Voliro, Skydio	Yes: Gecko inspects US Navy ships (contract ceiling $300M)	robotics247.com
+Perimeter security	Yes: Knightscope, Asylon (commercial clients)	Yes	Yes: Air Force contract for Asylon robot-dog perimeter security, Warner Robins (Jan 2026)	highergov.com
+Air + ground
+
+Companies that sell a drone together with something on the ground: a ground robot, or cameras on forklifts. They carry the “Air + ground” mark in the table below.
+
+Company	What is sold together	Source
+Corvus Robotics	Sells the Corvus One drone together with Trident, an AI camera mounted on forklifts that tracks pallet moves	corvus-robotics.com
+Gather AI	One platform uses forklift cameras for inventory in motion and drones for inventory at rest	gather.ai
+Asylon	Sells the Guardian drone and the DroneDog ground robot as one managed security service	asylonrobotics.com
+doks. solution	A drone carried on a ground rover counts pallet racking	doks-solution.com
+Companies
+Region: all
+US
+Europe
+Other
+Category: all
+Inspection
+Inspection and security
+Inventory drones
+Inventory scanning robots
+Military drones
+Security
+Company	What it does	HQ	US status	Fact	Site	Source
+Corvus RoboticsAir + ground	Inventory drones	🇺🇸 USA	Builds in the US	Designs and builds its drones in Mountain View, California; customers Southern Glazer's, GNC, ASICS, ArmorAll, Dermalogica, MSI Surfaces	corvus-robotics.com	mhi.org
+Gather AIAir + ground	AI for off-the-shelf drones and forklift cameras	🇺🇸 Pittsburgh, USA	US company	$40M (Feb 2026); bought rival Ware; dealer Burwell	gather.ai	techcrunch.com
+Verity	Inventory drones	🇨🇭 Switzerland	FCC Conditional Approval	About 200 warehouses worldwide; 2026 IERA robotics award (IFR); FCC Conditional Approval for US sales (May 2026)	verity.net	ifr.org
+dronelife.com
+Dexory	Ground scanning robot with a mast	🇬🇧 London; US HQ in Nashville	Foreign company	$165M (Oct 2025, incl. $100M Series C); customers GXO, Maersk, DB Schenker; live in 7 US states	dexory.com	mmh.com
+doks. solutionAir + ground	Inventory drones	🇩🇪 Kassel, Germany	Foreign company	doks.inventairy counts pallet racking with a drone carried on a ground rover; logos on its site include Henkel, Coca-Cola, GXO and XPO Logistics; founded in 2017	doks-solution.com	doks-solution.com
+Dane Technologies	Inventory scanning robots	🇺🇸 Maple Grove, MN, USA	US company	Dane AiR is an autonomous inventory-scanning robot for stores and distribution centres, built with Brain Corp’s BrainOS; the company also makes a camera-guided autonomous tug; founded in 1996	danetechnologies.com	danetechnologies.com
+Gecko Robotics	Wall-climbing robots, drones and sensors for inspection	🇺🇸 Pittsburgh, USA	US company	US Navy and GSA raised the contract ceiling from $71M to $300M (Oct 2026); also the Air Force	geckorobotics.com	robotics247.com
+Skydio	Drones and docks	🇺🇸 USA	On the Blue UAS list	X10, Dock for X10 and indoor R10 added to Blue UAS (Jul 2026)	skydio.com	skydio.com
+Percepto	Drone-in-a-box for inspection and security	🇮🇱 Israel	FCC Conditional Approval	Air Max got FCC Conditional Approval (6 Nov 2026)	percepto.com	fcc.gov
+AsylonAir + ground	Security drones and robot dogs (Spot-based) as a service	🇺🇸 Pennsylvania, USA	US company	Drones and robot dogs for security; the Air Force is testing them for aircraft inspection at Warner Robins (Jul 2026); raised $45M+	asylonrobotics.com	inquirer.com
+Knightscope	Ground security robots + guards	🇺🇸 California, USA (Nasdaq: KSCP)	Builds in the US	Q1 2026 revenue $6.0M (+106%); ≈70% recurring	knightscope.com	ir.knightscope.com
+TEKEVER	Military surveillance drones (AR3, AR5)	🇵🇹 Lisbon, Portugal	Foreign company	Chosen by the UK for CORVUS, the British Army’s surveillance programme worth up to £400M over 10 years; $580M Series D at $6.4B (Sep 2026); offices in the UK, US, France, Estonia and Germany	tekever.com	tech.eu
+tekever.com
+Quantum Systems	Military reconnaissance drones (Vector)	🇩🇪 Germany; US arm in Moorpark, CA	On the Blue UAS list	Vector added to the US Blue UAS list (Aug 2025); US Army contract of $15.3M for Vector AI (Apr 2026); $1.2B Series D at $8B (Jul 2026)	quantum-systems.com	defence-industry.eu
+soldiersystems.net
+Flyability	Indoor inspection drones (Elios 3)	🇨🇭 Switzerland	Foreign company	Customers in 60+ countries in power, oil & gas, chemicals, maritime and public safety (Sep 2026)	flyability.com	s-ge.com
+ANYbotics	Legged inspection robots (ANYmal)	🇨🇭 Zurich, Switzerland	Foreign company	Customers include Equinor, ENI, Petrobras, SLB and Siemens Energy; >$150M raised (Sep 2025); ANYmal X for explosive zones due in 2026	anybotics.com	therobotreport.com
+Azur Drones	Security drone-in-a-box (Skeyetech)	🇫🇷 Mérignac, France	Foreign company	62,000+ autonomous beyond-line-of-sight flights; deployed in 11 countries; being acquired by Tonner Drones (Aug 2026)	azurdrones.com	thedefensepost.com
+Voliro	Contact-inspection drone (Voliro T)	🇨🇭 Zurich, Switzerland	FCC Conditional Approval	FCC Conditional Approval for the Voliro T (30 Oct 2026)	voliro.com	thedroneu.com
+What public data does not show
+Which job matters most at a given site, how often counts are needed and what access rules apply on a military site — only the customer knows.
+Prices are not published: Corvus, for example, sells as a service.
+
+Links:
+- FCC: https://docs.fcc.gov/public/attachments/DA-26-761A1.pdf
+- FCC via DroneXL: https://dronexl.co/2026/11/21/fcc-conditional-approvals-23-drone-makers-71-companies-onshoring/
+- White House; Holland & Knight; Greenberg Traurig: https://www.hklaw.com/en/insights/publications/2026/08/drone-tariffs-prepare-for-takeoff-what-companies-need-to-know-now
+- DIU; The Drone Girl: https://www.diu.mil/latest/dius-blue-uas-list-to-transition-to-dcma
+- Defense Logistics Agency: https://www.dla.mil/About-DLA/News/News-Article-View/Article/4384086/dla-showcases-tech-to-modernize-military-logistics/
+- dla.mil: https://www.dla.mil/About-DLA/News/News-Article-View/Article/4384086/dla-showcases-tech-to-modernize-materiel-management/
+- robotics247.com: https://www.robotics247.com/article/gecko-robotics-quadruples-u.s-navy-contract-to-300m-to-support-military-readiness
+- highergov.com: https://www.highergov.com/contract/FA857126C0016/
+- corvus-robotics.com: https://www.corvus-robotics.com/
+- gather.ai: https://www.gather.ai/
+- asylonrobotics.com: https://www.asylonrobotics.com/
+- doks-solution.com: https://www.doks-solution.com/
+- mhi.org: https://www.mhi.org/members/96287
+- techcrunch.com: https://techcrunch.com/2026/02/09/gather-ai-maker-of-curious-warehouse-drones-lands-40m-led-by-keith-blocks-firm/
+- verity.net: https://verity.net/
+- ifr.org: https://ifr.org/ifr-press-releases/news/iera-award-2026-goes-to-flying-warehouse-robots-by-verity
+- dronelife.com: https://dronelife.com/2026/05/27/fcc-drone-exemption-list-blueflite-verity-air-vev/
+- dexory.com: https://www.dexory.com/
+- mmh.com: https://www.mmh.com/article/dexory_closes_100_million_funding_round/Inventory_Management
+- danetechnologies.com: https://www.danetechnologies.com/
+- geckorobotics.com: https://www.geckorobotics.com/
+- skydio.com: https://www.skydio.com/
+- skydio.com: https://www.skydio.com/blog/skydio-blue-uas-cleared-list-2026
+- percepto.com: https://percepto.com/
+- fcc.gov: https://www.fcc.gov/supplychain/coveredlist
+- inquirer.com: https://www.inquirer.com/business/asylon-robotics-air-force-contract-airplane-inspections-20260713.html
+- knightscope.com: https://www.knightscope.com/
+- ir.knightscope.com: https://ir.knightscope.com/ceo-letter
+- tekever.com: https://www.tekever.com/
+- tech.eu: https://tech.eu/2026/09/23/tekever-raises-580m-series-d-at-6-4b-valuation/
+- quantum-systems.com: https://www.quantum-systems.com/
+- defence-industry.eu: https://defence-industry.eu/quantum-systems-vector-ai-selected-for-u-s-army-suas-program/
+- soldiersystems.net: https://soldiersystems.net/2025/08/07/quantum-systems-vector-uas-added-to-us-dods-blue-uas-list/
+- flyability.com: https://www.flyability.com/
+- s-ge.com: https://www.s-ge.com/export/en/articles/member-month/flyability-sa-reinventing-industrial-inspection-indoor-drones
+- anybotics.com: https://www.anybotics.com/
+- therobotreport.com: https://www.therobotreport.com/anybotics-earns-strategic-investment-from-climate-investment/
+- azurdrones.com: https://www.azurdrones.com/
+- thedefensepost.com: https://thedefensepost.com/2026/08/28/tonner-drones-azur-acquisition/
+- voliro.com: https://www.voliro.com/
+- thedroneu.com: https://www.thedroneu.com/blog/fcc-covered-list-exemption-xcraft-nano-black-ops-flykr-conditional-approval/
 
 ## Depots
 
@@ -3502,15 +4205,115 @@ Links:
 - source: https://sam.gov/opp/e00f6563e0c84a04adc0a36215663e15/view
 - source: https://www.army.mil/article/293815
 
+## Other areas
+
+Other places and robot types
+
+Yards, airports and mines outside the plant, plus truck loading and humanoids: where they already work and who builds them.
+
+Public data collected; the rest needs conversations
+Data as of 15 Dec 2026
+Contacts for this topic
+Sites
+Distribution yards (moving trailers)
+Outrider signed a five-year commercial agreement with YMX Logistics for autonomous electric yard trucks (Oct 2026) AJOT
+Fernride runs driverless terminal tractors at HHLA TK Estonia near Tallinn, the first TÜV SÜD certification of its kind (Jul 2025) electrive
+Einride runs cab-less autonomous trucks daily for EASE Logistics in Ohio and for Lidl in Germany (2026) Robotics & Automation News
+Airports (baggage and cargo)
+Aurrigo's (🇬🇧 UK) Auto-DollyTug is deployed at Cincinnati (CVG), Amsterdam Schiphol and Zurich (with Swissport) airports; ≈£1M contract at Teesside Passenger Terminal Today (Aug 2025)
+Changi Airport will expand its autonomous tractor fleet to 24 by 2027 Airport World
+Players: Aurrigo (🇬🇧 UK), AeroVect (🇺🇸 US), TractEasy (TLD–EasyMile JV, France) Arthur D. Little
+TractEasy’s EZTow, driven by EasyMile software, runs 120 autonomous missions a day at Lufthansa Cargo’s Frankfurt hub (Apr 2026) EasyMile
+Mines and quarries
+Komatsu commissioned its 1,000th autonomous haul truck (Apr 2026, Nevada Gold Mines, US); the fleet has moved 11.5B t Komatsu
+Caterpillar is taking autonomy from mines to quarries: Luck Stone (Virginia) — 1M t; Carmeuse (Michigan) — deal in May 2026 Caterpillar
+Truck loading at the dock
+Slip Robotics (Georgia) raised a $60M Series C in December 2026; $105M in total Material Handling 24/7
+SlipBots run in 24/7 production at Valeo, John Deere, GE Appliances and Nissan; Slip sells them as a service (Feb 2026) Business Wire (Slip Robotics)
+DHL Group signed an MOU for 1,000+ more Boston Dynamics Stretch robots that unload containers and trailers (2025) DHL Group
+Humanoids
+Agility Robotics began trading on Nasdaq (AGLT) on 5 Nov 2026 at about $2.5B before new money, raising about $465M GeekWire
+Digit has logged 65,000+ hours at nine customer sites, including GXO, Schaeffler, AGCO, Mercado Libre and Toyota Canada; Digit 5 deliveries start in 2027 The Robot Report
+Per Agility’s filings, one unnamed customer committed to a $300M, three-year contract for 1,000 Digit 5 robots GeekWire
+UK-based Humanoid signed a binding deal with Schaeffler for 1,000+ wheeled humanoids by 2032; first at two German sites from Dec 2026 Robotics 24/7
+Companies
+Region: all
+US
+Europe
+Asia
+Category: all
+Airports
+Humanoids
+Mines and quarries
+Outdoor sites
+Truck loading
+Yards
+Company	Where it works	HQ	Fact	Site	Source
+Outrider	Distribution yards	🇺🇸 Colorado, USA	Autonomous electric yard trucks; five-year agreement with YMX Logistics (Oct 2026)	outrider.ai	ajot.com
+Burro	Outdoor, farms and industrial sites	🇺🇸 USA	Outdoor towing robots up to 6,000 lb; $30M (Dec 2026)	burro.ai	siliconangle.com
+Aurrigo International	Airports	🇬🇧 Coventry, UK	Auto-DollyTug: tug and container dolly in one vehicle; deployed at CVG, Schiphol and Zurich	aurrigo.com	passengerterminaltoday.com
+Komatsu (FrontRunner)	Mines	🇯🇵 Japan	1,000 autonomous haul trucks (Apr 2026)	komatsu.com	komatsu.com
+Caterpillar (MineStar Command)	Mines and quarries	🇺🇸 Irving, TX	Cat MineStar Command autonomous hauling: Carmeuse is deploying it on 777 trucks at its Drummond Island quarry, Michigan (May 2026)	cat.com	cat.com
+Cyngn	Plants, warehouses, farms	🇺🇸 California, USA	DriveMod Tugger at WEG's Bluffton, Indiana plant: moves motor parts between machining and the warehouse, up to 60 pallets a day (Mar 2026)	cyngn.com	cyngn.com
+Slip Robotics	Truck loading	🇺🇸 Norcross, GA	$60M Series C, Dec 2026	—	materialhandling247.com
+Boston Dynamics (Stretch)	Truck and container unloading	🇺🇸 Massachusetts, US	DHL MOU for 1,000+ more Stretch robots	bostondynamics.com	group.dhl.com
+Agility Robotics	Humanoids	🇺🇸 Salem, OR	Listed on Nasdaq, Nov 2026	—	therobotreport.com
+EasyMile / TractEasy (TLD Robotics)	Airports	🇫🇷 Toulouse, France	EZTow autonomous tow tractor: 120 autonomous missions a day at Lufthansa Cargo, Frankfurt (Apr 2026); also Narita and Dubai DWC	easymile.com	easymile.com
+easymile.com
+Einride	Yards and hub-to-hub freight	🇸🇪 Stockholm, Sweden	Cab-less autonomous trucks in daily freight runs for EASE Logistics in Ohio and Lidl in Germany; 10 autonomous and 260+ electric trucks (Nov 2026)	einride.tech	roboticsandautomationnews.com
+globenewswire.com
+Fernride	Ports and yards	🇩🇪 Munich, Germany	First TÜV SÜD-certified autonomous terminal tractor, driverless at HHLA TK Estonia (Jul 2025); €75M raised, moving into defence logistics (Sep 2025)	fernride.com	electrive.com
+tech.eu
+Humanoid (SKL Robotics)	Humanoids	🇬🇧 London, UK	Binding deal with Schaeffler for 1,000+ wheeled humanoids by 2032; first at two German sites from Dec 2026	thehumanoid.ai	robotics247.com
+What public data does not show
+FAA rules for autonomous ramp vehicles are still forming: US pilots are running (Cincinnati airport).
+Public humanoid figures are pilot hours and committed orders, not counts of robots in daily use.
+
+Links:
+- AJOT: https://www.ajot.com/news/ymx-logistics-and-outrider-establish-strategic-partnership-to-accelerate-autonomous-yard-operations
+- electrive: https://www.electrive.com/2025/07/22/fernride-starts-driverless-port-operations-in-estonia
+- Robotics & Automation News: https://roboticsandautomationnews.com/2026/11/18/einride-reports-76-percent-growth-in-contracted-revenue-as-autonomous-freight-operations-expand/107308/
+- Passenger Terminal Today (Aug 2025): https://www.passengerterminaltoday.com/news/technology/aurrigo-signs-1m-contract-for-autonomous-systems-at-teesside-international-airport.html
+- Airport World: https://airport-world.com/?p=1026981
+- Arthur D. Little: https://prism.adlittle.com/?p=4556
+- EasyMile: https://easymile.com/en/news-insights/easymile-powers-120-daily-autonomous-missions-at-lufthansa-cargo-frankfurt
+- Komatsu: https://www.komatsu.com/en-us/newsroom/2026/komatsu-becomes-first-oem-to-commission-1000-ultra-class-autonomous-haul-trucks
+- Caterpillar: https://www.cat.com/en_US/news/machine-press-releases/caterpillar-and-luck-stone-celebrate-one-million-tons-hauled-autonomously-at-bull-run-quarry.html
+- Material Handling 24/7: https://www.materialhandling247.com/article/autonomous_materials_handling_robotics_company_raises_60_million_in_new_funding
+- Business Wire (Slip Robotics): https://www.businesswire.com/news/home/20260203445860/en
+- DHL Group: https://group.dhl.com/en/media-relations/press-releases/2025/dhl-group-signs-mou-with-boston-dynamics-and-accelerates-cross-business-automation-strategy.html
+- GeekWire: https://geekwire.com/2026/agility-robotics-co-founder-on-its-nasdaq-debut-lessons-from-amazon-and-the-future-of-work/
+- The Robot Report: https://www.therobotreport.com/agility-robotics-begins-trading-on-nasdaq/
+- Robotics 24/7: https://www.robotics247.com/article/humanoid-to-deploy-thousands-of-its-humanoid-robots-on-schaeffler-factory-floors
+- outrider.ai: https://www.outrider.ai/
+- burro.ai: https://burro.ai/
+- siliconangle.com: https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/
+- aurrigo.com: https://aurrigo.com/
+- komatsu.com: https://www.komatsu.com/
+- cat.com: https://www.cat.com/
+- cat.com: https://www.cat.com/en_IN/news/machine-press-releases/carmeuse-selects-caterpillars-autonomous-hauling-solution-to-deploy-at-drummond-island-operation.html
+- cyngn.com: https://www.cyngn.com/
+- cyngn.com: https://www.cyngn.com/pr/weg-electric-motor-facility
+- bostondynamics.com: https://bostondynamics.com/
+- easymile.com: https://easymile.com/
+- easymile.com: https://easymile.com/en/news-insights/easymile-technology-powers-japan-s-first-level-4-autonomous-towing-at-narita-international-airport-2
+- einride.tech: https://www.einride.tech/
+- globenewswire.com: https://globenewswire.com/news-release/2026/11/18/3405471/0/en/einride-provides-q3-2026-business-update.html
+- fernride.com: https://fernride.com/
+- tech.eu: https://tech.eu/2025/09/04/fernride-bags-eur18m-series-a-extension-as-it-expands-into-defence/
+- thehumanoid.ai: https://thehumanoid.ai/
+
 ## Contacts
 
 Company contacts
 
 Every company from these pages in one list. Official company websites only; no personal contacts.
 
-Data as of 14 Dec 2026
+Data as of 15 Dec 2026
 Topic: all
 Buyers
+Integrators
+Tuggers
 Mobile arms
 Pallet movers
 Site contracts
@@ -3523,9 +4326,9 @@ Europe
 Asia
 Other
 
-Showing 110
+Showing 142
 
-Main topics 73
+Main topics 105
 Company	Topic	What it does	Site	Source of fact
 DHL Supply Chain	Buyers	Robust.AI Carter cart robots under a five-year strategic alliance (Dec 2025)	dhl.com	businesswire.com
 WEG (Bluffton, Indiana)	Buyers	Cyngn DriveMod Tugger moves motor parts between machining and the warehouse, up to 60 pallets a day (Mar 2026)	weg.net	cyngn.com
@@ -3541,7 +4344,7 @@ Army Materiel Command (OIB)	Buyers	Meeting venue: News and modernization project
 Standard Bots	Mobile arms	$200M Series C at $1B valuation (Jun 2026); list price of its base arm $37K (company site)	standardbots.com	therobotreport.com
 Productive Robotics	Mobile arms	OB7 line; also Blaze Mobile, a welding cobot that moves to the part	productiverobotics.com	productiverobotics.com
 Universal Robots (Teradyne)	Mobile arms	With MiR sells the MC600 mobile cobot (MiR600 base + UR20/UR30 arm)	universal-robots.com	universal-robots.com
-ABB Robotics	Mobile arms	Sale of ABB Robotics to SoftBank for $5.4B was blocked (Nov 2026)	new.abb.com	robotics247.com
+ABB Robotics	Mobile arms	Sale of ABB Robotics to SoftBank for $5.4B was blocked (Nov 2026)	abb.com	robotics247.com
 Yaskawa Motoman	Mobile arms	A Yaskawa dual-arm robot on a mobile platform already works at Hirotec America	motoman.com	motoman.com
 KUKA	Mobile arms	KUKA AMP went live at a major North American car plant in Ohio: 285 robots, 60,000+ connected devices (Aug 2026)	kuka.com	automation.com
 NEURA Robotics	Mobile arms	Series C of up to $1.4B (Jun 2026); order book and pipeline above $1B (company figure)	neura-robotics.com	therobotreport.com
@@ -3569,6 +4372,8 @@ Corvus Robotics	Drones	Inventory drones	corvus-robotics.com	mhi.org
 Gather AI	Drones	AI for off-the-shelf drones and forklift cameras	gather.ai	techcrunch.com
 Verity	Drones	Inventory drones	verity.net	ifr.org
 Dexory	Drones	Ground scanning robot with a mast	dexory.com	mmh.com
+doks. solution	Drones	Inventory drones	doks-solution.com	doks-solution.com
+Dane Technologies	Drones	Inventory scanning robots	danetechnologies.com	danetechnologies.com
 Gecko Robotics	Drones	Wall-climbing robots, drones and sensors for inspection	geckorobotics.com	robotics247.com
 Skydio	Drones	Drones and docks	skydio.com	skydio.com
 Percepto	Drones	Drone-in-a-box for inspection and security	percepto.com	fcc.gov
@@ -3600,6 +4405,36 @@ ARX Robotics	Depots	Gereon ground robots; contract for several hundred robots fo
 DIU — Commercial Solutions Opening	Depots	Meeting venue: Entry point for commercial companies into the US DoD: open solicitations and a short solution brief	diu.mil	diu.mil
 SAM.gov	Depots	Meeting venue: Official US federal procurement site: depot and base tenders	sam.gov	sam.gov
 Army Materiel Command (OIB)	Depots	Meeting venue: News and modernization projects across the 23 depots, arsenals and plants	army.mil	army.mil
+MiR (Mobile Industrial Robots)	Tuggers	MiR250 Hook: tows 500 kg	mobile-industrial-robots.com	mobile-industrial-robots.com
+igus	Tuggers	ReBeLMove Pro: tows 900 kg with the Hooktrolley add-on; carries 250 kg on its deck	igus.de	press.igus.eu
+SAFELOG	Tuggers	S3 tow: tows 500 kg	safelog.de	safelog.de
+ABB Robotics	Tuggers	Flexley Tug AMR T702: tows trolleys up to 2,000 kg; tow force 1,600 N	abb.com	abb.com
+Collaborative Robotics (Cobot)	Tuggers	Proxie Gen 2: tows carts up to 680 kg (1,500 lb); lifts 100 kg	co.bot	therobotreport.com
+wheel.me	Tuggers	Genius 2: tows cart load 250 kg on four wheels; the same page also gives 400 kg (BeeWaTec’s figures)	wheel.me	wheel.me
+Robust.AI	Tuggers	Carter: tows robot cart, 100 kg	robust.ai	robust.ai
+Seegrid	Tuggers	Tow Tractor S7: tows 4,536 kg (10,000 lb)	seegrid.com	seegrid.com
+Vecna Robotics	Tuggers	ATG: tows 4,500 kg (9,920 lb)	vecnarobotics.com	vecnarobotics.com
+Cyngn	Tuggers	DriveMod Tugger: tows 5,443 kg (12,000 lb), plus 227 kg on deck	cyngn.com	cyngn.com
+Hyster-Yale	Tuggers	Hyster Atlas LO150TR: tows 6,800 kg (15,000 lb)	hyster.com	hyster.com
+Jungheinrich	Tuggers	EZS 350a: tows 5,000 kg	jungheinrich.co.uk	jungheinrich.co.uk
+KION (Linde Material Handling)	Tuggers	P-MATIC: tows 3,000–5,000 kg	linde-mh.com	linde-mh.com
+Kivnon	Tuggers	K10: tows 5,000 kg	kivnon.com	kivnon.com
+MasterMover	Tuggers	TOW AGV range: tows up to 20,000 kg	mastermover.com	mastermover.com
+FORTNA	Integrators	Designs and builds automated distribution centres	fortna.com	fortna.com
+Hy-Tek Intralogistics	Integrators	Warehouse and distribution-centre integrator with a 20,000 sq ft innovation lab near the Cincinnati–Northern Kentucky airport	hy-tek.com	hy-tek.com
+Peak Technologies	Integrators	Describes itself as a system integrator of digital supply chain, retail and mobile workforce solutions; partnered with Dexory on 10 Dec 2025 and provides deployment and customer support	peaktech.com	peaktech.com
+Abel Womack	Integrators	Raymond authorised sales and service centre that also sells and integrates robots	abelwomack.com	abelwomack.com
+RobotLAB	Integrators	Sells, deploys, trains and services commercial robots through local offices	robotlab.com	robotlab.com
+Formic	Integrators	Installs and runs robots in US factories for one monthly fee covering robot, software, maintenance and financing	formic.co	manufacturing.net
+C5MI	Integrators	SAP partner providing supply chain and IT operations solutions for federal and commercial clients; its SAP deployment for the Defense Logistics Agency is live at 113 sites	c5mi.com	c5mi.com
+SVT Robotics	Integrators	SOFTBOT platform connects warehouse robots and systems from different makers to the warehouse software	svtrobotics.com	svtrobotics.com
+Infios (formerly Körber Supply Chain Software)	Integrators	Supply chain software (WMS, TMS, OMS); named by Dexory as a partner	infios.com	infios.com
+Swisslog	Integrators	Global warehouse automation integrator; integrates AutoStore systems alongside its own technology	swisslog.com	swisslog.com
+Element Logic	Integrators	Warehouse automation and intralogistics provider, founded in 1985 in Norway; builds AutoStore systems; Ranpak is its strategic global packaging partner	elementlogic.net	elementlogic.net
+RARUK Automation	Integrators	UK robotics and automation company; distributor of Universal Robots and MiR mobile robots	rarukautomation.com	rarukautomation.com
+JUGARD+KÜNSTNER	Integrators	Automation supplier that sells robots from several makers	jk.de	jk.de
+Reeco Automation	Integrators	UK supplier of robot palletising, autonomous mobile robots and end-of-line automation (addresses in Newtown, Powys and Bradford)	reeco.co.uk	reeco.co.uk
+Unchained Robotics	Integrators	Online seller of robots, grippers, cameras and software from many makers; also makes its own palletizer	unchainedrobotics.de	unchainedrobotics.de
 Other 37
 Company	Topic	What it does	Site	Source of fact
 GXO Logistics	Buyers	Agility Digit humanoids	gxo.com	mmh.com
@@ -3633,7 +4468,7 @@ SVT Robotics	Site contracts	Software that connects robots from different makers 
 InOrbit	Site contracts	Software to observe, operate and coordinate fleets of robots from different makers	inorbit.ai	cbinsights.com
 RobCo	Site contracts	Robots as a service on a recurring fee for factory automation; customers in a dozen US states; plant in Austin, Texas; valued above $1B (Oct 2026)	rob.co	therobotreport.com
 Sereact	Site contracts	AI picking robots run as a service: Sereact operates and maintains them; RaaS deals with Otto Group (🇵🇱 Poland) and Zalando with CEVA (Germany, Poland) in Oct 2026	sereact.ai	intelligentcio.com
-Ocado Group	Site contracts	Grocers pay recurring fees for Ocado’s robotic fulfilment centres (13 grocery partners); Technology Solutions revenue £561M in FY2025; Kroger and Sobeys closed sites in 2026; listed in London	ocadogroup.com	ocadogroup.com
+Ocado Group	Site contracts	Grocers pay recurring fees for Ocado’s robotic fulfilment centres; Technology Solutions revenue £561M in FY2025; the Kroger and Sobeys partnerships were reset after four site closures; listed in London	ocadogroup.com	ocadogroup.com
 Einride	Site contracts	Freight capacity as a service with electric and autonomous trucks: 40+ customers; contracted annual recurring revenue $167M (Nov 2026); listed on Nasdaq	einride.tech	roboticsandautomationnews.com
 Element Logic	Site contracts	Automation as a Service (Sep 2025): one subscription covers an AutoStore system, software, monitoring, maintenance and upgrades, with no upfront investment; Equinor signed for its Mongstad site (Feb 2026); world’s largest AutoStore partner, 400+ customers	elementlogic.net	elementlogic.net
 SYNAOS	Site contracts	Cloud platform that runs AMRs, AGVs and manual forklifts from 80+ makers through the VDA 5050 standard; Volkswagen Commercial Vehicles runs 125+ robots from two makers on it in Hannover (Oct 2026)	synaos.com	aws.amazon.com
@@ -3668,7 +4503,7 @@ Links:
 - productiverobotics.com: https://www.productiverobotics.com/
 - universal-robots.com: https://www.universal-robots.com/
 - universal-robots.com: https://www.universal-robots.com/news-and-media/news-center/new-us-operations-hub-to-open-in-2026/
-- new.abb.com: https://new.abb.com/
+- abb.com: https://www.abb.com/global/en/areas/robotics
 - robotics247.com: https://www.robotics247.com/article/softbanks-proposed-5.4b-acquisition-of-abb-robotics-blocked-by-china/abb_group
 - motoman.com: https://www.motoman.com/
 - motoman.com: https://www.motoman.com/en-us/about/media-center/news/july-2025/yaskawa-america-announces-new-robotics-manufacturi
@@ -3719,6 +4554,8 @@ Links:
 - ifr.org: https://ifr.org/ifr-press-releases/news/iera-award-2026-goes-to-flying-warehouse-robots-by-verity
 - dexory.com: https://www.dexory.com/
 - mmh.com: https://www.mmh.com/article/dexory_closes_100_million_funding_round/Inventory_Management
+- doks-solution.com: https://www.doks-solution.com/
+- danetechnologies.com: https://www.danetechnologies.com/
 - geckorobotics.com: https://www.geckorobotics.com/
 - robotics247.com: https://www.robotics247.com/article/gecko-robotics-quadruples-u.s-navy-contract-to-300m-to-support-military-readiness
 - skydio.com: https://www.skydio.com/
@@ -3767,6 +4604,41 @@ Links:
 - janes.com: https://www.janes.com/defence-intelligence-insights/defence-news/industry/ukraine-conflict-milrem-expects-to-deliver-over-150-themis-ugvs-for-ukrainian-army-by-end-of-2026
 - arx-robotics.com: https://www.arx-robotics.com/
 - gtai.de: https://www.gtai.de/de/trade/wirtschaftsumfeld/hunderte-bodendrohnen-fuer-die-ukraine-2007810
+- mobile-industrial-robots.com: https://mobile-industrial-robots.com/products/applications/mir250-hook
+- igus.de: https://www.igus.de/robolink/aufbau-fuer-agv
+- press.igus.eu: https://press.igus.eu/rebelmove-pro-modular-robot-platform-for-logistics-assembly-and-handling/
+- safelog.de: https://www.safelog.de/en/
+- safelog.de: https://www.safelog.de/en/wp-content/uploads/sites/2/2026/08/SAFELOG_Datasheet_S3-tow_EN.pdf
+- abb.com: https://www.abb.com/global/en/areas/robotics/products/mobile-robots/flexley-tug/amr-t702
+- wheel.me: https://www.wheel.me/
+- robust.ai: https://www.robust.ai/carter
+- seegrid.com: https://seegrid.com/autonomous-mobile-robots/tow-tractor-s7-amr/
+- vecnarobotics.com: https://www.vecnarobotics.com/wp-content/uploads/2026/03/Tear-Sheet-ATG.pdf
+- cyngn.com: https://cyngn.com/vehicles/autonomous-tugger
+- hyster.com: https://www.hyster.com/en-us/north-america/why-hyster/press-releases/2025/hyster-launches-revolutionary-new-lift-truck-automation-solution/
+- hyster.com: https://www.hyster.com/globalassets/coms/hyster/north-america/documents/trucks/tow-tractors/3012het2sp003_e_en-us_automated-tow-tractor-tech-guide.pdf
+- jungheinrich.co.uk: https://jungheinrich.co.uk/automation/mobile-robots/load-towing-indoor/ezs-350a-108418
+- linde-mh.com: https://www.linde-mh.com/en/Products/Automated-Trucks/P-Matic/
+- kivnon.com: https://kivnon.com/en/k10-model
+- mastermover.com: https://www.mastermover.com/automated-guided-vehicles-agv-campaign
+- fortna.com: https://www.fortna.com/
+- fortna.com: https://www.fortna.com/about/
+- hy-tek.com: https://www.hy-tek.com/
+- peaktech.com: https://www.peaktech.com/
+- peaktech.com: https://www.peaktech.com/press-releases/peak-technologies-announces-strategic-partnership-with-dexory-to-enhance-ai-driven-warehouse-automation/
+- abelwomack.com: https://www.abelwomack.com/
+- abelwomack.com: https://www.abelwomack.com/robotics/
+- robotlab.com: https://www.robotlab.com/
+- c5mi.com: https://www.c5mi.com/
+- svtrobotics.com: https://www.svtrobotics.com/
+- infios.com: https://www.infios.com/
+- swisslog.com: https://www.swisslog.com/
+- swisslog.com: https://www.swisslog.com/en-us/about-swisslog
+- elementlogic.net: https://www.elementlogic.net/
+- rarukautomation.com: https://www.rarukautomation.com/
+- jk.de: https://jk.de/
+- reeco.co.uk: https://www.reeco.co.uk/
+- unchainedrobotics.de: https://unchainedrobotics.de/en/
 - gxo.com: https://gxo.com/
 - mmh.com: https://www.mmh.com/article/agility_robotics_begins_trading_on_nasdaq/mmh_may_2020
 - schaeffler.com: https://www.schaeffler.com/
@@ -3810,7 +4682,6 @@ Links:
 - tech.eu: https://tech.eu/2026/01/20/neointralogistics-secures-eur3m-to-democratize-warehouse-automation-through-raas/
 - geekwire.com: https://geekwire.com/2026/agility-robotics-co-founder-on-its-nasdaq-debut-lessons-from-amazon-and-the-future-of-work/
 - businesswire.com: https://www.businesswire.com/news/home/20260330703849/en/
-- svtrobotics.com: https://www.svtrobotics.com/
 - dhl.com: https://www.dhl.com/us-en/home/press/press-archive/2026/dhl-supply-chain-accelerates-automation-deployments-with-svt-robotics-softbot-platform.html
 - inorbit.ai: https://www.inorbit.ai/
 - cbinsights.com: https://www.cbinsights.com/investor/inorbit
@@ -3818,8 +4689,7 @@ Links:
 - sereact.ai: https://sereact.ai/
 - intelligentcio.com: https://www.intelligentcio.com/eu/2026/11/02/otto-group-and-sereact-deploy-nvidia-physical-ai-robots-at-polish-logistics-centre/
 - ocadogroup.com: https://www.ocadogroup.com/
-- ocadogroup.com: https://www.ocadogroup.com/investors/kpis
-- elementlogic.net: https://www.elementlogic.net/
+- ocadogroup.com: https://www.ocadogroup.com/investors/results-and-presentations/ocado-group-full-year-results-2025
 - elementlogic.net: https://www.elementlogic.net/uk/news/why-own-automation-when-you-can-subscribe-to-it/
 - synaos.com: https://www.synaos.com/
 - aws.amazon.com: https://aws.amazon.com/blogs/industries/from-chaos-to-control-transforming-intralogistics-using-synaos-on-aws/
@@ -3834,10 +4704,11 @@ How the site works and where the data comes from
 
 The rules behind the figures, and every source.
 
-Data as of 14 Dec 2026
+Data as of 15 Dec 2026
 How to use it
 Markets: 25 AI-robotics markets ranked by 2026 size. Tap a market for its sources, leaders and deals.
 Money and Buyers cover where money goes and who buys. Mobile arms, Pallet movers, Site contracts, Drones, Depots and Other areas each cover one topic from public data.
+Tuggers, Integrators, Events and Add-ons were added on 15 December 2026: makers of cart-towing robots, who sells and installs robots, where buyers and partners meet, and what is sold besides the robot.
 Contacts: every company from these pages in one list, with official websites.
 Every list starts with the main topics: cart-towing and mobile robots, inventory drones, mobile arms, pallet movers, site contracts and depots. Everything else follows under Other, and the Other areas tab sits apart at the end of the menu.
 Two groups of robots carry a colour mark. Yellow is Group A: cart-towing robots, mobile robots and inventory drones. Green is Group B: arms on mobile bases and pallet movers.
@@ -3851,6 +4722,8 @@ What was checked
 Every figure was matched to its source text on 13–14 December 2026.
 Company websites were checked: each link goes to the company's official site.
 Investor names link to each firm’s official website, confirmed on 14 December 2026. Names without a confirmed website stay as plain text.
+Facts on the tabs added on 15 December 2026 were read that day on the maker’s, organiser’s or publisher’s own page; add-on lines were matched to their sources on 14–15 December 2026.
+On 15 December 2026 every source link was opened in a browser; links that no longer opened were replaced with a working source, or the fact was removed.
 How market sizes on the “Markets” tab were calculated
 
 Market size is expected 2026 revenue in US dollars from the most reliable source for the niche. Order of choice: 1) leading companies' filings; 2) analysts who count actual shipments (IDC, Interact Analysis, Counterpoint); 3) standard reports with the narrowest, most precise market definition. Growth is the forecast compound annual growth rate (CAGR). Data checked on 14 December 2026: every link opened, every figure matched against the source it points to.
@@ -3881,7 +4754,7 @@ AI Welding Robots: Estimate from Path Robotics
 Inventory Drones (Warehouse Stock Counting): Intel Market Research
 Autonomous Trucks (L4): Estimate from Aurora filings
 Robotic Fruit Harvesters: LP Information
-All sources for the research tabs: 206 sources
+All sources for the research tabs: 381 sources
 Material Handling 24/7 materialhandling247.com
 GeekWire geekwire.com
 SiliconANGLE siliconangle.com
@@ -4012,6 +4885,8 @@ highergov.com highergov.com
 mhi.org mhi.org
 ifr.org ifr.org
 mmh.com mmh.com
+doks-solution.com doks-solution.com
+danetechnologies.com danetechnologies.com
 skydio.com skydio.com
 fcc.gov fcc.gov
 inquirer.com inquirer.com
@@ -4027,7 +4902,6 @@ Airport World airport-world.com
 Arthur D. Little prism.adlittle.com
 Komatsu komatsu.com
 Caterpillar cat.com
-Skillings Mining Review skillings.net
 GeekWire geekwire.com
 The Robot Report therobotreport.com
 Robotics 24/7 robotics247.com
@@ -4064,7 +4938,6 @@ SiliconANGLE siliconangle.com
 CB Insights cbinsights.com
 FashionNetwork us.fashionnetwork.com
 Tech.eu (Series B alone) tech.eu
-Ocado Group ocadogroup.com
 Ocado FY2025 ocadogroup.com
 Ocado HY2026 ocadogroup.com
 Automotive World automotiveworld.com
@@ -4088,6 +4961,181 @@ Defense Logistics Agency dla.mil
 forterra.com forterra.com
 janes.com janes.com
 gtai.de gtai.de
+MiR, product page mobile-industrial-robots.com
+MiR, distributors page mobile-industrial-robots.com
+The Robot Report, 2025 therobotreport.com
+igus press release, 2 Nov 2025 press.igus.eu
+The Robot Report, 8 Dec 2025 therobotreport.com
+igus factsheet, 04/2025 a.storyblok.com
+igus online shop igus.de
+SAFELOG datasheet, 2026 safelog.de
+SAFELOG, company site safelog.de
+ABB, product page abb.com
+Peer Robotics release, 4 Jun 2025 roboticstomorrow.com
+FCC notice DA 26-1284, 2 Dec 2026 docs.fcc.gov
+wheel.me, company site wheel.me
+wheel.me, partners page wheel.me
+BeeWaTec, wheel.me page beewatec.com
+Robust.AI, product page robust.ai
+Seegrid, product page seegrid.com
+Vecna tear sheet, Mar 2026 vecnarobotics.com
+Cyngn, product page cyngn.com
+RobotLAB robotlab.com
+Hyster technical guide hyster.com
+Hyster press release, 23 Sep 2025 hyster.com
+Jungheinrich, product page jungheinrich.co.uk
+Linde MH, product page linde-mh.com
+Kivnon, product page kivnon.com
+C de Comunicación, 21 Feb 2025 logistica.cdecomunicacion.es
+MasterMover, product page mastermover.com
+FORTNA fortna.com
+Hy-Tek Intralogistics hy-tek.com
+Peak Technologies peaktech.com
+Abel Womack abelwomack.com
+Burwell Material Handling businesswire.com
+C5MI c5mi.com
+SVT Robotics svtrobotics.com
+Infios (formerly Körber Supply Chain Software) infios.com
+dexory.com dexory.com
+Swisslog swisslog.com
+Element Logic elementlogic.net
+RARUK Automation rarukautomation.com
+JUGARD+KÜNSTNER jk.de
+Reeco Automation reeco.co.uk
+Unchained Robotics unchainedrobotics.de
+Gather AI businesswire.com
+gather.ai gather.ai
+CES 2027 ces.tech
+A3 Business Forum 2027 automate.org
+Manifest Vegas 2027 manife.st
+Enforce Tac 2027 enforcetac.com
+NVIDIA GTC 2027 nvidia.com
+LogiMAT 2027 logimat-messe.de
+XPONENTIAL Europe 2027 xponential-europe.com
+IntraLogisteX 2027 intralogistex.co.uk
+SITL 2027 sitl.eu
+Sea-Air-Space 2027 seaairspace.org
+HANNOVER MESSE 2027 hannovermesse.de
+ISC West 2027 iscevents.com
+ProMat 2027 promatshow.com
+transport logistic 2027 transportlogistic.de
+Gartner Supply Chain Symposium/Xpo 2027 gartner.com
+Automate 2027 automateshow.com
+XPONENTIAL 2027 xponential.org
+automatica 2027 automatica-munich.com
+MSPO 2027 targikielce.pl
+DSEI UK 2027 dsei.co.uk
+Commercial UAV Expo 2027 expouav.com
+IMHX 2027 imhx.net
+GSX 2027 gsx.org
+AUSA Annual Meeting 2027 ausa.org
+ausa.org ausa.org
+Milipol Paris 2027 milipol.com
+SPS 2027 sps.mesago.com
+MODEX 2028 modexshow.com
+Gather AI gather.ai
+Corvus Robotics corvus-robotics.com
+Asylon Robotics asylonrobotics.com
+MiR, Applications and accessories page mobile-industrial-robots.com
+MiR, MiR Go top modules page mobile-industrial-robots.com
+Omron, mobile robot accessories line-up ia.omron.com
+MiR, MiR250 product page (battery swap option) mobile-industrial-robots.com
+MiR, Applications page (MiR Pallet Rack) mobile-industrial-robots.com
+MiR Go, Automated Motion conveyor dock mobile-industrial-robots.com
+Omron, Mobile I/O Box page robotics.omron.com
+MiR Go, AI Automation fire alarm module mobile-industrial-robots.com
+MiR Go, RoboConnect elevator interface panel mobile-industrial-robots.com
+MiR Go, AI door control system mobile-industrial-robots.com
+MiR, Software page mobile-industrial-robots.com
+ABB, AMR Studio Suite page abb.com
+Siemens, SIMOVE Fleetmanager page siemens.com
+CreateASoft, Digital Twin Studio for sizing AMR fleets createasoft.com
+Locus Robotics, Collaborative fulfillment page locusrobotics.com
+MiR, home page mobile-industrial-robots.com
+MiR, Service page mobile-industrial-robots.com
+MiR, MiR Service page (extended warranty) mobile-industrial-robots.com
+Locus Robotics, Scaling for peak (FlexBot programme) locusrobotics.com
+STILL, tugger trains page still.de
+STILL, automated tugger trains page still.co.uk
+Hyster, Hyster Atlas automated lift trucks page hyster.com
+Seegrid, Fleet Central page seegrid.com
+Cyngn, press kit cyngn.com
+Seegrid, Service and Support page seegrid.com
+New Equipment Digest, Corvus One product note newequipment.com
+SAPinsider, Corvus One for Cold Chain sapinsider.org
+Gather AI, drone vision page gather.ai
+FreightWaves, Corvus deploys autonomous inventory drones freightwaves.com
+KION Group, Annual Report 2025, revenue by segment reports.kiongroup.com
+Jungheinrich, “Jungheinrich achieves operating growth in 2025…” jungheinrich.com
+Jungheinrich, energy solutions page jungheinrich.co.uk
+KION Group, Annual Report 2025, notes reports.kiongroup.com
+Jungheinrich, 100,000th remanufactured truck jungheinrich.com
+Jungheinrich, used trucks promise page (trade-in) cn.jungheinrich.com
+KION Group, Annual Report 2025, business model reports.kiongroup.com
+igus, press release “igus Introduces Iggy Rob…” press.igus.com
+Universal Robots, UR+ brochure a.storyblok.com
+Boston Dynamics, Stretch brochure bostondynamics.com
+Boston Dynamics, Stretch case-pick brochure bostondynamics.com
+Boston Dynamics, Orbit terms of subscription bostondynamics.com
+Boston Dynamics, Customer success page bostondynamics.com
+Collaborative Robotics, release on the second-generation Proxie roboticstomorrow.com
+The Robot Report, interview with RobCo’s Roman Hölzl on robots as a service therobotreport.com
+Defense Daily, MQ-9B logistics support for Belgium defensedaily.com
+Shield AI, US Air Force production contract for Hivemind shield.ai
+Shield AI, contract with Taiwan’s NCSIST shield.ai
+Intuitive, fourth-quarter 2025 results nasdaq.com
+Intuitive, annual report for 2025 (Form 10-K) sec.gov
+John Deere, autonomy precision upgrade kit deere.com
+Business Wire, Carbon AutoTractor launch businesswire.com
+John Deere, Precision Essentials licences deere.com
+John Deere, See & Spray across 5 million acres deere.com
+Unitree, G1 product page unitree.com
+Formic, home page formic.co
+Formic, Formic Stack palletizers formic.co
+Formic, pricing page formic.co
+Formic, Formic Pack pricing formic.co
+Formic, palletizing page formic.co
+Universal Robots, Physical AI page universal-robots.com
+Universal Robots, Service plan page universal-robots.com
+The Robot Report, UR Care service plans therobotreport.com
+Universal Robots, media kit a.storyblok.com
+HP, SitePrint layout robot page hp.com
+Dusty Robotics, pricing page dustyrobotics.com
+Dusty Robotics, savings calculator dustyrobotics.com
+Boston Dynamics, Spot product page bostondynamics.com
+Boston Dynamics, Orbit brochure (Site Hub) bostondynamics.com
+The Robot Report, German Bionic Exia therobotreport.com
+German Bionic, Exia at CES 2026 germanbionic.com
+Pony.ai, full-year 2025 results ir.pony.ai
+Waymo, Waymo for Business waymo.com
+TechCrunch, Waymo for Business techcrunch.com
+DoorDash, delivery partnership with Waymo about.doordash.com
+Diligent Robotics, FAQ diligentrobots.com
+Aethon, Zena RX page aethon.com
+Aethon, hospital pharmacy robots aethon.com
+Aethon, robots in hospital design projects aethon.com
+AWS Marketplace, Atinary SDLabs aws.amazon.com
+Shadow Robot, teleoperation system shadowrobot.com
+Linkerbot at CES 2026 roboticstomorrow.com
+Shadow Robot, telerobots page (consultancy) shadowrobot.com
+The Next Web, interview with Skild AI’s Abhinav Gupta thenextweb.com
+Brightpick, solution and pricing page brightpick.ai
+Brightpick, Robots-as-a-Service pricing brightpick.ai
+Carbon Robotics, LaserWeeder page carbonrobotics.com
+AgFunder News, Carbon Robotics interview agfundernews.com
+Carbon Robotics, Carbon AI page carbonrobotics.com
+Path Robotics, company fact sheet path-robotics.com
+Path Robotics, overview sheet info.path-robotics.com
+Path Robotics, AW-3 page path-robotics.com
+Path Robotics, Path Foundry page path-robotics.com
+RoboticsTomorrow, Novarc launches NovAI Autonomy roboticstomorrow.com
+FreightWaves, Aurora details per-mile pricing freightwaves.com
+FreightWaves, Aurora plans 30,000 driverless trucks freightwaves.com
+Transport Topics, Aurora hardware as a service ttnews.com
+Dealroom, Tevel Aerobotics profile dealroom.co
+AgFunder News, DailyRobotics strawberry harvester agfundernews.com
+Tevel, technology page tevel-tech.com
+AgFunder News, Four Growers agfundernews.com
 
 Links:
 - Mordor Intelligence: https://www.mordorintelligence.com/industry-reports/military-robot-market
@@ -4245,6 +5293,8 @@ Links:
 - mhi.org: https://www.mhi.org/members/96287
 - ifr.org: https://ifr.org/ifr-press-releases/news/iera-award-2026-goes-to-flying-warehouse-robots-by-verity
 - mmh.com: https://www.mmh.com/article/dexory_closes_100_million_funding_round/Inventory_Management
+- doks-solution.com: https://www.doks-solution.com/
+- danetechnologies.com: https://www.danetechnologies.com/
 - skydio.com: https://www.skydio.com/blog/skydio-blue-uas-cleared-list-2026
 - fcc.gov: https://www.fcc.gov/supplychain/coveredlist
 - inquirer.com: https://www.inquirer.com/business/asylon-robotics-air-force-contract-airplane-inspections-20260713.html
@@ -4260,7 +5310,6 @@ Links:
 - Arthur D. Little: https://prism.adlittle.com/?p=4556
 - Komatsu: https://www.komatsu.com/en-us/newsroom/2026/komatsu-becomes-first-oem-to-commission-1000-ultra-class-autonomous-haul-trucks
 - Caterpillar: https://www.cat.com/en_US/news/machine-press-releases/caterpillar-and-luck-stone-celebrate-one-million-tons-hauled-autonomously-at-bull-run-quarry.html
-- Skillings Mining Review: https://www.skillings.net/?p=101172
 - GeekWire: https://geekwire.com/2026/agility-robotics-co-founder-on-its-nasdaq-debut-lessons-from-amazon-and-the-future-of-work/
 - The Robot Report: https://www.therobotreport.com/agility-robotics-begins-trading-on-nasdaq/
 - Robotics 24/7: https://www.robotics247.com/article/humanoid-to-deploy-thousands-of-its-humanoid-robots-on-schaeffler-factory-floors
@@ -4297,7 +5346,6 @@ Links:
 - CB Insights: https://www.cbinsights.com/company/robco/financials
 - FashionNetwork: https://us.fashionnetwork.com/news/Zalando-deploys-robots-for-returns,1874137.html
 - Tech.eu (Series B alone): https://tech.eu/2026/07/20/zalando-joins-sereacts-116m-series-b-to-accelerate-ai-powered-warehouse-automation/
-- Ocado Group: https://www.ocadogroup.com/investors/kpis
 - Ocado FY2025: https://www.ocadogroup.com/investors/results-and-presentations/ocado-group-full-year-results-2025
 - Ocado HY2026: https://www.ocadogroup.com/investors/results-and-presentations/half-year-results-2026
 - Automotive World: https://www.automotiveworld.com/news/einride-gains-texas-road-approval-for-autonomous-freight/
@@ -4321,3 +5369,179 @@ Links:
 - forterra.com: https://www.forterra.com/posts/forterra-to-support-u-s-army-push-to-modernize-infantry-last-tactical-mile-operations
 - janes.com: https://www.janes.com/defence-intelligence-insights/defence-news/industry/ukraine-conflict-milrem-expects-to-deliver-over-150-themis-ugvs-for-ukrainian-army-by-end-of-2026
 - gtai.de: https://www.gtai.de/de/trade/wirtschaftsumfeld/hunderte-bodendrohnen-fuer-die-ukraine-2007810
+- MiR, product page: https://mobile-industrial-robots.com/products/applications/mir250-hook
+- MiR, distributors page: https://mobile-industrial-robots.com/distributors
+- The Robot Report, 2025: https://www.therobotreport.com/teradyne-robotics-generates-75m-in-q2/
+- igus press release, 2 Nov 2025: https://press.igus.eu/rebelmove-pro-modular-robot-platform-for-logistics-assembly-and-handling/
+- The Robot Report, 8 Dec 2025: https://www.therobotreport.com/igus-designs-rebelmove-modular-mobile-robot-new-energy-chain/
+- igus factsheet, 04/2025: https://a.storyblok.com/f/298593/x/fda73b502c/en_2025-04_factsheet_rebelmove_pro_gs.pdf
+- igus online shop: https://www.igus.de/robolink/aufbau-fuer-agv
+- SAFELOG datasheet, 2026: https://www.safelog.de/en/wp-content/uploads/sites/2/2026/08/SAFELOG_Datasheet_S3-tow_EN.pdf
+- SAFELOG, company site: https://www.safelog.de/en/
+- ABB, product page: https://www.abb.com/global/en/areas/robotics/products/mobile-robots/flexley-tug/amr-t702
+- Peer Robotics release, 4 Jun 2025: https://www.roboticstomorrow.com/news/2025/06/04/peer-robotics-unveils-peer-3000-its-most-flexible-and-intelligent-collaborative-mobile-robot-to-date/24871/
+- FCC notice DA 26-1284, 2 Dec 2026: https://docs.fcc.gov/public/attachments/DA-26-1284A1.pdf
+- wheel.me, company site: https://www.wheel.me/
+- wheel.me, partners page: https://www.wheel.me/partners
+- BeeWaTec, wheel.me page: https://www.beewatec.com/en/mobile-robots-wheel-me
+- Robust.AI, product page: https://www.robust.ai/carter
+- Seegrid, product page: https://seegrid.com/autonomous-mobile-robots/tow-tractor-s7-amr/
+- Vecna tear sheet, Mar 2026: https://www.vecnarobotics.com/wp-content/uploads/2026/03/Tear-Sheet-ATG.pdf
+- Cyngn, product page: https://cyngn.com/vehicles/autonomous-tugger
+- RobotLAB: https://www.robotlab.com/
+- Hyster technical guide: https://www.hyster.com/globalassets/coms/hyster/north-america/documents/trucks/tow-tractors/3012het2sp003_e_en-us_automated-tow-tractor-tech-guide.pdf
+- Hyster press release, 23 Sep 2025: https://www.hyster.com/en-us/north-america/why-hyster/press-releases/2025/hyster-launches-revolutionary-new-lift-truck-automation-solution/
+- Jungheinrich, product page: https://jungheinrich.co.uk/automation/mobile-robots/load-towing-indoor/ezs-350a-108418
+- Linde MH, product page: https://www.linde-mh.com/en/Products/Automated-Trucks/P-Matic/
+- Kivnon, product page: https://kivnon.com/en/k10-model
+- C de Comunicación, 21 Feb 2025: https://logistica.cdecomunicacion.es/automatizacion-y-robotica/149081/cap-capital-kivnon-concurso-acreedores
+- MasterMover, product page: https://www.mastermover.com/automated-guided-vehicles-agv-campaign
+- FORTNA: https://www.fortna.com/about/
+- Hy-Tek Intralogistics: https://www.hy-tek.com/
+- Peak Technologies: https://www.peaktech.com/press-releases/peak-technologies-announces-strategic-partnership-with-dexory-to-enhance-ai-driven-warehouse-automation/
+- Abel Womack: https://www.abelwomack.com/robotics/
+- Burwell Material Handling: https://www.businesswire.com/news/home/20250818649891/en/Gather-AI-Announces-First-Dealer-Network-Partnership-with-Burwell-Material-Handling
+- C5MI: https://www.c5mi.com/
+- SVT Robotics: https://www.svtrobotics.com/
+- Infios (formerly Körber Supply Chain Software): https://www.infios.com/
+- dexory.com: https://www.dexory.com/partners
+- Swisslog: https://www.swisslog.com/en-us/about-swisslog
+- Element Logic: https://www.elementlogic.net/
+- RARUK Automation: https://www.rarukautomation.com/
+- JUGARD+KÜNSTNER: https://jk.de/
+- Reeco Automation: https://www.reeco.co.uk/
+- Unchained Robotics: https://unchainedrobotics.de/en/
+- Gather AI: https://www.businesswire.com/news/home/20250317539072/en/Gather-AI-Launches-MHE-Vision-AI-Powered-Cameras-on-Material-Handling-Equipment-to-Increase-Warehouse-Throughput
+- gather.ai: https://gather.ai/news-and-insights/modex-2026-what-the-floor-confirmed
+- CES 2027: https://www.ces.tech/
+- A3 Business Forum 2027: https://www.automate.org/events/business-forum/agenda
+- Manifest Vegas 2027: https://manife.st/
+- Enforce Tac 2027: https://www.enforcetac.com/en
+- NVIDIA GTC 2027: https://www.nvidia.com/gtc/
+- LogiMAT 2027: https://www.logimat-messe.de/en
+- XPONENTIAL Europe 2027: https://www.xponential-europe.com/
+- IntraLogisteX 2027: https://www.intralogistex.co.uk/
+- SITL 2027: https://www.sitl.eu/en-gb.html
+- Sea-Air-Space 2027: https://seaairspace.org/
+- HANNOVER MESSE 2027: https://www.hannovermesse.de/en/
+- ISC West 2027: https://www.iscevents.com/isc/en-us.html
+- ProMat 2027: https://www.promatshow.com/
+- transport logistic 2027: https://transportlogistic.de/en/
+- Gartner Supply Chain Symposium/Xpo 2027: https://www.gartner.com/en/conferences/na/supply-chain-us
+- Automate 2027: https://www.automateshow.com/
+- XPONENTIAL 2027: https://xponential.org/
+- automatica 2027: https://automatica-munich.com/en/
+- MSPO 2027: https://www.targikielce.pl/en/mspo
+- DSEI UK 2027: https://www.dsei.co.uk/
+- Commercial UAV Expo 2027: https://www.expouav.com/
+- IMHX 2027: https://www.imhx.net/
+- GSX 2027: https://www.gsx.org/
+- AUSA Annual Meeting 2027: https://www.ausa.org/future-annual-meeting-dates
+- ausa.org: https://www.ausa.org/2026-annual-meeting-news
+- Milipol Paris 2027: https://www.milipol.com/en
+- SPS 2027: https://sps.mesago.com/nuernberg/en.html
+- MODEX 2028: https://www.modexshow.com/
+- Gather AI: https://www.gather.ai/
+- Corvus Robotics: https://www.corvus-robotics.com/
+- Asylon Robotics: https://www.asylonrobotics.com/
+- MiR, Applications and accessories page: https://mobile-industrial-robots.com/solutions/mir-accessories
+- MiR, MiR Go top modules page: https://mobile-industrial-robots.com/solutions/mir-applications
+- Omron, mobile robot accessories line-up: https://www.ia.omron.com/products/family/3664/lineup.html
+- MiR, MiR250 product page (battery swap option): https://mobile-industrial-robots.com/products/robots/mir250
+- MiR, Applications page (MiR Pallet Rack): https://mobile-industrial-robots.com/products/applications
+- MiR Go, Automated Motion conveyor dock: https://mobile-industrial-robots.com/products/mir-go/automated-motion-conveyor-dock
+- Omron, Mobile I/O Box page: https://robotics.omron.com/products/mobile-robots/mobile-i-o-box/
+- MiR Go, AI Automation fire alarm module: https://mobile-industrial-robots.com/products/mir-go/ai-automation-ai-smart-fire-alarm-module
+- MiR Go, RoboConnect elevator interface panel: https://mobile-industrial-robots.com/products/mir-go/roboconnect-rocon-elevator-interface-panel
+- MiR Go, AI door control system: https://mobile-industrial-robots.com/products/mir-go/ai-automation-ai-door
+- MiR, Software page: https://mobile-industrial-robots.com/products/software
+- ABB, AMR Studio Suite page: https://www.abb.com/global/en/areas/robotics/products/software/amr-studio-suite
+- Siemens, SIMOVE Fleetmanager page: https://siemens.com/simove-fleetmanager
+- CreateASoft, Digital Twin Studio for sizing AMR fleets: https://www.createasoft.com/company/digital-twin-and-simulation-blog/category/blog/you-shouldnt-let-your-amr-provider-size-your-fleet
+- Locus Robotics, Collaborative fulfillment page: https://locusrobotics.com/solutions/collaborative-fulfillment/
+- MiR, home page: https://mobile-industrial-robots.com/
+- MiR, Service page: https://mobile-industrial-robots.com/products/services
+- MiR, MiR Service page (extended warranty): https://mobile-industrial-robots.com/mir-service
+- Locus Robotics, Scaling for peak (FlexBot programme): https://locusrobotics.com/solutions/scaling-for-peak/
+- STILL, tugger trains page: https://still.de/en-DE/intralogistics-systems/tugger-trains.html
+- STILL, automated tugger trains page: https://www.still.co.uk/trucks/new-trucks/tugger-trains/automated-tugger-trains.html
+- Hyster, Hyster Atlas automated lift trucks page: https://www.hyster.com/en-us/north-america/technology/automation/hyster-atlas/
+- Seegrid, Fleet Central page: https://seegrid.com/fleet-central/
+- Cyngn, press kit: https://www.cyngn.com/pr/press-kit
+- Seegrid, Service and Support page: https://seegrid.com/service-and-support/
+- New Equipment Digest, Corvus One product note: https://newequipment.com/home/product/55290381/corvus-one-enables-lights-out-drone-powered-inventory-audits
+- SAPinsider, Corvus One for Cold Chain: https://sapinsider.org/blogs/corvus-robotics-brings-autonomous-inventory-drones-to-cold-storage/
+- Gather AI, drone vision page: https://www.gather.ai/ai-powered-drones
+- FreightWaves, Corvus deploys autonomous inventory drones: https://www.freightwaves.com/news/corvus-deploys-autonomous-inventory-drones-for-warehousing
+- KION Group, Annual Report 2025, revenue by segment: https://reports.kiongroup.com/2025/ar/management-report/report-on-the-economic-position/financial-position-and-financial-performance/business-situation-and-financial-performance-of-the-kion-group.html
+- Jungheinrich, “Jungheinrich achieves operating growth in 2025…”: https://www.jungheinrich.com/en/newsroom/jungheinrich-achieves-operating-growth-in-2025--2383590
+- Jungheinrich, energy solutions page: https://www.jungheinrich.co.uk/products/energy-solutions
+- KION Group, Annual Report 2025, notes: https://reports.kiongroup.com/2025/ar/_assets/downloads/nts-notes-kiongroup-ar25.pdf
+- Jungheinrich, 100,000th remanufactured truck: https://www.jungheinrich.com/en/newsroom/press-releases/100-000th-remanufactured-truck-ready-for-second-use-2506038
+- Jungheinrich, used trucks promise page (trade-in): https://www.cn.jungheinrich.com/en/products/used-forklifts/promise/
+- KION Group, Annual Report 2025, business model: https://reports.kiongroup.com/2025/ar/management-report/fundamentals-of-the-kion-group/business-model-and-organizational-structure.html
+- igus, press release “igus Introduces Iggy Rob…”: https://press.igus.com/?p=2484
+- Universal Robots, UR+ brochure: https://a.storyblok.com/f/169662/x/d1b7f461a5/ur-brochure-2026-03_ext.pdf
+- Boston Dynamics, Stretch brochure: https://bostondynamics.com/wp-content/uploads/2026/03/Stretch-Brochure-2026-Final-1.pdf
+- Boston Dynamics, Stretch case-pick brochure: https://bostondynamics.com/wp-content/uploads/2026/03/Stretch-case-pick-brochure.pdf
+- Boston Dynamics, Orbit terms of subscription: https://bostondynamics.com/wp-content/uploads/2024/03/orbit-terms-and-conditions-of-sale.pdf
+- Boston Dynamics, Customer success page: https://bostondynamics.com/customer-success/
+- Collaborative Robotics, release on the second-generation Proxie: https://www.roboticstomorrow.com/news/2026/06/22/cobot-announces-second-generation-proxie-bringing-production-tested-physical-ai-to-real-operations/26756/
+- The Robot Report, interview with RobCo’s Roman Hölzl on robots as a service: https://www.therobotreport.com/the-raas-blueprint-key-insights-from-a-conversation-with-robcos-roman-holzl/
+- Defense Daily, MQ-9B logistics support for Belgium: https://www.defensedaily.com/contract-awards/contract-award-general-atomics-aeronautical-systems-inc-poway-california-29939253
+- Shield AI, US Air Force production contract for Hivemind: https://shield.ai/shield-ai-awarded-u-s-air-force-production-contract/
+- Shield AI, contract with Taiwan’s NCSIST: https://shield.ai/shield-ai-signs-contract-with-taiwans-national-chung-shan-institute-of-science-and-technology-to-accelerate-and-indigenize-taiwan-developed-ai-pilots/
+- Intuitive, fourth-quarter 2025 results: https://www.nasdaq.com/press-release/intuitive-announces-fourth-quarter-earnings-2026-01-22
+- Intuitive, annual report for 2025 (Form 10-K): https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm
+- John Deere, autonomy precision upgrade kit: https://www.deere.com/en/news/all-news/next-generation-perception-system
+- Business Wire, Carbon AutoTractor launch: https://www.businesswire.com/news/home/20250331885666/en/Carbon-Robotics-Introduces-the-First-and-Only-Tractor-Autonomy-Solution
+- John Deere, Precision Essentials licences: https://www.deere.com/en/news/all-news/expanded-options-for-precision-technology
+- John Deere, See & Spray across 5 million acres: https://www.deere.com/en/news/all-news/see-spray-technology-across-5-million-acres/
+- Unitree, G1 product page: https://www.unitree.com/g1
+- Formic, home page: https://formic.co/
+- Formic, Formic Stack palletizers: https://formic.co/products/formic-stack
+- Formic, pricing page: https://formic.co/pricing
+- Formic, Formic Pack pricing: https://formic.co/products/formic-pack/pricing
+- Formic, palletizing page: https://formic.co/solutions/palletizing
+- Universal Robots, Physical AI page: https://universal-robots.com/products/physical-ai/
+- Universal Robots, Service plan page: https://universal-robots.com/services/service-plan
+- The Robot Report, UR Care service plans: https://www.therobotreport.com/universal-robots-updates-ur-care-field-care-services-cobot-applications/
+- Universal Robots, media kit: https://a.storyblok.com/f/169662/x/b95f9efbe4/09_2025_ur-mediakit.pdf
+- HP, SitePrint layout robot page: https://www.hp.com/us-en/printers/site-print/layout-robot.html
+- Dusty Robotics, pricing page: https://dustyrobotics.com/pricing
+- Dusty Robotics, savings calculator: https://dustyrobotics.com/contact/roi
+- Boston Dynamics, Spot product page: https://bostondynamics.com/products/spot/
+- Boston Dynamics, Orbit brochure (Site Hub): https://www.bostondynamics.com/orbit
+- The Robot Report, German Bionic Exia: https://www.therobotreport.com/german-bionic-unveils-exia-ai-augmented-industrial-exoskeleton/
+- German Bionic, Exia at CES 2026: https://www.germanbionic.com/news/ai-to-wear-german-bionic-presents-the-exia-robotic-exoskeleton-at-ces-2026
+- Pony.ai, full-year 2025 results: https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-scales-160-robotaxi-revenues-growth-yoy-and-500-fare
+- Waymo, Waymo for Business: https://waymo.com/blog/2025/09/waymo-for-business/
+- TechCrunch, Waymo for Business: https://techcrunch.com/2025/09/24/waymo-is-getting-into-the-corporate-travel-business
+- DoorDash, delivery partnership with Waymo: https://about.doordash.com/en-ca/news/waymo
+- Diligent Robotics, FAQ: https://diligentrobots.com/faq
+- Aethon, Zena RX page: https://aethon.com/zena-rx/
+- Aethon, hospital pharmacy robots: https://aethon.com/mobile-robots-for-hospital-pharmacy/
+- Aethon, robots in hospital design projects: https://aethon.com/mobile-robots-in-hospital-design-projects/
+- AWS Marketplace, Atinary SDLabs: https://aws.amazon.com/marketplace/pp/prodview-4lkrvlbc432qq
+- Shadow Robot, teleoperation system: https://www.shadowrobot.com/teleoperation
+- Linkerbot at CES 2026: https://www.roboticstomorrow.com/content.php?post=25982
+- Shadow Robot, telerobots page (consultancy): https://shadowrobot.com/telerobots
+- The Next Web, interview with Skild AI’s Abhinav Gupta: https://thenextweb.com/news/abhinav-gupta-skild-ai-robot-foundation-model-tnw-podcast
+- Brightpick, solution and pricing page: https://brightpick.ai/solution/
+- Brightpick, Robots-as-a-Service pricing: https://brightpick.ai/resources/robots-on-payroll/
+- Carbon Robotics, LaserWeeder page: https://carbonrobotics.com/laserweeder
+- AgFunder News, Carbon Robotics interview: https://agfundernews.com/%F0%9F%8E%A5-carbon-robotics-100m-revenue-new-machine-and-a-path-to-ipo
+- Carbon Robotics, Carbon AI page: https://carbonrobotics.com/carbon-ai
+- Path Robotics, company fact sheet: https://www.path-robotics.com/llms-full.txt
+- Path Robotics, overview sheet: https://info.path-robotics.com/hubfs/Sales%20Enablement/Path%20Overview.pdf?hsLang=en
+- Path Robotics, AW-3 page: https://www.path-robotics.com/aw-3-new/
+- Path Robotics, Path Foundry page: https://path-robotics.com/weld-on
+- RoboticsTomorrow, Novarc launches NovAI Autonomy: https://www.roboticstomorrow.com/news/2026/06/22/novarc-launches-novai-autonomy-as-part-of-novai-suite-and-expands-integration-to-yaskawa-and-abb-robots/26758/
+- FreightWaves, Aurora details per-mile pricing: https://www.freightwaves.com/news/aurora-q2-earnings-driverless-truck-rates
+- FreightWaves, Aurora plans 30,000 driverless trucks: https://www.freightwaves.com/news/aurora-30000-driverless-trucks-2030-plan
+- Transport Topics, Aurora hardware as a service: https://www.ttnews.com/articles/aurora-trucks-target
+- Dealroom, Tevel Aerobotics profile: https://dealroom.co/companies/tevel-aerobotics-technologies/
+- AgFunder News, DailyRobotics strawberry harvester: https://agfundernews.com/dailyrobotics-gears-up-for-commercial-launch-in-california-in-2026-with-robotic-strawberry-harvester
+- Tevel, technology page: https://www.tevel-tech.com/technology/
+- AgFunder News, Four Growers: https://agfundernews.com/?p=35465
+
